@@ -26,20 +26,10 @@ We will narrow this list down to a maximum 10 challenges.
 
 * [**Historic Personages**]: Understand more historical info about prominent museum personages (scientists, researchers, explorers) from the past, and create metadata for the number of species they described, where they collected, where their material ended up. Maybe we could also scan all our accessions and OCR it and from that pull data together for the collections collected or donated by a given person? We don't really have all that. (**n solutions**) {_Chris Johnson_} **_??_**
 
-* [**RC-Pangea 2.0**]: RC-Pangea - Hack The Dinos, want to further extend the project
-paleobiodb.org/navigator - database
-gplates - database
-   Continuation of the project for marine fossils, PBDB primarily marine
-"Advertise" on the PBDB "web apps" page showing applications
+* [**RC-Pangea 2.0**]: RC-Pangea project created at Hack The Dinos is close to what I want, so we should further extend the project. It uses the Paleobiology database at http://paleobiodb.org/navigator. We could also use the gplates database. This would be a continuation of the project for marine fossils (not just dinosaurs), as the PBDB is primarily marine fossils. When it is created, we can "advertise" the app on the PBDB "web apps" page that shows applications. (**n solutions**) {_Melanie Hopkins_} **_??_**
 
-* [**Fossil Identifier**]:
-Identify pieces of shells, bivalves, trilobytes
-Identification of 3D pieces machine vision
+* [**Fossil Identifier**]: The idea is to identify fragmented pieces of shells, bivalves, trilobytes. The theory is that we could take a 3D model of an organism, then programmatically "shatter" it into pieces, and randomly rotate the shattered pieces to generate a training set of images that could possibly identify the fragment. May require some research to determine feasibility. (**n solutions**) {_Melanie Hopkins_} **_??_**
 
-* [**Fossil Analyzer**]: Machine vision - Count the segments on trilobytes
-AMNH trilobyte database - where do these images come from? Do we have open data rights to them?
-Detect large spine and link to particular segment
-Can the library API produce more trilobyte images? From digital publications?
-Just to collect the data - look at segmentation patterns through time, geo, et cetera
+* [**Fossil Analyzer**]: Use machine vision to count the segments on trilobytes. We have the AMNH trilobyte database (where do these images come from? Do we have open data rights to them?). Ideally we want to detect large spines and link them to a particular identified segment. (Can the library API produce more trilobyte images? From digital publications?) The goal is just to collect the data - then look at segmentation patterns through time, geo, et cetera. Possibly create an API for trilobyte data? (**n solutions**) {_Melanie Hopkins_} **_??_**
 
-* [**DinoJerks 2.0**]:
+* [**DinoJerks 2.0**]: Is it possible to build upon the work of the DinoJerks solution to make it easier or more efficient to select areas on scans? This is akin to the Brain Builder challenge of recognizing the shape of a fossil embedded in rock. (**n solutions**) {_Melanie Hopkins_} **_??_**
