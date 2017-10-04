@@ -32,4 +32,6 @@ We will narrow this list down to a maximum 10 challenges.
 
 * [**Fossil Analyzer**]: Use machine vision to count the segments on trilobytes. We have the AMNH trilobyte database (where do these images come from? Do we have open data rights to them?). Ideally we want to detect large spines and link them to a particular identified segment. (Can the library API produce more trilobyte images? From digital publications?) The goal is just to collect the data - then look at segmentation patterns through time, geo, et cetera. Possibly create an API for trilobyte data? (**n solutions**) {_Melanie Hopkins_} **_??_**
 
+* [**Geometric morphometrics**]: The idea is to smooth out the surface of a 3D model of an organism to compare it structurally to other similarly smoothed out organisms. By removing the surface texture, we can potentially understand more about speciation and evolution over time. Could be something that works in conjunction with MeshLab. (This could be something that works in conjunction with the DinoJerks 2.0 challenge)
+
 * [**DinoJerks 2.0**]: Is it possible to build upon the work of the DinoJerks solution to make it easier or more efficient to select areas on scans? This is akin to the Brain Builder challenge of recognizing the shape of a fossil embedded in rock. (**n solutions**) {_Melanie Hopkins_} **_??_**
