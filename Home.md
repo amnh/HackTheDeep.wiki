@@ -2,12 +2,16 @@ Proposed challenges are listed below. Each of these challenges has a museum stak
 
 We will narrow this list down to a maximum 10 challenges.
 
+## Selected Challenges
+
+* [**Historic Personages**]: Understand more historical info about prominent museum personages (scientists, researchers, explorers) from the past, and create metadata for the number of species they described, where they collected, where their material ended up. Maybe we could also scan all our accessions and OCR it and from that pull data together for the collections collected or donated by a given person? We don't really have all that. (**n solutions**) {_Chris Johnson_} **_??_**  ---DALIO FOUNDATION, MAKE IT OCEANS CENTRIC; FOR BROWN SCHOLARS AND HIGH SCHOOLERS---
 ---
+
+## Challenge Candidates
 
 * [**Hotspots of the Ocean Exhibit**]: Map the pathways and hotspots of visitors of the new ocean exhibit. The map could show a heat map with retention times at each hotspot. Could potentially use the bluetooth beacon system. Connecting to amnh-guest, tweeting, or instagramming might also be considered as a proxy. (**n solutions**) {_David Lindo_} **_??_**
 
 * [**The Eye of Maria**]: Understand what would be the effect of the eye of a hurricane on any object drifting or sailing in the ocean. Use data of drifters released in the tropical Atlantic during summer 2016 and 2017. For a more complete dataset they can use http://www.aoml.noaa.gov/envids/gld/FtpInterpolatedInstructions.php. Hurricane pathways would be easy to find through http://www.nhc.noaa.gov. (**n solutions**) {_David Lindo_} **_??_**  ---GREAT---
-
 
 * [**Painting the Ocean**]: Design a software/tool that identifies the path of a particle or, even better, the path of an oil patch in the ocean using images. We could use images or videos from my lab (latest twitters to #ESClindo), satellite images from the BP oil spill publicly available though GOMRI, or data from a real dye release experiment in Florida (I would have to contact a colleague down in Miami for the latter).  (**n solutions**) {_David Lindo_} **_??_** ---CONSERVATION---
 
@@ -25,7 +29,6 @@ We will narrow this list down to a maximum 10 challenges.
 
 * [**Fill In The Blanks**]: Use the Library API to associate the expeditions to the collected specimens to fill in the blanks of coordinates, time collected. This challenge can use the crustacean DB and the mollusk DB, and part of the challenge can be cleaning up the data in those databases and making them more usable and searchable. This could also utilize KE EMU for linking localities from disparate collections to recreate an ecosystem in a period of time. (may have linkage to Melanie Hopkins challenge of mapping Paleobiology DB data?) (**n solutions**) {_Chris Johnson_} **_??_**
 
-* [**Historic Personages**]: Understand more historical info about prominent museum personages (scientists, researchers, explorers) from the past, and create metadata for the number of species they described, where they collected, where their material ended up. Maybe we could also scan all our accessions and OCR it and from that pull data together for the collections collected or donated by a given person? We don't really have all that. (**n solutions**) {_Chris Johnson_} **_??_**  ---DALIO FOUNDATION, MAKE IT OCEANS CENTRIC---
 
 * [**RC-Pangea 2.0**]: RC-Pangea project created at Hack The Dinos is close to what I want, so we should further extend the project. It uses the Paleobiology database at http://paleobiodb.org/navigator. We could also use the gplates database. This would be a continuation of the project for marine fossils (not just dinosaurs), as the PBDB is primarily marine fossils. When it is created, we can "advertise" the app on the PBDB "web apps" page that shows applications. (**n solutions**) {_Melanie Hopkins_} **_??_**
 
