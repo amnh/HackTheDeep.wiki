@@ -15,4 +15,4 @@
 
 ### [Online Resources And Data Sets](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets)
 
-### [Museum Stakeholders](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets)
+### [Museum Stakeholders](https://github.com/amnh/HackTheDeep/wiki/Museum-Stakeholders)
