@@ -1,4 +1,4 @@
-    Associate Curator, Cnidaria, Crustacea, Other Invertebrate Phyla
+    Associate Curator, Cnidaria, Crustacea, Other Invertebrate Phyla, Division of Invertebrate Zoology
     Principal Investigator, Sackler Institute for Comparative Genomics
     Associate Professor, Richard Gilder Graduate School
 
