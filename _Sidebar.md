@@ -22,3 +22,5 @@
 * [**Melanie Hopkins**](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)
 * [**David Lindo**](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)
 * [**Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Aaron-Heiss)
+
+### [Home](https://github.com/amnh/HackTheDeep/wiki)
