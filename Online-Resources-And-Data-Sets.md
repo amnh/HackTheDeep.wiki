@@ -1,3 +1,8 @@
+### [LindoLab Ocean Modeling Code Libraries](http://www.lindolab.com/#code)
+
+The scientific community is becoming increasingly aware that open access to research code is an essential ingredient for scientific reproducibility and progress. LindoLab strives to publish all research code in online repositories, and contributes to several open source projects. Python, Bash, Matlab, and GMT are the weapons of choice.
+
+The projects listed at the link above are reasonably well organized, well documented code suitable for general use. More code associated with specific papers and research projects is available at [David Lindo's github profile](https://github.com/dlindo).
 
 ### [SNAC, International cooperative for entities](http://socialarchive.iath.virginia.edu/snac/search)
 
