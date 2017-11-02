@@ -18,7 +18,7 @@
 ### [Museum Stakeholders](https://github.com/amnh/HackTheDeep/wiki/Museum-Stakeholders)
 
 * [**Chris Johnson**](https://github.com/amnh/HackTheDeep/wiki/Chris-Johnson)
-* [**Fani Rodriguez**](https://github.com/amnh/HackTheDeep)
+* [**Fani Rodriguez**](https://github.com/amnh/HackTheDeep/wiki/Fani-Rodriguez)
 * [**Melanie Hopkins**](https://github.com/amnh/HackTheDeep/)
 * [**Aaron Heiss**](https://github.com/amnh/HackTheDeep/)
 * [**David Lindo**](https://github.com/amnh/HackTheDeep/)
