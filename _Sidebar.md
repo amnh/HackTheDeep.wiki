@@ -1,0 +1,16 @@
+![](https://github.com/amnh/HackTheDeep/blob/master/images/hack-the-stacks_hackathon-2016_body_large.png)
+
+### [Challenges](https://github.com/amnh/HackTheDeep/wiki/Challenges)
+
+* [**Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Historic-Personages)
+* [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections)
+* [** **](https://github.com/amnh/HackTheDeep/)
+* [** **](https://github.com/amnh/HackTheDeep)
+* [** **](https://github.com/amnh/HackTheDeep/)
+* [** **](https://github.com/amnh/HackTheDeep/)
+* [** **](https://github.com/amnh/HackTheDeep/)
+* [** **](https://github.com/amnh/HackTheDeep/)
+* [** **](https://github.com/amnh/HackTheDeep/)
+* [** **](https://github.com/amnh/HackTheDeep/)
+
+### [Online Resources And Data Sets](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets)
