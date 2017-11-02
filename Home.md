@@ -5,6 +5,9 @@ We will narrow this list down to a maximum 10 challenges.
 ## Selected Challenges
 
 * [**Historic Personages**]: Understand more historical info about prominent museum personages (scientists, researchers, explorers) from the past, and create metadata for the number of species they described, where they collected, where their material ended up. Maybe we could also scan all our accessions and OCR it and from that pull data together for the collections collected or donated by a given person? We don't really have all that. (**n solutions**) {_Chris Johnson_} **_??_**  ---DALIO FOUNDATION, MAKE IT OCEANS CENTRIC; FOR BROWN SCHOLARS AND HIGH SCHOOLERS---
+
+* [**Map The Collections**]: Georeference all collection specimens and visualize where they came from and when they were collected. Data from the 1900s can be compared to recent data and show changes. There are about 600,000 records migrated into KE EMU - one of the things that has always interested me is an ecological picture of a point in time; we could do mapping of our collections over time - what was collected (by order), where and when. (**n solutions**) {_Chris Johnson_} **_??_**
+
 ---
 
 ## Challenge Candidates
@@ -24,8 +27,6 @@ We will narrow this list down to a maximum 10 challenges.
 * [**Iron Out the Kinks**]: Automate the transition from a series of parallel image planes through a marine microbe to a 3D computer model of its structure. 2 specific tacks: (1) Pre-processing -- Specimens for the Museum's transmission electron microscope (TEM) are cut *very* thinly, and distort in the process. They need to be aligned with one another, and then adjusted to compensate for nonlinear compression, skew, and other distortions. (2) Post-processing -- Once the images are combined into a model, the outlines of smooth structures are invariably highly erratic, and need to be "cleaned up". Think of a string of beads dropped on the floor. We need an automated way to pull the string taut, and have the beads line up, without making them completely straight. (**2n solutions**) {_Aaron Heiss_} **_??_**
 
 * [**Looking for Trees in the Forest**]: Identify the parts of an evolutionary tree that don't fit, the results of poor -- or poorly assembled -- data. Could potentially be turned into a "game" along the lines of Open-Phylo as described on Biomedcentral. (This will be a pattern-recognition exercise, where the patterns are all Newick files) (**n solutions**) {_Aaron Heiss_} **_??_**
-
-* [**Map The Collections**]: Georeference all collection specimens and visualize where they came from and when they were collected. Data from the 1900s can be compared to recent data and show changes. There are about 600,000 records migrated into KE EMU - one of the things that has always interested me is an ecological picture of a point in time; we could do mapping of our collections over time - what was collected (by order), where and when. (**n solutions**) {_Chris Johnson_} **_??_**
 
 * [**Fill In The Blanks**]: Use the Library API to associate the expeditions to the collected specimens to fill in the blanks of coordinates, time collected. This challenge can use the crustacean DB and the mollusk DB, and part of the challenge can be cleaning up the data in those databases and making them more usable and searchable. This could also utilize KE EMU for linking localities from disparate collections to recreate an ecosystem in a period of time. (may have linkage to Melanie Hopkins challenge of mapping Paleobiology DB data?) (**n solutions**) {_Chris Johnson_} **_??_**
 
