@@ -8,6 +8,24 @@ We will narrow this list down to a maximum 10 challenges.
 
 2) [**Map The Collections**]: Georeference all collection specimens and visualize where they came from and when they were collected. Data from the 1900s can be compared to recent data and show changes. There are about 600,000 records migrated into KE EMU - one of the things that has always interested me is an ecological picture of a point in time; we could do mapping of our collections over time - what was collected (by order), where and when. (**n solutions**) {_Chris Johnson_} **_??_**
 
+3) ?
+
+4) ?
+
+5) ?
+
+6) ?
+
+7) ?
+
+8) ?
+
+9) ?
+
+10) ?
+
+
+
 ---
 
 ## Challenge Candidates
