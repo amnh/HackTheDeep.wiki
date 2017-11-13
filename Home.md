@@ -32,6 +32,7 @@ We will narrow this list down to a maximum 10 challenges.
 
 * [**Great Pacific Garbage Patch**]: Map, animate, and quantify geographical sources and travel time scales of plastic found in the GPGP. We have data of plastic locations and ocean model data of ocean currents to backtrack from sinks to sources. (**n solutions**) {_David Lindo_} **_??_**  ---CONSERVATION---
 * PlasticAdrift.org https://github.com/adriftICL
+* COPEPOD at NOAA
 
 
 * [**Iron Out the Kinks**]: Automate the transition from a series of parallel image planes through a marine microbe to a 3D computer model of its structure. 2 specific tacks: (1) Pre-processing -- Specimens for the Museum's transmission electron microscope (TEM) are cut *very* thinly, and distort in the process. They need to be aligned with one another, and then adjusted to compensate for nonlinear compression, skew, and other distortions. (2) Post-processing -- Once the images are combined into a model, the outlines of smooth structures are invariably highly erratic, and need to be "cleaned up". Think of a string of beads dropped on the floor. We need an automated way to pull the string taut, and have the beads line up, without making them completely straight. (**2n solutions**) {_Aaron Heiss_} **_??_**
