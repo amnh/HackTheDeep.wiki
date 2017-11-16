@@ -33,7 +33,13 @@ AMNH is a participating member of the BHL consortium of natural history and bota
 
 ### [GPlates](http://www.gplates.org/)
 
+GPlates is desktop software for the interactive visualisation of plate-tectonics, by combining interactive plate-tectonic reconstructions, geographic information system (GIS) functionality and raster data visualisation. GPlates enables both the visualisation and the manipulation of plate-tectonic reconstructions and associated data through geological time. GPlates runs on Windows, Linux and MacOS X.
+
+The GPlates model is currently the default for all paleo-coordinates downloaded from the Paleobiology Database.  The PaleoBioDB uses its own implementation of the model to estimate the coordinates.
+
 * [Paleomap Maker](http://portal.gplates.org/portal/paleomapmaker/)
+
+Web service for visualizations of plate tectonic reconstructions.
 
 ---
 
