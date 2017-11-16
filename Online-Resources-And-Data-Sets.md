@@ -23,13 +23,17 @@ AMNH is a participating member of the BHL consortium of natural history and bota
 * [**BHL REST API Documentation**](http://www.biodiversitylibrary.org/api2/docs/docs.html)
 * [BHL developer page](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
 
+---
+
 ### [Paleobiology Database](https://www.paleobiodb.org)
 
 * [PaleoBioDB API](https://www.paleobiodb.org/data1.2/)
 
+---
+
 ### [GPlates](http://www.gplates.org/)
 
-*[Paleomap Maker] (http://portal.gplates.org/portal/paleomapmaker/)
+* [Paleomap Maker](http://portal.gplates.org/portal/paleomapmaker/)
 
 ---
 
