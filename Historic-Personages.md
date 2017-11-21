@@ -20,3 +20,5 @@ something notable, like the Miner Coral Reef display project
 In addition to this, although Ethel Tobach wasn't in our division, she was super influential and has passed away - we don't have anything dedicated to her, which is kind of awful.
 
 (n solutions) {Chris Johnson} ?? ---DALIO FOUNDATION, MAKE IT OCEANS CENTRIC; FOR BROWN SCHOLARS AND HIGH SCHOOLERS---
+
+[Teddy Roosevelt Timeline](https://www.amnh.org/exhibitions/permanent-exhibitions/theodore-roosevelt-memorial/theodore-roosevelt-memorial-hall/roosevelt-timeline/young-naturalist)
