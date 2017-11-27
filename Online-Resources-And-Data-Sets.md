@@ -37,9 +37,8 @@ GPlates is desktop software for the interactive visualisation of plate-tectonics
 
 The GPlates model is currently the default for all paleo-coordinates downloaded from the Paleobiology Database.  The PaleoBioDB uses its own implementation of the model to estimate the coordinates.
 
-* [Paleomap Maker](http://portal.gplates.org/portal/paleomapmaker/)
+There is also an associated web service for visualizations of plate tectonic reconstructions called [Paleomap Maker](http://portal.gplates.org/portal/paleomapmaker/)
 
-Web service for visualizations of plate tectonic reconstructions.
 
 ---
 
