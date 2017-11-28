@@ -2,6 +2,8 @@
 
 ## Background
 
+_**Please note: this challenge is exclusively for the high school and Brown Scholars teams.**_
+
 Museums have incredible collections of cultural and natural heritage, and the American Museum of Natural History is a prime example; however AMNH has also been an active research and education institution throughout its nearly 150 year history. The museum has undertaken over 700 expeditions since it was established and collected 33 million specimens from all over the world (and beyond). But who are the scientists, explorers, and researchers doing the collecting and exploring? This challenge is all about the people who chart the frontiers of nature and science, and understanding their roles and contributions at the museum.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/teddy_timeline.png)
