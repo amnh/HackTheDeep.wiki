@@ -28,4 +28,5 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes): Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together (**2-3 solutions**) {_David Kohn_} **_{Enhancing Education}_**
 
-* [**The Story of Natural History**](https://github.com/amnh/HackTheStacks/wiki/The-Story-of-Natural-History): Create A Narrative that Answers the Question: "What is Natural History?" (**As many solutions as needed**) {_Mike Caprio_} **_{Enhancing Education}_**
+* [**The Story of Natural History**](https://github.com/amnh/HackTheStacks/wiki/The-Story-of-Natural-History): Tell the Story of a Prominent Scientist, Explorer, or Researcher from the Museum (**As many solutions as needed**) {_Chris Johnson_} **_{Enhancing Education}_**
+
