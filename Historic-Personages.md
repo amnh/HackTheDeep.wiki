@@ -58,7 +58,7 @@ Some possible solutions might be:
 
 ## Resources
 
-* [AMNH Research](http://www.amnh.org/our-research): Every area of study at the museum is listed here in the "Our Research" section of amnh.org, and you can explore each of those sections in depth to learn more.
+* [Teddy Roosevelt Timeline](https://www.amnh.org/exhibitions/permanent-exhibitions/theodore-roosevelt-memorial/theodore-roosevelt-memorial-hall/roosevelt-timeline/young-naturalist): This is a comprehensive example relating all of the well documented aspects of the life and times of the 26th President of the United States.
 * [AMNH Press Center](http://www.amnh.org/about-the-museum/press-center/(category)/science/(year)/any): Our Press Center publishes all the latest discoveries and learnings from our studies.
 * [AMNH.tv](http://www.amnh.org/explore/amnh.tv): Videos of latest discoveries and learnings.
 * [Biodiversity Heritage Library Flickr](https://www.flickr.com/photos/biodivlibrary/): Tens of thousands of images from BHL, all linked back to their site (possibly accessible via [BHL's API](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl)?)
@@ -72,4 +72,4 @@ Some possible solutions might be:
 
 (n solutions) {Chris Johnson} ?? ---DALIO FOUNDATION, MAKE IT OCEANS CENTRIC; FOR BROWN SCHOLARS AND HIGH SCHOOLERS---
 
-[Teddy Roosevelt Timeline](https://www.amnh.org/exhibitions/permanent-exhibitions/theodore-roosevelt-memorial/theodore-roosevelt-memorial-hall/roosevelt-timeline/young-naturalist)
+
