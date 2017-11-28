@@ -66,12 +66,3 @@ Some possible solutions might be:
 * [Biodiversity Heritage Library Flickr](https://www.flickr.com/photos/biodivlibrary/): Tens of thousands of images from BHL, all linked back to their site (possibly accessible via [BHL's API](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl)?)
 * [The Encyclopedia of Life](http://eol.org/): An incredible online resource all about life on Earth, which also links back to BHL in many instances
 * Any other publicly available, unrestricted by license content!
-
-
-
-
-
-
-(n solutions) {Chris Johnson} ?? ---DALIO FOUNDATION, MAKE IT OCEANS CENTRIC; FOR BROWN SCHOLARS AND HIGH SCHOOLERS---
-
-
