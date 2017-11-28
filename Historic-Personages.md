@@ -9,10 +9,9 @@ _**The Teddy Roosevelt Interactive Timeline at amnh.org**_
 
 Below is a list, which is by no means exhaustive, of the more prominent people in marine exploration who have an association with AMNH. 
 
-    Libby Hyman            William Beebe
-    Horace W. Stunkard     William K. Emerson
-    Dorothy E. Bliss       Judith E. Winston
-    Paula Mikkelson        Roy Waldo Miner
+    Libby Hyman            William Beebe            Horace W. Stunkard     William K. Emerson
+    Dorothy E. Bliss       Judith E. Winston        Paula Mikkelson        Roy Waldo Miner
+
     Ethel Tobach (technically not in the Division but she was extremely influential)
 
 
