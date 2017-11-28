@@ -1,12 +1,11 @@
-Understand more historical info about prominent museum personages (scientists, researchers, explorers) from the past, and create metadata for the number of species they described, where they collected, where their material ended up. Maybe we could also scan all our accessions and OCR it and from that pull data together for the collections collected or donated by a given person? We don't really have all that.
+## Background
 
-Here is a list, which is by no means exhaustive, but it is the more prominent people that were in the marine field and somehow associated with AMNH. I like the Teddy format, but because there is probably little video footage of or about these folks, perhaps if you click on the timeline, it could open up to more detailed information about that bit. 
+Museums have incredible collections of cultural and natural heritage, and the American Museum of Natural History is a prime example; however AMNH has also been an active research and education institution throughout its nearly 150 year history. The museum has undertaken over 700 expeditions since it was established and collected 33 million specimens from all over the world (and beyond). But who are the scientists, explorers, and researchers doing the collecting and exploring? This challenge is all about the people who chart the frontiers of nature and science, and understanding their roles and contributions at the museum.
 
-Also, what would be very nice is if their research could somehow be highlighted: 
+![](https://github.com/amnh/HackTheDeep/blob/master/images/teddy_timeline.png)
+_**Images from the BHL Flickr collection**_
 
-list the species that were described 
-the number of and links to the publications they produced 
-something notable, like the Miner Coral Reef display project
+Below is a list, which is by no means exhaustive, of the more prominent people in marine exploration who have an association with AMNH. 
 
 * Libby Hyman
 * William Beebe
@@ -16,8 +15,63 @@ something notable, like the Miner Coral Reef display project
 * Judith E. Winston
 * Paula Mikkelson
 * Roy Waldo Miner
+* Ethel Tobach (technically not in the Division but she was extremely influential)
 
-In addition to this, although Ethel Tobach wasn't in our division, she was super influential and has passed away - we don't have anything dedicated to her, which is kind of awful.
+
+
+Tell the world about natural history through the creation of compelling narratives and visualizations of stories, imagery, and data from AMNH. _**This is an open-ended design challenge. The only requirement is that your project must come in the form of an app, a visualization, a video, an infographic, or some other interactive media, and is not to exceed 3 minutes if it has a fixed playback length.**_
+
+Here is an example of a similar storytelling challenge posed by NASA - "Why We Explore": 
+* [Space Apps Challenge - "Why We Explore"](https://2013.spaceappschallenge.org/challenge/why-we-explore/)
+* [Challenge Solutions](https://2013.spaceappschallenge.org/challenge/why-we-explore/#projects)
+* [NASA's Statements on Areas of Exploration](http://www.nasa.gov/exploration/whyweexplore/why_we_explore_main.html)
+
+---
+
+## Solutions
+
+We would like to understand more historical info about these prominent museum personages from the past, and create metadata for the number of species they described, where in the world they explored and collected, where their collected specimens ended up.
+
+Also, what would be very nice is if their research could somehow be highlighted: 
+
+list the species that were described 
+the number of and links to the publications they produced 
+something notable, like the Miner Coral Reef display project
+
+I like the Teddy format, but because there is probably little video footage of or about these folks, perhaps if you click on the timeline, it could open up to more detailed information about that bit. 
+
+Maybe we could also scan all our accessions and OCR it and from that pull data together for the collections collected or donated by a given person? We don't really have all that.
+
+    * What do we gain from studying natural history?
+    * What disciplines and studies relate to natural history?
+    * AMNH Expeditions - A historical overview
+    * AMNH Expeditions – What do we learn from exploring and collecting?
+    * The importance of conservation
+    * Understand how particular specimens collected by a given person contributed to science by finding reference to them in subsequent scientific papers
+
+Some possible solutions might be:
+
+* _**An interactive app, visualization, or series of infographics that depicts the historic personages, data about their collections, and their impact on the museum throughout history.**_ What's the best way to present this data about their careers?
+
+* _**Develop a microsite which tells the story of the life and career of a historic personage.**_ What can we learn about these scientists and explorers and why they were interested in the particular specimens they collected?
+
+* _**Anything else you can think of!**_
+
+---
+
+## Resources
+
+* [AMNH Research](http://www.amnh.org/our-research): Every area of study at the museum is listed here in the "Our Research" section of amnh.org, and you can explore each of those sections in depth to learn more.
+* [AMNH Press Center](http://www.amnh.org/about-the-museum/press-center/(category)/science/(year)/any): Our Press Center publishes all the latest discoveries and learnings from our studies.
+* [AMNH.tv](http://www.amnh.org/explore/amnh.tv): Videos of latest discoveries and learnings.
+* [Biodiversity Heritage Library Flickr](https://www.flickr.com/photos/biodivlibrary/): Tens of thousands of images from BHL, all linked back to their site (possibly accessible via [BHL's API](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl)?)
+* [The Encyclopedia of Life](http://eol.org/): An incredible online resource all about life on Earth, which also links back to BHL in many instances
+* Any other publicly available, unrestricted by license content!
+
+
+
+
+
 
 (n solutions) {Chris Johnson} ?? ---DALIO FOUNDATION, MAKE IT OCEANS CENTRIC; FOR BROWN SCHOLARS AND HIGH SCHOOLERS---
 
