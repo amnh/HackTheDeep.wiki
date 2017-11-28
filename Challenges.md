@@ -10,6 +10,8 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 ---
 
+* [**Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Historic-Personages): Tell the Story of a Prominent Scientist, Explorer, or Researcher from the Museum (**As many solutions as needed**) {_Chris Johnson_} **_{Enhancing Education}_**
+
 * [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**4 solutions**) {_Jen Cwiok_} **_{Expanding Public Access}_**
 
 * [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Create Engaging Experiences (**As many solutions as needed**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
@@ -27,6 +29,4 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 * [**Snippet Search**](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search): Build an Improved Interface on DSpace to Add Context to Keyword Searches and Provide "Snippet" Search Results (**1 solution**) {_Mai Reitmeyer_} **_{Improving AMNH Research}_**
 
 * [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes): Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together (**2-3 solutions**) {_David Kohn_} **_{Enhancing Education}_**
-
-* [**The Story of Natural History**](https://github.com/amnh/HackTheStacks/wiki/The-Story-of-Natural-History): Tell the Story of a Prominent Scientist, Explorer, or Researcher from the Museum (**As many solutions as needed**) {_Chris Johnson_} **_{Enhancing Education}_**
 
