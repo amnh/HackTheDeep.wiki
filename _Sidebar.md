@@ -5,7 +5,7 @@
 * [**Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Historic-Personages)
 * [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections)
 * [**Marine Fossil Identifier**](https://github.com/amnh/HackTheDeep/wiki/Marine-Fossil-Identifier)
-* [** **](https://github.com/amnh/HackTheDeep)
+* [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks)
 * [** **](https://github.com/amnh/HackTheDeep/)
 * [** **](https://github.com/amnh/HackTheDeep/)
 * [** **](https://github.com/amnh/HackTheDeep/)
