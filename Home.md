@@ -2,7 +2,7 @@ Proposed challenges are listed below. Each of these challenges has a museum stak
 
 We will narrow this list down to a maximum 10 challenges.
 
-https://github.com/amnh/HackTheDeep/blob/master/images/American-Museum-of-Natural-History-New-York-blue-whale.jpg
+![](https://github.com/amnh/HackTheDeep/blob/master/images/American-Museum-of-Natural-History-New-York-blue-whale.jpg)
 
 ## Selected Challenges
 
