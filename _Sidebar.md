@@ -1,4 +1,4 @@
-![](https://github.com/amnh/HackTheDeep/blob/master/images/hack-the-stacks_hackathon-2016_body_large.png)
+![](https://github.com/amnh/HackTheDeep/blob/master/images/whale.jpg)
 
 ### [Challenges](https://github.com/amnh/HackTheDeep/wiki/Challenges)
 
