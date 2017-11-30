@@ -28,22 +28,17 @@ We will narrow this list down to a maximum 10 challenges.
 
 ## Strong Candidates
 
-* 
-
 * [**Looking for Trees in the Forest**]: Identify the parts of an evolutionary tree that don't fit, the results of poor -- or poorly assembled -- data. Could potentially be turned into a "game" along the lines of Open-Phylo as described on Biomedcentral. (This will be a pattern-recognition exercise, where the patterns are all Newick files) (**n solutions**) {_Aaron Heiss_} **_??_**
 
 * [**Jellyfish Inspector**]: Machine learning to help with classifying cnidarians
 Reclassify images from literature
 Possibly use crowdsourcing to help add "objectivity"
 
-
-
 Library API
 	Get list of journals for specific nematocyst / cnidarian related articles
 
 Other online data sources to get additional images
 	Identify other publications that have nematocyst articles that can be collected
-
 
 1) Must identify the capsule within the image
 2) Must orient the capsule to the same direction
