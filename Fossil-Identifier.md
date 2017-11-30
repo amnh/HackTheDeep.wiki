@@ -1,0 +1,17 @@
+The idea is to identify fragmented pieces of shells, bivalves, trilobytes. The theory is that we could take a 3D model of an organism, then programmatically "shatter" it into pieces, and randomly rotate the shattered pieces to generate a training set of images that could possibly identify the fragment.
+
+CSG - using booleans to split, specific libraraes
+
+OpenVDB
+
+Animation libraries, check for open source, Disney, Dreamworks, Pixar
+
+How much data is there? - photographed and digitized fragments
+
+get Nvidia in the door
+
+
+It takes time to train with the rigs, even in the 24 hours hackathon timeframe
+
+Experiment with image segmentation - algorithm OFX image seg based on a paper
+
