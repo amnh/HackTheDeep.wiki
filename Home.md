@@ -2,6 +2,8 @@ Proposed challenges are listed below. Each of these challenges has a museum stak
 
 We will narrow this list down to a maximum 10 challenges.
 
+https://github.com/amnh/HackTheDeep/blob/master/images/American-Museum-of-Natural-History-New-York-blue-whale.jpg
+
 ## Selected Challenges
 
 1) [**Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Historic-Personages): Understand more historical info about prominent museum personages (scientists, researchers, explorers) from the past, and create metadata for the number of species they described, where they collected, where their material ended up. Maybe we could also scan all our accessions and OCR it and from that pull data together for the collections collected or donated by a given person? We don't really have all that. (**n solutions**) {[_Chris Johnson_](https://github.com/amnh/HackTheDeep/wiki/Chris-Johnson)} **_??_**  ---DALIO FOUNDATION, MAKE IT OCEANS CENTRIC; FOR BROWN SCHOLARS AND HIGH SCHOOLERS---
