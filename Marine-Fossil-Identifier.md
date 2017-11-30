@@ -15,3 +15,6 @@ It takes time to train with the rigs, even in the 24 hours hackathon timeframe
 
 Experiment with image segmentation - algorithm OFX image seg based on a paper
 
+**What is imperative about the investigation of the challenge for this line of research? (Does it overcome a major obstacle, et cetera)**
+
+**How will succeeding at this challenge impact science overall?**
