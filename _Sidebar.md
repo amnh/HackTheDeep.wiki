@@ -1,5 +1,3 @@
-![](https://github.com/amnh/HackTheDeep/blob/master/images/whale.jpg)
-
 ### [Challenges](https://github.com/amnh/HackTheDeep/wiki/Challenges)
 
 * [**Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Historic-Personages)
@@ -24,3 +22,5 @@
 * [**Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Aaron-Heiss)
 
 ### [Home](https://github.com/amnh/HackTheDeep/wiki)
+
+![](https://github.com/amnh/HackTheDeep/blob/master/images/whale.jpg)
