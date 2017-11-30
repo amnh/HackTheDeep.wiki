@@ -6,7 +6,7 @@
 * [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections)
 * [**Marine Fossil Identifier**](https://github.com/amnh/HackTheDeep/wiki/Marine-Fossil-Identifier)
 * [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks)
-* [** **](https://github.com/amnh/HackTheDeep/)
+* [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria)
 * [** **](https://github.com/amnh/HackTheDeep/)
 * [** **](https://github.com/amnh/HackTheDeep/)
 * [** **](https://github.com/amnh/HackTheDeep/)
