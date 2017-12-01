@@ -1,14 +1,14 @@
 The idea is to identify fragmented pieces of shells, bivalves, trilobytes. The theory is that we could take a 3D model of an organism, then programmatically "shatter" it into pieces, and randomly rotate the shattered pieces to generate a training set of images that could possibly identify the fragment.
 
 **Subproject 1:**
-*** 2 million year-old mollusck communities--**
+**2 million year-old mollusck communities**
 **What is needed:**
 
 * 3D models of 1) gastropod sp. A, 2) bivalve sp. A, need to be stl or ply files?
 
 * Set of images of just specimens of gastropod sp. A, different orientations, different degrees of fragmentation
 
-Set of images of known mix of specimens including gastropod sp. A, different orientations, different degrees of fragmentation
+* Set of images of known mix of specimens including gastropod sp. A, different orientations, different degrees of fragmentation
 
 **Subproject 2:**
 **400-million-year-old trilobites**
@@ -16,7 +16,7 @@ Set of images of known mix of specimens including gastropod sp. A, different ori
 
 * 3D models of _Cryptolithus_ 1) cephalon (head), 2) thoracic segments, 3) pygidium (tail)
 
-Set of images of just one cephala, different orientations, different degrees of fragmentation
+* Set of images of just one cephala, different orientations, different degrees of fragmentation
 
 * Set of images of known mix of specimens including all Cryptolithus parts, different orientations, different degrees of fragmentation
 
