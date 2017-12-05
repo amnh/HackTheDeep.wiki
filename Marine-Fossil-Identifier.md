@@ -2,6 +2,7 @@ The idea is to identify fragmented pieces of shells, bivalves, trilobytes. The t
 
 **Subproject 1:**
 **2 million year-old mollusck communities**
+
 **What is needed:**
 
 * 3D models of 1) _Lirobitticum rugatum_ (gastropod), 2) _Cyclocardia occidentalis_ (bivalve), need to be stl or ply files?
@@ -14,6 +15,7 @@ The idea is to identify fragmented pieces of shells, bivalves, trilobytes. The t
 
 **Subproject 2:**
 **400-million-year-old trilobites**
+
 **What is needed:**
 
 * 3D models of _Cryptolithus_ 1) cephalon (head), 2) thoracic segments, 3) pygidium (tail)
