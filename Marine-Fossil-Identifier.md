@@ -4,7 +4,7 @@ The idea is to identify fragmented pieces of shells, bivalves, trilobytes. The t
 **2 million year-old mollusck communities**
 **What is needed:**
 
-* 3D models of 1) Lirobitticum rugatum, 2) Cyclocardia occidentalis, need to be stl or ply files?
+* 3D models of 1) _Lirobitticum rugatum_ (gastropod), 2) _Cyclocardia occidentalis_ (bivalve), need to be stl or ply files?
 
 * Set of images of just specimens of _Lirobitticum rugatum_, different orientations, different degrees of fragmentation
 
