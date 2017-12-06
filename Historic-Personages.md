@@ -16,7 +16,15 @@ Below is a list, which is by no means exhaustive, of the more prominent people i
 
     * Ethel Tobach (technically not in the Division but she was extremely influential)
 
-
+* Libbie Hyman -- rich description: http://data.library.amnh.org/archives-authorities/id/amnhp_1001061 
+* Horace W. Stunkard -- short bio: http://data.library.amnh.org/archives-authorities/id/amnhp_1002026 
+* Dorothy E. Bliss -- has a decent bio: http://data.library.amnh.org/archives-authorities/id/amnhp_1000209 
+* Judith E. Winston -- needs research: http://data.library.amnh.org/archives-authorities/id/amnhp_1002277 
+* Paula Mikkelson -- needs research: http://data.library.amnh.org/archives-authorities/id/amnhp_1001433 
+* William Beebe -- needs research: http://data.library.amnh.org/archives-authorities/id/amnhp_1000145 
+* William K. Emerson -- needs research: http://data.library.amnh.org/archives-authorities/id/amnhp_1000652 
+* Roy Waldo Miner -- needs research: http://data.library.amnh.org/archives-authorities/id/amnhp_1001450 
+* Ethel Tobach -- could use more research: http://data.library.amnh.org/archives-authorities/id/amnhp_1002102 
 
 Tell the world about natural history through the creation of compelling narratives and visualizations of stories, imagery, and data from AMNH. _**This is an open-ended design challenge. The only requirement is that your project must come in the form of an app, a visualization, a video, an infographic, or some other interactive media, and is not to exceed 3 minutes if it has a fixed playback length.**_
 
