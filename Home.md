@@ -32,7 +32,7 @@ We will narrow this list down to a maximum 10 challenges.
 
 ## Strong Candidates
 
-* [**Looking for Trees in the Forest**]: Identify the parts of an evolutionary tree that don't fit, the results of poor -- or poorly assembled -- data. Could potentially be turned into a "game" along the lines of Open-Phylo as described on Biomedcentral. (This will be a pattern-recognition exercise, where the patterns are all Newick files) (**n solutions**) {_Aaron Heiss_} **_??_**
+* [**Trees in the Genetic Forest**](https://github.com/amnh/HackTheDeep/wiki/Trees-In-The-Genetic-Forest): Identify the parts of an evolutionary tree that don't fit, the results of poor -- or poorly assembled -- data. Could potentially be turned into a "game" along the lines of Open-Phylo as described on Biomedcentral. (This will be a pattern-recognition exercise, where the patterns are all Newick files) (**n solutions**) {_Aaron Heiss_} **_??_**
 
 * [**Jellyfish Inspector**]: Machine learning to help with classifying cnidarians
 Reclassify images from literature
