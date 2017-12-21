@@ -28,6 +28,9 @@ Help us tell the world about the prominent women scientists and explorers who ch
 
 We would like to understand more of the historical info about these prominent museum personages from the past, and create metadata for the number of species they described, where in the world they explored and collected, and where their collected specimens ended up. Also, we would like it if their research could somehow be highlighted; this could be: listing the species that they described, showing the number of and links to the publications they produced, or something else notable, like the a famous exhibit akin to the Miner coral reef display.
 
+![](https://github.com/amnh/HackTheDeep/blob/master/images/coral_reef_group.jpg)
+_**[Dr. Miner and Mr. Olsen inspecting Coral Reef Group, Hall of Ocean Life, June, 1934](http://lbry-web-007.amnh.org/digital/items/show/46865)**_
+
 I like the Teddy format, but because there is probably little video footage of or about these folks, perhaps if you click on the timeline, it could open up to more detailed information about that bit. 
 
 Maybe we could also scan all our accessions and OCR it and from that pull data together for the collections collected or donated by a given person? We don't really have all that.
