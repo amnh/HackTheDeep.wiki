@@ -11,9 +11,9 @@ _**The Teddy Roosevelt Interactive Timeline at amnh.org**_
 
 Below is a list, which is by no means exhaustive, of the more prominent people in marine exploration who have an association with AMNH. 
 
-    * Libbie Hyman         * Eugenie Clark         * Evelyn Shaw           * Clare Kellogg Stout
+    * Libbie Hyman         * Eugenie Clark         * Evelyn Shaw           * Angelina Messina
     * Dorothy E. Bliss     * Judith E. Winston     * Paula Mikkelson       * Arlene Tucker
-    * Angelina Messina
+    * Clare Kellogg Stout
 
 * Libbie Hyman -- rich description: http://data.library.amnh.org/archives-authorities/id/amnhp_1001061 
 * Dorothy E. Bliss -- has a decent bio: http://data.library.amnh.org/archives-authorities/id/amnhp_1000209 
