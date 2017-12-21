@@ -26,21 +26,18 @@ Help us tell the world about the prominent women scientists and explorers who ch
 
 ## Solutions
 
-We would like to understand more of the historical info about these prominent museum personages from the past, and create metadata for the number of species they described, where in the world they explored and collected, and where their collected specimens ended up. Also, we would like it if their research could somehow be highlighted; this could be: listing the species that they described, showing the number of and links to the publications they produced, or something else notable, like the a famous exhibit akin to the Miner coral reef display.
+The [AMNH Research Library](https://www.amnh.org/our-research/research-library), its new Metasearch tool and its [API Portal](https://github.com/amnh-library/API-Portal) will be invaluable resources for this challenge as you dive into the past. You will be able to integrate the new REST API provided by the Library to display all catalogued information related to these historic personages.
+
+Ultimately we would like to understand more of the historical info about these prominent museum personages from the past, and create metadata for the number of species they described, where in the world they explored and collected, and where their collected specimens ended up. Also, we would like it if their research could somehow be highlighted; this could be: listing the species that they described, showing the number of and links to the publications they produced, or something else notable, like a famous exhibit akin to the Miner coral reef display.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/coral_reef_group.jpg)
 _**[Dr. Miner and Mr. Olsen inspecting Coral Reef Group, Hall of Ocean Life, June, 1934](http://lbry-web-007.amnh.org/digital/items/show/46865)**_
 
-I like the Teddy format, but because there is probably little video footage of or about these folks, perhaps if you click on the timeline, it could open up to more detailed information about that bit. 
+Try to think about these topics while you explore the past and examine the lives of these women scientists and researchers:
 
-Maybe we could also scan all our accessions and OCR it and from that pull data together for the collections collected or donated by a given person? We don't really have all that.
-
-    * What do we gain from studying natural history?
-    * What disciplines and studies relate to natural history?
-    * AMNH Expeditions - A historical overview of this person's explorations - are their specimens now on display?
-    * AMNH Expeditions – What do we learn from exploring and collecting?
-    * The importance of conservation
-    * Understand how particular specimens collected by a given person contributed to science by finding reference to them in subsequent scientific papers
+    * AMNH expeditions - Can you gather a historical overview of this person's explorations - where did their specimens come from and are they now on display? What were the goals of their expedition(s)?
+    * AMNH exhibitions - Is the work of this person part of an earlier exhibition, are their specimens still being displayed? 
+    * AMNH research - Can we understand how particular specimens collected by a given person contributed to science by finding reference to them in subsequent scientific papers?
 
 Some possible solutions might be:
 
@@ -54,9 +51,7 @@ Some possible solutions might be:
 
 ## Resources
 
-* [Teddy Roosevelt Timeline](https://www.amnh.org/exhibitions/permanent-exhibitions/theodore-roosevelt-memorial/theodore-roosevelt-memorial-hall/roosevelt-timeline/young-naturalist): This is a comprehensive example relating all of the well documented aspects of the life and times of the 26th President of the United States.
-* [AMNH Press Center](http://www.amnh.org/about-the-museum/press-center/(category)/science/(year)/any): Our Press Center publishes all the latest discoveries and learnings from our studies.
-* [AMNH.tv](http://www.amnh.org/explore/amnh.tv): Videos of latest discoveries and learnings.
+* [Teddy Roosevelt Timeline](https://www.amnh.org/exhibitions/permanent-exhibitions/theodore-roosevelt-memorial/theodore-roosevelt-memorial-hall/roosevelt-timeline/young-naturalist): This is a comprehensive example of an interactive timeline that relates all of the well documented aspects of the life and times of the 26th President of the United States.
 * [Biodiversity Heritage Library Flickr](https://www.flickr.com/photos/biodivlibrary/): Tens of thousands of images from BHL, all linked back to their site (possibly accessible via [BHL's API](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl)?)
 * [The Encyclopedia of Life](http://eol.org/): An incredible online resource all about life on Earth, which also links back to BHL in many instances
 * Any other publicly available, unrestricted by license content!
