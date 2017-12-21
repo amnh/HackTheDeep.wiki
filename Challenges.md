@@ -10,7 +10,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 ---
 
-* [**Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Historic-Personages): Tell the Story of a Prominent Scientist, Explorer, or Researcher from the Museum (**As many solutions as needed**) {_Chris Johnson_} **_{Enhancing Education}_**
+* [**Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Historic-Personages): Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher from the Museum (**As many solutions as needed**) {_Chris Johnson_} **_{Enhancing Education}_**
 
 * [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**4 solutions**) {_Jen Cwiok_} **_{Expanding Public Access}_**
 
