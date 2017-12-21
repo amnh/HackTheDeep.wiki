@@ -12,21 +12,18 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Historic-Personages): Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher from the Museum (**As many solutions as needed**) {_Chris Johnson_} **_{Enhancing Education}_**
 
-* [**AMNH API Portal**](https://github.com/amnh/HackTheStacks/wiki/AMNH-API-Portal): A Unified Online Gateway for AMNH APIs (**4 solutions**) {_Jen Cwiok_} **_{Expanding Public Access}_**
+* [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections): Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time. (**n solutions**) {_Chris Johnson_} **_{Improving AMNH Research}_**
 
-* [**Cabinet of Curiosities**](https://github.com/amnh/HackTheStacks/wiki/Cabinet-of-Curiosities): Use the Museum's Library and Special Collections to Create Engaging Experiences (**As many solutions as needed**) {_Rebecca Morgan_} **_{Expanding Public Access}_**
+* [**Marine Fossil Identifier**](https://github.com/amnh/HackTheDeep/wiki/Marine-Fossil-Identifier): Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Shells, Bivalves, Trilobites. (**n solutions**) {_Melanie Hopkins_} **_{Improving AMNH Research}_**
 
-* [**Expedition Tracker**](https://github.com/amnh/HackTheStacks/wiki/Expedition-Tracker): Build an ArchivesSpace Integrated Tool to Track/Manage Fieldnotes / Expedition Media (**2 solutions**) {_Greg Raml_} **_{Improving AMNH Research}_**
+* [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks): Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections. (**2n solutions**) {_Aaron Heiss_} **_{Improving AMNH Research}_**
 
-* [**Find the Hidden Object**](https://github.com/amnh/HackTheStacks/wiki/Find-the-Hidden-Object): Use Computer Vision, Shape and Object Recognition to Tag Images with Richer Metadata (**3 solutions**) {_Stacy Schiff_} **_{Improving AMNH Research}_**
+* [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria): Build Simulations to Model the Effect of a Hurricane on Objects Drifting in the Ocean. (**n solutions**) {_David Lindo_} **_{}_**
+
+* [**The Great Pacific Garbage Patch**](https://github.com/amnh/HackTheDeep/wiki/The-Great-Pacific-Garbage-Patch): Map, animate, and quantify geographical sources and travel time scales of plastic found in the GPGP. We have data of plastic locations and ocean model data of ocean currents to backtrack from sinks to sources. (**n solutions**) {_David Lindo_} **_{Enhancing Education}_**
+
 
 * [**Library Metasearch**](https://github.com/amnh/HackTheStacks/wiki/Library-Metasearch): Create a Unified Interface to Browse All Internal and External Reference Descriptions ("Instant Answers") (**4-5 solutions**) {_Iris Lee_} **_{Expanding Public Access}_**
-
-* [**Mine For Specimens**](https://github.com/amnh/HackTheStacks/wiki/Mine-For-Specimens): Discover and Dynamically Create Reference Links Between Publications and Catalogued Specimens (**3 solutions**) {_Mai Reitmeyer_} **_{Improving AMNH Research}_**
-
-* [**Museum Time Machine**](https://github.com/amnh/HackTheStacks/wiki/Museum-Time-Machine): Create a User Experience that Virtually "Recreates" the Museum at Various Points in History (**2-3 solutions**) {_Tom Baione_} **_{Enhancing Education}_**
-
-* [**Snippet Search**](https://github.com/amnh/HackTheStacks/wiki/Snippet-Search): Build an Improved Interface on DSpace to Add Context to Keyword Searches and Provide "Snippet" Search Results (**1 solution**) {_Mai Reitmeyer_} **_{Improving AMNH Research}_**
 
 * [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes): Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together (**2-3 solutions**) {_David Kohn_} **_{Enhancing Education}_**
 
