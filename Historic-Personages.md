@@ -35,9 +35,9 @@ _**[Dr. Miner and Mr. Olsen inspecting Coral Reef Group, Hall of Ocean Life, Jun
 
 Try to think about these topics while you explore the past and examine the lives of these women scientists and researchers:
 
-    * AMNH expeditions - Can you gather a historical overview of this person's explorations - where did their specimens come from and are they now on display? What were the goals of their expedition(s)?
-    * AMNH exhibitions - Is the work of this person part of an earlier exhibition, are their specimens still being displayed? 
-    * AMNH research - Can we understand how particular specimens collected by a given person contributed to science by finding reference to them in subsequent scientific papers?
+* AMNH expeditions - Can you gather a historical overview of this person's explorations - where did their specimens come from and are they now on display? What were the goals of their expedition(s)?
+* AMNH exhibitions - Is the work of this person part of an earlier exhibition, are their specimens still being displayed? 
+* AMNH research - Can we understand how particular specimens collected by a given person contributed to science by finding reference to them in subsequent scientific papers?
 
 Some possible solutions might be:
 
