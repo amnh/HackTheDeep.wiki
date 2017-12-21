@@ -18,6 +18,8 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks): Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections. (**2n solutions**) {_Aaron Heiss_}
 
+* [**Jellyfish Inspector**]: Use Computer Vision and Machine Learning to Reclassify Cnidarians. (**2n solutions**) {_Fani Rodriguez_}
+
 * [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria): Build Simulations to Model the Effect of a Hurricane on Objects Drifting in the Ocean. (**n solutions**) {_David Lindo_}
 
 * [**The Great Pacific Garbage Patch**](https://github.com/amnh/HackTheDeep/wiki/The-Great-Pacific-Garbage-Patch): Map, Animate, and Quantify Sources and Travel Times of Plastic Found in the Gyres. (**n solutions**) {_David Lindo_}
