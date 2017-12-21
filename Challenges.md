@@ -10,20 +10,16 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 ---
 
-* [**Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Historic-Personages): Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher from the Museum (**As many solutions as needed**) {_Chris Johnson_} **_{Enhancing Education}_**
+* [**Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Historic-Personages): Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher from the Museum (**As many solutions as needed**) {_Chris Johnson_}
 
-* [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections): Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time. (**n solutions**) {_Chris Johnson_} **_{Improving AMNH Research}_**
+* [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections): Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time. (**n solutions**) {_Chris Johnson_}
 
-* [**Marine Fossil Identifier**](https://github.com/amnh/HackTheDeep/wiki/Marine-Fossil-Identifier): Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Shells, Bivalves, Trilobites. (**n solutions**) {_Melanie Hopkins_} **_{Improving AMNH Research}_**
+* [**Marine Fossil Identifier**](https://github.com/amnh/HackTheDeep/wiki/Marine-Fossil-Identifier): Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Shells, Bivalves, Trilobites. (**n solutions**) {_Melanie Hopkins_}
 
-* [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks): Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections. (**2n solutions**) {_Aaron Heiss_} **_{Improving AMNH Research}_**
+* [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks): Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections. (**2n solutions**) {_Aaron Heiss_}
 
-* [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria): Build Simulations to Model the Effect of a Hurricane on Objects Drifting in the Ocean. (**n solutions**) {_David Lindo_} **_{}_**
+* [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria): Build Simulations to Model the Effect of a Hurricane on Objects Drifting in the Ocean. (**n solutions**) {_David Lindo_}
 
-* [**The Great Pacific Garbage Patch**](https://github.com/amnh/HackTheDeep/wiki/The-Great-Pacific-Garbage-Patch): Map, animate, and quantify geographical sources and travel time scales of plastic found in the GPGP. We have data of plastic locations and ocean model data of ocean currents to backtrack from sinks to sources. (**n solutions**) {_David Lindo_} **_{Enhancing Education}_**
+* [**The Great Pacific Garbage Patch**](https://github.com/amnh/HackTheDeep/wiki/The-Great-Pacific-Garbage-Patch): Map, Animate, and Quantify Sources and Travel Times of Plastic Found in the Gyres. (**n solutions**) {_David Lindo_}
 
-
-* [**Library Metasearch**](https://github.com/amnh/HackTheStacks/wiki/Library-Metasearch): Create a Unified Interface to Browse All Internal and External Reference Descriptions ("Instant Answers") (**4-5 solutions**) {_Iris Lee_} **_{Expanding Public Access}_**
-
-* [**The Evolution of Darwin's Notes**](https://github.com/amnh/HackTheStacks/wiki/The-Evolution-of-Darwin's-Notes): Use Computer Vision to Explore Darwin's Own "Excised" Notes on Evolution and Piece Them Together (**2-3 solutions**) {_David Kohn_} **_{Enhancing Education}_**
 
