@@ -6,10 +6,12 @@ _**Please note: this challenge is exclusively for high school and Brown Scholars
 
 Museums contain incredible collections of cultural and natural heritage, and the American Museum of Natural History is a prime example; however AMNH has also been an active research and education institution throughout its nearly 150 year history. The museum has undertaken over 700 expeditions since it was established and has collected 33 million specimens from all over the world (and beyond). But who are the scientists, explorers, and researchers doing the collecting and exploring? This challenge is all about the people who chart the frontiers of nature and science, and understanding their roles and contributions at the museum.
 
+In collaboration with the New York-based Women in Natural Sciences Chapter of the Association for Women in Science and the AMNH Research Library, the aim of this challenge is to explore not only the scientific significance of particular individuals' work, and also to place their work in social and political contexts and examine the difficulties of working in the sciences as a member of an underrepresented group. We hope that an extensive biographical exploration will highlight aspects of the individual's passion for the subjects they studied, as well as revealing supporting and/or opposing influences on their work.
+
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/teddy_timeline.png)
 _**The Teddy Roosevelt Interactive Timeline at amnh.org**_
 
-Below is a list, which is by no means exhaustive, of the more prominent people in marine exploration who have an association with AMNH. 
+Below is a list, which is by no means exhaustive, of the more prominent women in marine exploration who have an association with AMNH.
 
     * Libbie Hyman         * Eugenie Clark         * Evelyn Shaw           * Angelina Messina
     * Dorothy E. Bliss     * Judith E. Winston     * Paula Mikkelson       * Arlene Tucker
