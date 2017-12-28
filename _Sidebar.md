@@ -1,6 +1,6 @@
 ### [Challenges](https://github.com/amnh/HackTheDeep/wiki/Challenges)
 
-* [**Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Historic-Personages)
+* [**Untold Stories of Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Untold-Stories-of-Historic-Personages)
 * [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections)
 * [**Marine Fossil Identifier**](https://github.com/amnh/HackTheDeep/wiki/Marine-Fossil-Identifier)
 * [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks)
