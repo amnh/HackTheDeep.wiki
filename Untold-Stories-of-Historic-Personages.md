@@ -28,7 +28,7 @@ Help us tell the world about the prominent women scientists and explorers who ch
 
 ## Solutions
 
-The [AMNH Research Library](https://www.amnh.org/our-research/research-library), its new Metasearch tool and its [API Portal](https://github.com/amnh-library/API-Portal) will be invaluable resources for this challenge as you dive into the past. You will be able to integrate the new REST API provided by the Library to display all catalogued information related to these historic personages.
+The [AMNH Research Library](https://www.amnh.org/our-research/research-library), its new Metasearch tool and its [API Portal](https://github.com/amnh-library/API-Portal) will be invaluable resources for this challenge as you dive into the past. You will be able to integrate the new REST API provided by the Library to display all catalogued information related to these historic personages. _**Critical to note: it is very important to provide proper citations from primary sources that are verified, like the Research Library (not Wikipedia or other online media outlets). A Research Library orientation session will be scheduled with all high school teams prior to the hackathon to explain in detail.**_ 
 
 Ultimately we would like to understand more of the historical info about these prominent museum personages from the past, and create metadata for the number of species they described, where in the world they explored and collected, and where their collected specimens ended up. Also, we would like it if their research could somehow be highlighted; this could be: listing the species that they described, showing the number of and links to the publications they produced, or something else notable, like a famous exhibit akin to the Miner coral reef display.
 
