@@ -6,7 +6,7 @@
 * [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks)
 * [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria)
 * [**The Great Pacific Garbage Patch**](https://github.com/amnh/HackTheDeep/wiki/The-Great-Pacific-Garbage-Patch)
-* [** **](https://github.com/amnh/HackTheDeep/)
+* [**Trilobite Vision**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Vision)
 * [** **](https://github.com/amnh/HackTheDeep/)
 * [** **](https://github.com/amnh/HackTheDeep/)
 * [** **](https://github.com/amnh/HackTheDeep/)
