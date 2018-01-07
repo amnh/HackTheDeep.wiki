@@ -7,7 +7,7 @@
 * [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria)
 * [**The Great Pacific Garbage Patch**](https://github.com/amnh/HackTheDeep/wiki/The-Great-Pacific-Garbage-Patch)
 * [**Trilobite Vision**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Vision)
-* [** **](https://github.com/amnh/HackTheDeep/)
+* [**Jellyfish Inspector**](https://github.com/amnh/HackTheDeep/wiki/Jellyfish-Inspector)
 * [** **](https://github.com/amnh/HackTheDeep/)
 * [** **](https://github.com/amnh/HackTheDeep/)
 
