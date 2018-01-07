@@ -2,7 +2,7 @@
 
 * [**Untold Stories of Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Untold-Stories-of-Historic-Personages)
 * [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections)
-* [**Marine Fossil Identifier**](https://github.com/amnh/HackTheDeep/wiki/Marine-Fossil-Identifier)
+* [**Virtual Fossil Fragmenter**](https://github.com/amnh/HackTheDeep/wiki/Virtual-Fossil-Fragmenter)
 * [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks)
 * [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria)
 * [**The Great Pacific Garbage Patch**](https://github.com/amnh/HackTheDeep/wiki/The-Great-Pacific-Garbage-Patch)
