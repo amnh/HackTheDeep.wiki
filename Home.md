@@ -22,7 +22,7 @@ We will narrow this list down to a maximum 10 challenges.
 
 7) [**Trilobite Vision**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Vision): Use computer vision to count the segments or identify other characteristics of trilobites. We have the AMNH trilobite database (where do these images come from? Do we have open data rights to them?). Ideally we want to detect large spines and link them to a particular identified segment. (Can the library API produce more trilobite images? From digital publications?) The goal is just to collect the data - then look at segmentation patterns through time, geo, et cetera. Possibly create an API for trilobite data? (**n solutions**) {_Melanie Hopkins_} **_??_**
 
-8) [**Jellyfish Inspector**]: Machine learning to help with classifying cnidarians. Reclassify images from literature. Possibly use crowdsourcing to help add "objectivity" Library API - Get list of journals for specific nematocyst / cnidarian related articles. Other online data sources to get additional images, Identify other publications that have nematocyst articles that can be collected: 1) Must identify the capsule within the image; 2) Must orient the capsule to the same direction.
+8) [**Jellyfish Inspector**](https://github.com/amnh/HackTheDeep/wiki/Jellyfish-Inspector): Machine learning to help with classifying cnidarians. Reclassify images from literature. Possibly use crowdsourcing to help add "objectivity" Library API - Get list of journals for specific nematocyst / cnidarian related articles. Other online data sources to get additional images, Identify other publications that have nematocyst articles that can be collected: 1) Must identify the capsule within the image; 2) Must orient the capsule to the same direction.
 
 9) ?
 
