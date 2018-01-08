@@ -5,7 +5,7 @@
 * [**Virtual Fossil Fragmenter**](https://github.com/amnh/HackTheDeep/wiki/Virtual-Fossil-Fragmenter)
 * [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks)
 * [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria)
-* [**The Great Pacific Garbage Patch**](https://github.com/amnh/HackTheDeep/wiki/The-Great-Pacific-Garbage-Patch)
+* [**Find The Plastic Flow**](https://github.com/amnh/HackTheDeep/wiki/Find-The-Plastic-Flow)
 * [**Trilobite Vision**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Vision)
 * [**Jellyfish Inspector**](https://github.com/amnh/HackTheDeep/wiki/Jellyfish-Inspector)
 * [** **](https://github.com/amnh/HackTheDeep/)
