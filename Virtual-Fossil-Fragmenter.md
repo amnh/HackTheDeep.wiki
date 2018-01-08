@@ -1,3 +1,7 @@
+> #### Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher from the Museum
+
+## Background
+
 The idea is to identify fragmented pieces of shells, bivalves, trilobytes. The theory is that we could take a 3D model of an organism, then programmatically "shatter" it into pieces, and randomly rotate the shattered pieces to generate a training set of images that could possibly identify the fragment.
 
 **Subproject 1:**
