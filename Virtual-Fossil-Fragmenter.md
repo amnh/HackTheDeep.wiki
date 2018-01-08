@@ -1,4 +1,4 @@
-> #### Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher from the Museum
+> #### Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Shells, Bivalves, Trilobites
 
 ## Background
 
