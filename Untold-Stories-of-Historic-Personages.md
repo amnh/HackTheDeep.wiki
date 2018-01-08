@@ -17,11 +17,6 @@ Below is a list, which is by no means exhaustive, of the more prominent women in
     * Eugenie Clark        * Evelyn Shaw          * Angelina Messina      * Arlene Tucker
     * Clare Kellogg Stout
 
-* [AMNH info on Libbie Hyman](http://data.library.amnh.org/archives-authorities/id/amnhp_1001061) 
-* [AMNH info on Dorothy E. Bliss](http://data.library.amnh.org/archives-authorities/id/amnhp_1000209)
-* [AMNH info on Judith E. Winston](http://data.library.amnh.org/archives-authorities/id/amnhp_1002277)
-* [AMNH info on Paula Mikkelson](http://data.library.amnh.org/archives-authorities/id/amnhp_1001433)
-
 Help us tell the world about the prominent women scientists and explorers who chronicled natural history for the museum by creating compelling online narratives and visualizations of stories, imagery, and data from AMNH. _**This is an open-ended  challenge. The only requirement is that your project must come in the form of an app, a visualization, an infographic, or some other type of interactive media on a web page.**_
 
 ---
@@ -56,4 +51,8 @@ Some possible solutions might be:
 * [Teddy Roosevelt Timeline](https://www.amnh.org/exhibitions/permanent-exhibitions/theodore-roosevelt-memorial/theodore-roosevelt-memorial-hall/roosevelt-timeline/young-naturalist): This is a comprehensive example of an interactive timeline that relates all of the well documented aspects of the life and times of the 26th President of the United States.
 * [Biodiversity Heritage Library Flickr](https://www.flickr.com/photos/biodivlibrary/): Tens of thousands of images from BHL, all linked back to their site (possibly accessible via [BHL's API](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl)?)
 * [The Encyclopedia of Life](http://eol.org/): An incredible online resource all about life on Earth, which also links back to BHL in many instances
+* [AMNH info on Libbie Hyman](http://data.library.amnh.org/archives-authorities/id/amnhp_1001061) 
+* [AMNH info on Dorothy E. Bliss](http://data.library.amnh.org/archives-authorities/id/amnhp_1000209)
+* [AMNH info on Judith E. Winston](http://data.library.amnh.org/archives-authorities/id/amnhp_1002277)
+* [AMNH info on Paula Mikkelson](http://data.library.amnh.org/archives-authorities/id/amnhp_1001433)
 * Any other publicly available, unrestricted by license content!
