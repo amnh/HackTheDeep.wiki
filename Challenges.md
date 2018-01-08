@@ -26,7 +26,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Trilobite Vision**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Vision): Use computer vision to count the segments of or identify other characteristics of trilobites. (**n solutions**) {_Melanie Hopkins_}
 
-* k
+* [**Painting the Ocean**]: Design Software or Tools that Identify the Path of a Particle or an Oil Spill Using Imagery.
 
 * l
 
