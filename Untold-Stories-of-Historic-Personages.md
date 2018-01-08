@@ -17,10 +17,10 @@ Below is a list, which is by no means exhaustive, of the more prominent women in
     * Dorothy E. Bliss     * Judith E. Winston     * Paula Mikkelson       * Arlene Tucker
     * Clare Kellogg Stout
 
-* Libbie Hyman -- rich description: http://data.library.amnh.org/archives-authorities/id/amnhp_1001061 
-* Dorothy E. Bliss -- has a decent bio: http://data.library.amnh.org/archives-authorities/id/amnhp_1000209 
-* Judith E. Winston -- needs research: http://data.library.amnh.org/archives-authorities/id/amnhp_1002277 
-* Paula Mikkelson -- needs research: http://data.library.amnh.org/archives-authorities/id/amnhp_1001433 
+* [AMNH info on Libbie Hyman](http://data.library.amnh.org/archives-authorities/id/amnhp_1001061) 
+* [AMNH info on Dorothy E. Bliss](http://data.library.amnh.org/archives-authorities/id/amnhp_1000209)
+* [AMNH info on Judith E. Winston](http://data.library.amnh.org/archives-authorities/id/amnhp_1002277)
+* [AMNH info on Paula Mikkelson](http://data.library.amnh.org/archives-authorities/id/amnhp_1001433)
 
 Help us tell the world about the prominent women scientists and explorers who chronicled natural history for the museum by creating compelling online narratives and visualizations of stories, imagery, and data from AMNH. _**This is an open-ended  challenge. The only requirement is that your project must come in the form of an app, a visualization, an infographic, or some other type of interactive media on a web page.**_
 
