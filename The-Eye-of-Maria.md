@@ -1,8 +1,8 @@
+> #### Build Simulations to Model the Effect of a Hurricane on Objects Drifting in the Ocean
 
+## Background
 
 Understand what would be the effect of the eye of a hurricane on any object drifting or sailing in the ocean. Use data of drifters released in the tropical Atlantic during summer 2016 and 2017. For a more complete dataset they can use http://www.aoml.noaa.gov/envids/gld/FtpInterpolatedInstructions.php. Hurricane pathways would be easy to find through http://www.nhc.noaa.gov. (**n solutions**) {_David Lindo_} **_??_**  ---GREAT---
-
-
 
 I initially used my own codes that involve using Runge Kutta 4 interpolation schemes (poorly commented codes I wrote in bash and awk, or in fortran). However, last couple of years the scale of my simulations has increased exponentially, both in physical size (from few km to basin scale) and in number of particles (from hundreds to millions). Therefore I am using open source packages such as tracPy https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fkthyng%2Ftracpy&data=01%7C01%7Cmcaprio%40amnh.org%7Cf6b3508155494e6f0bae08d53e775cfa%7Cbe0003e8c6b9496883aeb34586974b76%7C0&sdata=S77dIu24S2cBmYkRtVNiZojottJE68TKTLe8DAjoxcA%3D&reserved=0. I run this on NSF XSEDE. I can invite a couple of people to my project on XSEDE if needed, or write a short punchy proposal for extra computing time.
 
