@@ -17,7 +17,7 @@
 
 * [**Estefania Rodriguez**](https://github.com/amnh/HackTheDeep/wiki/Estefania-Rodriguez)
 * [**Melanie Hopkins**](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)
-* [**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Chris-Johnson)
+* [**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)
 * [**David Lindo**](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)
 * [**Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Aaron-Heiss)
 
