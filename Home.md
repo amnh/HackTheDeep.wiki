@@ -1,8 +1,10 @@
 ## Welcome To The Hack The Deep Challenge Wiki!
 
-Proposed challenges are listed below. Each of these challenges has a museum stakeholder listed as the owner, and will list a primary goal of either: expanding public access, improving AMNH research, or enhancing education.
+* [Challenges](https://github.com/amnh/HacktheDeep/wiki/Challenges)
+* [Online Resources And Data Sets](https://github.com/amnh/HacktheDinos/wiki/Online-Resources-And-Data-Sets)
+* [Code of Conduct](https://github.com/amnh/HacktheDinos/blob/master/README.md)
 
-We will narrow this list down to a maximum 10 challenges.
+---
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/American-Museum-of-Natural-History-New-York-blue-whale.jpg)
 
