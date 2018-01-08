@@ -1,4 +1,4 @@
-> #### Create A Worldwide Visualization Of The Museum's Collections Mapped Across Space And Time
+> #### Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time
 
 ## Background
 
