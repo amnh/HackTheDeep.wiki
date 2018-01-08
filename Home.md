@@ -1,5 +1,9 @@
 ## Welcome To The Hack The Deep Challenge Wiki!
 
+![](https://github.com/amnh/HackTheDeep/blob/master/images/American-Museum-of-Natural-History-New-York-blue-whale.jpg)
+
+---
+
 * [Challenges](https://github.com/amnh/HacktheDeep/wiki/Challenges)
 * [Online Resources And Data Sets](https://github.com/amnh/HacktheDinos/wiki/Online-Resources-And-Data-Sets)
 * [Code of Conduct](https://github.com/amnh/HacktheDinos/blob/master/README.md)
@@ -9,8 +13,6 @@ _**Make sure you have accepted your GitHub invitation and are on a team in the [
 If you are not already on it, sign up for the Slack and join channels related to your challenge / interests. 
 
 ---
-
-![](https://github.com/amnh/HackTheDeep/blob/master/images/American-Museum-of-Natural-History-New-York-blue-whale.jpg)
 
 The **Hack The Deep** challenge is a 24 hour solution-building event produced by [AMNH's BridgeUP: STEM](http://www.amnh.org/learn-teach/adults/bridgeup-stem), an educational initiative focused on the intersection of computer science and science with an after-school program for high school girls and underrepresented youth.
 
