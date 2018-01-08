@@ -6,6 +6,8 @@ Georeference all collection specimens and visualize where they came from and whe
 
 * [**Fill In The Blanks**]: Subchallenge to use the Library API to associate the expeditions to the collected specimens to fill in the blanks of coordinates, time collected. This challenge can use the crustacean DB and the mollusk DB, and part of the challenge can be cleaning up the data in those databases and making them more usable and searchable. This could also utilize KE EMU for linking localities from disparate collections to recreate an ecosystem in a period of time. (may have linkage to Melanie Hopkins challenge of mapping Paleobiology DB data?) (**n solutions**) {_Chris Johnson_} **_??_**
 
+RC-Pangea project created at Hack The Dinos is close to what I want, so we should further extend the project. It uses the Paleobiology database at http://paleobiodb.org/navigator. We could also use the gplates database. This would be a continuation of the project for marine fossils (not just dinosaurs), as the PBDB is primarily marine fossils. When it is created, we can "advertise" the app on the PBDB "web apps" page that shows applications. (n solutions) {Melanie Hopkins} ??
+
 **What is imperative about the investigation of the challenge for this line of research? (Does it overcome a major obstacle, et cetera)**
 
 **How will succeeding at this challenge impact science overall?**
