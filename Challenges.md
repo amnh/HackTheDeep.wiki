@@ -14,22 +14,21 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections): Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time. (**n solutions**) {_Chris Johnson_}
 
-* [**Virtual Fossil Fragmenter**](https://github.com/amnh/HackTheDeep/wiki/Virtual-Fossil-Fragmenter): Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Shells, Bivalves, Trilobites. (**n solutions**) {_Melanie Hopkins_}
-
-* [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks): Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections. (**2n solutions**) {_Aaron Heiss_}
-
 * [**Jellyfish Inspector**](https://github.com/amnh/HackTheDeep/wiki/Jellyfish-Inspector): Use Computer Vision and Machine Learning to Reclassify Cnidarians. (**2n solutions**) {_Fani Rodriguez_}
+
+* [**Virtual Fossil Fragmenter**](https://github.com/amnh/HackTheDeep/wiki/Virtual-Fossil-Fragmenter): Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Shells, Bivalves, Trilobites. (**n solutions**) {_Melanie Hopkins_}
 
 * [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria): Build Simulations to Model the Effect of a Hurricane on Objects Drifting in the Ocean. (**n solutions**) {_David Lindo_}
 
+* [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks): Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections. (**2n solutions**) {_Aaron Heiss_}
+
 * [**Find The Plastic Flow**](https://github.com/amnh/HackTheDeep/wiki/Find-The-Plastic-Flow): Map, Animate, and Quantify Sources and Travel Times of Plastic Found in the Gyres of The Great Pacific Garbage Patch. (**n solutions**) {_David Lindo_}
 
-* [**Trilobite Vision**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Vision): Use computer vision to count the segments of or identify other characteristics of trilobites.
+* [**Trilobite Vision**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Vision): Use computer vision to count the segments of or identify other characteristics of trilobites. (**n solutions**) {_Melanie Hopkins_}
 
+---
 
 ## Selected Challenges
-
-1) [**Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Historic-Personages): Understand more historical info about prominent museum personages (scientists, researchers, explorers) from the past, and create metadata for the number of species they described, where they collected, where their material ended up. Maybe we could also scan all our accessions and OCR it and from that pull data together for the collections collected or donated by a given person? We don't really have all that. (**n solutions**) {[_Chris Johnson_](https://github.com/amnh/HackTheDeep/wiki/Chris-Johnson)} **_??_**  ---DALIO FOUNDATION, MAKE IT OCEANS CENTRIC; FOR BROWN SCHOLARS AND HIGH SCHOOLERS---
 
 2) [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections): Georeference all collection specimens and visualize where they came from and when they were collected. Data from the 1900s can be compared to recent data and show changes. There are about 600,000 records migrated into KE EMU - one of the things that has always interested me is an ecological picture of a point in time; we could do mapping of our collections over time - what was collected (by order), where and when. (**n solutions**) {[_Chris Johnson_](https://github.com/amnh/HackTheDeep/wiki/Chris-Johnson)} **_??_**.  Subchallenge - [**RC-Pangea 2.0**]: RC-Pangea project created at Hack The Dinos is close to what I want, so we should further extend the project. It uses the Paleobiology database at http://paleobiodb.org/navigator. We could also use the gplates database. This would be a continuation of the project for marine fossils (not just dinosaurs), as the PBDB is primarily marine fossils. When it is created, we can "advertise" the app on the PBDB "web apps" page that shows applications. (**n solutions**) {_Melanie Hopkins_} **_??_**
 
