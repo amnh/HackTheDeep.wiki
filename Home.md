@@ -12,6 +12,8 @@ _**Make sure you have accepted your GitHub invitation and are on a team in the [
 
 If you are not already on it, sign up for the Slack and join channels related to your challenge / interests. 
 
+Please post to all social media with the hashtag [#HackTheDeep](https://twitter.com/search?f=tweets&vertical=default&q=hackthedeep&src=typd)! There may be other scientists and researchers from around the world watching the hashtag who may be able to offer help or insight.
+
 ---
 
 The **Hack The Deep** challenge is a 24 hour solution-building event produced by [AMNH's BridgeUP: STEM](http://www.amnh.org/learn-teach/adults/bridgeup-stem), an educational initiative focused on the intersection of computer science and science with an after-school program for high school girls and underrepresented youth.
