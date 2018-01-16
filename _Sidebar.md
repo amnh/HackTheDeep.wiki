@@ -9,7 +9,6 @@
 * [**Trilobite Vision**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Vision)
 * [**Jellyfish Inspector**](https://github.com/amnh/HackTheDeep/wiki/Jellyfish-Inspector)
 * [**Painting the Ocean**](https://github.com/amnh/HackTheDeep/wiki/Painting-the-Ocean)
-* [** **](https://github.com/amnh/HackTheDeep/)
 
 ### [Online Resources And Data Sets](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets)
 
