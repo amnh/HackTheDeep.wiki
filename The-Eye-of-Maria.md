@@ -38,4 +38,7 @@ Pictures and videos on Dropbox:
 
 https://na01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fbit.ly%2F2kc55Wb&data=01%7C01%7Cmcaprio%40amnh.org%7Cf6b3508155494e6f0bae08d53e775cfa%7Cbe0003e8c6b9496883aeb34586974b76%7C0&sdata=4miUVABAfWlUYM5sWygU4wfwypVH2XCtXp%2FSlSLWTCA%3D&reserved=0
 
-That all I have now. Flying to Europe with as baby girl as a backpack in a few hours today. I wish you the very best for your marriage! Have fun wherever the trip takes you! 
+## Background
+
+Hurricane simulator
+
