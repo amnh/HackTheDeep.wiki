@@ -4,8 +4,8 @@
 
 Map, animate, and quantify geographical sources and travel time scales of plastic found in the GPGP. We have data of plastic locations and ocean model data of ocean currents to backtrack from sinks to sources. (**n solutions**) {_David Lindo_} **_??_**  ---CONSERVATION---
 
-* COPEPOD at NOAA
-* [Plankton database](http://www.st.nmfs.noaa.gov/copepod/atlas/index.html)
+* [COPEPOD Plankton database](http://www.st.nmfs.noaa.gov/copepod/atlas/index.html) - Using plankton as a proxy for plastic particles, we can analyze the data for patterns.
+* [HYCOM, the HYbrid Coordinate Ocean Model](https://hycom.org/)
 * [Plastic Adrift](http://plasticadrift.org/) and its [codebase](https://github.com/adriftICL)
 * [Rubber Duckie article](https://www.mnn.com/earth-matters/wilderness-resources/stories/what-can-28000-rubber-duckies-lost-at-sea-teach-us-about)
 
@@ -14,3 +14,17 @@ Particle simulation engines; it would be great if someone could test them with D
 * Ageia (now Nvidia, like Unreal Engine 3)
 * GameMaker: Studio
 * Unity
+
+## Solutions
+
+Ultimately we would like to understand...
+
+Try to think about these topics while you explore... 
+
+Some possible solutions might be:
+
+* _**An interactive map showing the journey of a particular piece of plastic.**_ A great example of this is the site [Follow The Glider](http://followtheglider.socib.es)
+
+* _**.**_ 
+
+* _**Anything else you can think of!**_
