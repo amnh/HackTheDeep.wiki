@@ -18,6 +18,8 @@ RC-Pangea project created at Hack The Dinos is close to what I want, so we shoul
 
 Prior work was done at the [Hack The Dinos](https://github.com/amnh/HacktheDinos/wiki) hackathon, for the challenge ["Dino Viz"](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz), specifically the project ["RC-Pangea"](https://github.com/HackTheDinos/RC-pangea3).
 
+* [The Welikia Project](https://welikia.org/): An inspirational comparison, showing what ecosystems and landscapes looked like in the Manhattan area in 1609.
+
 Here are some additional requirements for other possible solutions:
 
 * _**Solution A.**_ We need a centralized tool for .
