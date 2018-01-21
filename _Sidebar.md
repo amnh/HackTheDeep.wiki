@@ -1,13 +1,13 @@
 ### [Challenges](https://github.com/amnh/HackTheDeep/wiki/Challenges)
 
 * [**Untold Stories of Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Untold-Stories-of-Historic-Personages)
-* [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections)
+* [**Jellyfish Inspector**](https://github.com/amnh/HackTheDeep/wiki/Jellyfish-Inspector)
 * [**Virtual Fossil Fragmenter**](https://github.com/amnh/HackTheDeep/wiki/Virtual-Fossil-Fragmenter)
 * [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks)
 * [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria)
-* [**Find The Plastic Flow**](https://github.com/amnh/HackTheDeep/wiki/Find-The-Plastic-Flow)
+* [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections)
 * [**Trilobite Vision**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Vision)
-* [**Jellyfish Inspector**](https://github.com/amnh/HackTheDeep/wiki/Jellyfish-Inspector)
+* [**Find The Plastic Flow**](https://github.com/amnh/HackTheDeep/wiki/Find-The-Plastic-Flow)
 * [**Painting the Ocean**](https://github.com/amnh/HackTheDeep/wiki/Painting-the-Ocean)
 
 ### [Online Resources And Data Sets](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets)
