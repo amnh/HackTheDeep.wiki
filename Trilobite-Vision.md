@@ -29,7 +29,7 @@ Some possible solutions might be:
 
 ## Resources
 
-* [AMNH Trilobite Website](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website): A comprehensive resource containing 
+* [AMNH Trilobite Website](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website): A comprehensive resource containing information about the classification, time periods, localities, and other content and data related to trilobites.
 * [AMNH Master Gallery of Trilobites A-C](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/gallery-of-trilobites/master-gallery-of-all-website-trilobites-a-c)
 * [AMNH Master Gallery of Trilobites D-I](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/gallery-of-trilobites/master-gallery-of-all-website-trilobites-d-i)
 * [AMNH Master Gallery of Trilobites J-P](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/gallery-of-trilobites/master-gallery-of-all-website-trilobites-j-p)
