@@ -17,3 +17,7 @@ Some possible solutions might be:
 * _**A "deep dream" oil spill generator.**_ Can we train a deep learning neural network in such a way as to help better understand images of oil spills? 
 
 * _**Anything else you can think of!**_
+
+---
+
+> #### Challenge owner: [Melanie Hopkins](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)
