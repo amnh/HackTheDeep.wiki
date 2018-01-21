@@ -56,3 +56,7 @@ Some possible solutions might be:
 * [AMNH info on Judith E. Winston](http://data.library.amnh.org/archives-authorities/id/amnhp_1002277)
 * [AMNH info on Paula Mikkelson](http://data.library.amnh.org/archives-authorities/id/amnhp_1001433)
 * Any other publicly available, unrestricted by license content! (no material that is copyrighted by other entities)
+
+---
+
+> #### Challenge owner: [Christine Johnson](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)
