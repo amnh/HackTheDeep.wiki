@@ -40,4 +40,6 @@ biogeoinformatics of hexacorals - Ohio State
 
 LAS Leica software for indicating on microscopes
 
+---
 
+> #### Challenge owner: [Estefania Rodriguez](https://github.com/amnh/HackTheDeep/wiki/Estefania-Rodriguez)
