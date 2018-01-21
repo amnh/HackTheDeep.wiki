@@ -39,6 +39,9 @@ Step Two: image adjustment of contrast and shading; can also have oil spots, ura
 
 Step Three: Create each image as a layer in the application and allow the marking of shape and positions of microtubules
 
+![](https://github.com/amnh/HackTheDeep/blob/master/images/protist_anim.gif)
+_**A 3D model showing nucleus (blue), mitochondrion (purple), and multicolored tubules**_
+
 Step Four: Using known dimensions of depth of layer and length and width of specimen, create 3D "building blocks" of tubule structures
 
 Step Five: Export the reconstruction of tubules as a Maya file
