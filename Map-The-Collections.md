@@ -34,3 +34,7 @@ Here are some additional requirements for other possible solutions:
 * [Library of Congress](http://id.loc.gov/): persons, corporations, subject headings, format, titles, geographic locations, roles
 * [Getty, Thesaurus of Geographic Names](http://www.getty.edu/research/tools/vocabularies/tgn/): geographic locations
 * [Biodiversity Heritage Library API](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
+
+---
+
+> #### Challenge owner: [Christine Johnson](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)
