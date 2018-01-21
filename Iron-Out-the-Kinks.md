@@ -8,6 +8,8 @@ Automate the transition from a series of parallel image planes through a marine 
 
 The process of creating and imaging cross-sections of single-celled organisms is extensive. First, cultures of the organisms are prepared with various drying and freezing techniques prior to being fixed in a resin. The hardened resin sample is then repeated cut into 50-70 nanometer thin "deli slices" by an ultramicrotome which uses a diamond knife honed to the thinness of atoms. The cross-sectioned slices are arranged across tiny discs and stained with a mixture of oil and depleted uranium; these discs are then ready to fit into an electron microscope to be imaged via transmission electron microscopy (TEM) and captured with digital cameras.
 
+https://github.com/amnh/HackTheDeep/blob/master/images/iron_out_the_kinks_prep.jpg
+
 For reconstruction of microtubules, highest number of slices create as many as 86, as few as 18
 
 
