@@ -38,4 +38,4 @@ Some possible solutions might be:
 
 ---
 
-> #### Challenge owner: []()
+> #### Challenge owner: [Melanie Hopkins](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)
