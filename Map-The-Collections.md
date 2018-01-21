@@ -16,19 +16,19 @@ Prior work was done at the [Hack The Dinos](https://github.com/amnh/HacktheDinos
 
 * [The Welikia Project](https://welikia.org/): An inspirational comparison, showing what ecosystems and landscapes looked like in the Manhattan area in 1609.
 
-Specimen name
-taxonomic heirarchy
-catalog number
-IRN
-Year/month collected
-Name of first collector
-Cleaning localities
-	Getting georeference coordinates associated with locality
+Specimen name,
+taxonomic hierarchy,
+catalog number,
+IRN,
+Year/month collected,
+Name of first collector,
+Cleaning localities,
+	(Getting georeference coordinates associated with locality)
 
 Association with dates/years with expeditions
-	Georeference coordinates?
-	Similar localities that aren't exact matches
-		Can be aggregated within a "superset" of locality that is a larger area
+	(Georeference coordinates?),
+	(Similar localities that aren't exact matches),
+		{Can be aggregated within a "superset" of locality that is a larger area}
 
 What should the output format be for importing into EMu?
 
