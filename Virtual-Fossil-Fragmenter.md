@@ -51,3 +51,7 @@ PCL (Point Cloud Library) has a bunch of tools to deal with 3D point cloud data 
 **What is imperative about the investigation of the challenge for this line of research? (Does it overcome a major obstacle, et cetera)**
 
 **How will succeeding at this challenge impact science overall?**
+
+---
+
+> #### Challenge owner: [Melanie Hopkins](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)
