@@ -23,7 +23,14 @@ Unfortunately this reconstruction is a lengthy, manual process. Because the slic
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/3D.png)
 _**A 3D model showing nucleus (blue), mitochondrion (purple), and multicolored tubules**_
 
-Automate the transition from a series of parallel image planes through a marine microbe to a 3D computer model of its structure. 2 specific tacks: (1) Pre-processing -- Specimens for the Museum's transmission electron microscope (TEM) are cut very thinly, and distort in the process. They need to be aligned with one another, and then adjusted to compensate for nonlinear compression, skew, and other distortions. (2) Post-processing -- Once the images are combined into a model, the outlines of smooth structures are invariably highly erratic, and need to be "cleaned up". Think of a string of beads dropped on the floor. We need an automated way to pull the string taut, and have the beads line up, without making them completely straight. (2n solutions) {Aaron Heiss} ??
+Above is the final product we hope to achieve, and we would like to see solutions that automate some of the manual efforts and make it easier for us to produce a model like this. Streamlining any stage of the process, or otherwise combining steps together into a single tool, would accomplish this. 
+
+
+As of now, the TIFF images captured by the TEM are first checked by human eye, then candidate specimens are selected for further adjustment.
+
+Maya takes only Adobe Illustrator version 3 files as inputs
+
+2 specific tacks: (1) Pre-processing -- Specimens for the Museum's transmission electron microscope (TEM) are cut very thinly, and distort in the process. They need to be aligned with one another, and then adjusted to compensate for nonlinear compression, skew, and other distortions. (2) Post-processing -- Once the images are combined into a model, the outlines of smooth structures are invariably highly erratic, and need to be "cleaned up". Think of a string of beads dropped on the floor. We need an automated way to pull the string taut, and have the beads line up, without making them completely straight. (2n solutions) {Aaron Heiss} ??
 
 c1Us5060B05.jpg
 
@@ -32,29 +39,21 @@ cell number -> magnification -> grid -> section -> ribbon -> slice
 One megapixel image to 10 megapixel image
 3624 2672
 
-Step One: register the orientation of the slices so that changing shapes line up
-What do we focus on? The contour of the membrane of the organism
-
-Step Two: image adjustment of contrast and shading; can also have oil spots, uranium staining artifacts and other image artifacts to clean up (detect artifacts)
-
-Step Three: Create each image as a layer in the application and allow the marking of shape and positions of microtubules
+1. Register the orientation of the slices so that changing shapes line up. What do we focus on? The contour of the membrane of the organism
+2. Image adjustment of contrast and brightness; can also have oil spots, uranium staining artifacts and other image artifacts to clean up (detect artifacts)
+3. Create each image as a layer in the application and allow the marking of shape and positions of microtubules
+4. Using known dimensions of depth of layer and length and width of specimen, create 3D "building blocks" of tubule structures
+5. Export the reconstruction of tubules as a Maya ASCII file
+6. Save the entire process in a new file format with layers and metadata (like a PSD file) so that the process can be saved and returned to later to add additional missing tubes or make other fixes.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/protist_anim.gif)
 _**Animation made from six cross-section TIFF images**_
-
-Step Four: Using known dimensions of depth of layer and length and width of specimen, create 3D "building blocks" of tubule structures
-
-Step Five: Export the reconstruction of tubules as a Maya file
-
-Step Final: Save the entire thing in a file format so that it can be gone back to later to add additional missing tubes or fixes
 
 Some possible solutions might be:
 
 * _**An interactive app, visualization, or series of infographics that depicts the historic personages, data about their collections, and their impact on the museum throughout history.**_ What's the best way to present this data about their careers?
 
 * _**Develop a microsite which tells the story of the life and career of a historic personage.**_ What can we learn about these scientists and explorers and why they were interested in the particular specimens they collected? What would others find interesting about the type of research they pursued?
-
-* _**Anything else you can think of!**_
 
 ---
 
