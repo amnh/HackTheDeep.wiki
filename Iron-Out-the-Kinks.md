@@ -61,3 +61,7 @@ Some possible solutions might be:
 
 * [Teddy Roosevelt Timeline](https://www.amnh.org/exhibitions/permanent-exhibitions/theodore-roosevelt-memorial/theodore-roosevelt-memorial-hall/roosevelt-timeline/young-naturalist): This is a comprehensive example of an interactive timeline that relates all of the well documented aspects of the life and times of the 26th President of the United States.
 * [Biodiversity Heritage Library Flickr](https://www.flickr.com/photos/biodivlibrary/): Tens of thousands of images from BHL, all linked back to their site (possibly accessible via [BHL's API](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl)?)
+
+---
+
+> #### Challenge owner: [Aaron Heiss](https://github.com/amnh/HackTheDeep/wiki/Aaron-Heiss)
