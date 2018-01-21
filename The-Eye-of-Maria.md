@@ -42,3 +42,6 @@ https://na01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fbit.ly%2F2kc55Wb
 
 Hurricane simulator
 
+---
+
+> #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)
