@@ -4,7 +4,7 @@
 
 _**Text below from ["The Orders Of Trilobites - Order From Chaos"](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/gallery-of-trilobites/the-orders-of-trilobites-order-from-chaos).**_
 
-Trilobites feature an almost dizzying array of sizes, shapes, spines and segments. Their body plans, while all following a fundamentally similar three-lobed pattern, present an incredible diversity of design. Some trilobite species reached lengths in excess of two feet. Others never exceeded a fraction of an inch. Some had multi-faceted eyes sitting atop three-inch stalks… others had no eyes at all.
+> Trilobites feature an almost dizzying array of sizes, shapes, spines and segments. Their body plans, while all following a fundamentally similar three-lobed pattern, present an incredible diversity of design. Some trilobite species reached lengths in excess of two feet. Others never exceeded a fraction of an inch. Some had multi-faceted eyes sitting atop three-inch stalks… others had no eyes at all.
 
 Use computer vision to count the segments or identify other characteristics of trilobites. We have the AMNH trilobite database (where do these images come from? Do we have open data rights to them?). Ideally we want to detect large spines and link them to a particular identified segment. (Can the library API produce more trilobite images? From digital publications?) The goal is just to collect the data - then look at segmentation patterns through time, geo, et cetera. Possibly create an API for trilobite data?
 
