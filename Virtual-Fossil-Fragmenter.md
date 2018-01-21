@@ -4,8 +4,8 @@
 
 The idea is to identify fragmented pieces of shells, bivalves, trilobytes. The theory is that we could take a 3D model of an organism, then programmatically "shatter" it into pieces, and randomly rotate the shattered pieces to generate a training set of images that could possibly identify the fragment.
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/crypto.jpg)
-_**Some images of marine protists as seen under an optical microscope**_
+![](https://github.com/amnh/HackTheDeep/blob/master/images/crypto.gif)
+_**20 fragments of the trilobite species Cryptolithus cranidia on a 1cm scale grid**_
 
 **Subproject 1:**
 **2 million year-old mollusck communities**
