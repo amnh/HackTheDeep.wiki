@@ -27,3 +27,7 @@ Some possible solutions might be:
 ## Resources
 
 * [A Link To A Resource](https://www.amnh.org/): This is a valuable resource.
+
+---
+
+> #### Challenge owner: [Jane Doe](https://github.com/amnh/HackTheDeep/wiki/)
