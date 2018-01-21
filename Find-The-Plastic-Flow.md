@@ -28,3 +28,7 @@ Some possible solutions might be:
 * _**A 3D representation of the Great Pacific Garbage Patch.**_ We know the rotational speeds of the gyre at different depths; can we use that to extrapolate cross-sections of the gyre of plastic and combine them to create a 3D "iceberg" of plastic?
 
 * _**Anything else you can think of!**_
+
+---
+
+> #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)
