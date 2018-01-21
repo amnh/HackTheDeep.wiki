@@ -8,10 +8,6 @@ Georeference all collection specimens and visualize where they came from and whe
 
 RC-Pangea project created at Hack The Dinos is close to what I want, so we should further extend the project. It uses the Paleobiology database at http://paleobiodb.org/navigator. We could also use the gplates database. This would be a continuation of the project for marine fossils (not just dinosaurs), as the PBDB is primarily marine fossils. When it is created, we can "advertise" the app on the PBDB "web apps" page that shows applications. (n solutions) {Melanie Hopkins} ??
 
-**What is imperative about the investigation of the challenge for this line of research? (Does it overcome a major obstacle, et cetera)**
-
-**How will succeeding at this challenge impact science overall?**
-
 ---
 
 ## Solutions
@@ -20,6 +16,25 @@ Prior work was done at the [Hack The Dinos](https://github.com/amnh/HacktheDinos
 
 * [The Welikia Project](https://welikia.org/): An inspirational comparison, showing what ecosystems and landscapes looked like in the Manhattan area in 1609.
 
+Specimen name
+taxonomic heirarchy
+catalog number
+IRN
+Year/month collected
+Name of first collector
+Cleaning localities
+	Getting georeference coordinates associated with locality
+
+Association with dates/years with expeditions
+	Georeference coordinates?
+	Similar localities that aren't exact matches
+		Can be aggregated within a "superset" of locality that is a larger area
+
+What should the output format be for importing into EMu?
+
+OUTPUTS OF MAPPING/MODELING
+
+Ocean temperature over time
 Here are some additional requirements for other possible solutions:
 
 * _**Solution A.**_ We need a centralized tool for .
