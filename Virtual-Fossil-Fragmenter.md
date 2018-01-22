@@ -20,6 +20,17 @@ Some possible solutions might be:
 * _**Anything else you can think of!**_
 
 **Subproject 1:**
+**400-million-year-old trilobites**
+
+**What is needed:**
+
+* 3D models of _Cryptolithus_ 1) cephalon (head), 2) thoracic segments, 3) pygidium (tail)
+
+* Set of images of just cephala, different orientations, different degrees of fragmentation
+
+* Set of images of known mix of specimens including all _Cryptolithus_ parts, different orientations, different degrees of fragmentation
+
+**Subproject 2:**
 **2 million year-old mollusck communities**
 
 **What is needed:**
@@ -32,16 +43,6 @@ Some possible solutions might be:
 
 * Set of images of known mix of specimens including _Lirobitticum rugatum_ and _Cyclocardia occidentalis_, different orientations, different degrees of fragmentation
 
-**Subproject 2:**
-**400-million-year-old trilobites**
-
-**What is needed:**
-
-* 3D models of _Cryptolithus_ 1) cephalon (head), 2) thoracic segments, 3) pygidium (tail)
-
-* Set of images of just one cephala, different orientations, different degrees of fragmentation
-
-* Set of images of known mix of specimens including all Cryptolithus parts, different orientations, different degrees of fragmentation
 
 CSG - using booleans to split, specific libraraes
 
