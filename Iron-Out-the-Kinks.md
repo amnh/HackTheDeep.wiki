@@ -7,23 +7,23 @@ The oceans are home to vast multitudes of micro-organisms. Up to 90% of the biom
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/protists.png)
 _**Some images of marine protists as seen under an optical microscope**_
 
-Protists are microbes with the general structure and organization of a cell - a nucleus, tiny internal organs (organelles), and membranes - but they are not classifiable as animals, plants, or fungi. One particularly fascinating line of study involves microscopic observation of the organelles and other interior structures of marine protists to compare them to other types of single celled organisms. But it is very difficult to study these incredibly tiny structures with the naked eye even using the best optical microscopes, so electron microscopes (transmission electron microscopy, or TEM) are used to image these structures that are only a few nanometers big. For this particular area of study the museum is "dissecting" single celled protists by cutting them into cross-sections, identifying the shape of structures (known as microtubules) in each section, and reconstructing those shapes as 3D models.
+Protists are microbes with the general structure and organization of a cell - a nucleus, tiny internal organs (organelles), and membranes - but they are not classifiable as animals, plants, or fungi. One particularly fascinating line of study involves microscopic observation of the organelles and other interior structures of marine protists to compare them to other types of single celled organisms. But it isn't possible to study these incredibly tiny structures with even the best optical microscopes, so instead an electron microscope (in particular, a transmission electron microscope, or TEM) is used to image these structures, may of which are only a few nanometers big. For this particular area of study the museum is "dissecting" single celled protists by cutting them into cross-sections, identifying and locating subcellular structures (in particular, microtubules) in each section, and reconstructing those shapes as 3D models.
 
-The process of creating and imaging cross-sections of single celled organisms is extensive. First, the cultures of the organisms are prepared with various chemical drying and freezing techniques prior to being fixed in place in a resin. The hardened resin sample is then repeatedly cut into 50-70 nanometer thin "deli slices" by a machine called an ultramicrotome which uses a diamond knife honed to the thinness of atoms to cut the sample (A protist cut this thin can produce between two dozen to six dozen slices). The cross-sectioned slices are arranged in ribbons across tiny discs, then stained with a mixture of oil and depleted uranium; these discs are then ready to be inserted into an electron microscope to be imaged via TEM and have the results captured with a digital camera.
+The process of creating and imaging cross-sections of single celled organisms is extensive. First, the cultures of the organisms are prepared with various chemical preservative, drying, and freezing techniques, prior to being fixed in place in a resin. The hardened resin sample is then repeatedly cut into 50-70-nanometer-thin "deli slices" by a machine called an ultramicrotome, which uses a diamond knife honed to the thinness of atoms to cut the sample (depending upon its size, a single cell cut this thin can produce between eighty to several hundred slices). The cross-sectioned slices are arranged in ribbons across tiny discs, then stained with lead and depleted uranium; these discs are then ready to be inserted into a transmission electron microscope to be imaged with a digital camera.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/iron_out_the_kinks_prep.jpg)
 _**Left, a resin sample in the ultramicrotome; Right, depleted uranium solution**_
 
-Unfortunately this reconstruction is a lengthy, manual process. Because the slices of specimens are cut so thinly, they are often distorted, skewed, rotated, or otherwise misaligned on their imaging disc. Other times there are splatters of oil from the staining process that cause image artifacts (dark spots). After good cross-sectional images of a specimen have been identified, they must be aligned properly (like registering frames for an animation) and sometimes edited to fix those distortions. Next, the images become layers in a vector based editing program where the structures in cross-section are "traced out" into vector shapes. This vector file then gets loaded into a 3D editing tool where each layer of vector data is "stretched" to the fixed 50-70 nanometer thickness and the pieces from all layers are combined together. Additional corrections for distortions of the "tubes" are also made at this stage as needed. This digital reconstruction technique ultimately provides some of the most accurate observational models ever made for this kind of study.
+Unfortunately this reconstruction is a lengthy, manual process. Because the slices of specimens are cut so thinly, they are often distorted, skewed, rotated, or otherwise misaligned on their imaging disc. Other times there are bits of dust or splatters of oil that accumulate in the preparation process that cause image artifacts (dark spots). After good cross-sectional images of a specimen have been identified, they must be aligned properly (like registering frames for an animation) and sometimes edited to fix those distortions. Next, the images become layers in a vector based editing program where the structures in cross-section are "traced out" into vector shapes. This vector file then gets loaded into a 3D editing tool where the pieces from all layers are combined together, spaced to the fixed 50-70 nanometer thickness of the sections. Additional corrections for distortions of the layers are also made at this stage as needed; in particular, the microtubules need to be made properly cylindrical. Although it takes a lot of time and effort, this digital reconstruction technique ultimately provides some of the most accurate observational models ever made for this kind of study.
 
 ---
 
 ## Solutions
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/3D.png)
-_**A 3D model showing nucleus (blue), mitochondrion (purple), and multicolored tubules**_
+_**A 3D model showing nucleus (blue), mitochondrion (purple), and multicolored microtubules**_
 
-Above is the final product we hope to achieve, and we would like to see solutions that automate some of the manual efforts and make it easier for us to produce a model like this. Streamlining any stage of the process, or otherwise combining steps together into a single tool, would accomplish this. 
+Above is an example of the final product we hope to achieve (in this case, entirely adjusted manually). We would like to see solutions that automate some of the manual efforts and make it easier for us to produce a model like this. Streamlining any stage of the process, or otherwise combining steps together into a single tool, would accomplish this. 
 
 
 As of now, the TIFF images captured by the TEM are first checked by human eye, then candidate specimens are selected for further adjustment.
@@ -39,11 +39,11 @@ cell number -> magnification -> grid -> section -> ribbon -> slice
 One megapixel image to 10 megapixel image
 3624 2672
 
-1. Register the orientation of the slices so that changing shapes line up. What do we focus on? The contour of the membrane of the organism
-2. Image adjustment of contrast and brightness; can also have oil spots, uranium staining artifacts and other image artifacts to clean up (detect artifacts)
-3. Create each image as a layer in the application and allow the marking of shape and positions of microtubules
+1. Register the orientation of the slices so that changing shapes line up. What do we focus on? The contour of the membrane of the organism; other cells around the organism can be helpful as well.
+2. Image adjustment of contrast and brightness; can also have oil spots, staining artifacts, dust, oil, or other image artifacts to clean up (detect artifacts)
+3. Create each image as a layer in the application and allow the marking of shape and positions of microtubules and membranes
 4. Using known dimensions of depth of layer and length and width of specimen, create 3D "building blocks" of tubule structures
-5. Export the reconstruction of tubules as a Maya ASCII file
+5. Export the reconstruction of tubules and membranes as a Maya ASCII file
 6. Save the entire process in a new file format with layers and metadata (like a PSD file) so that the process can be saved and returned to later to add additional missing tubes or make other fixes.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/protist_anim.gif)
