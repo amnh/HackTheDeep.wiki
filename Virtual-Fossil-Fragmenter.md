@@ -7,10 +7,10 @@ _**You can read more about trilobites in the [Trilobite Vision](https://github.c
 The idea is to identify fragmented pieces of shells, bivalves, trilobites. The theory is that we could take a 3D model of an organism, then programmatically "shatter" it into pieces, and randomly rotate the shattered pieces to generate a training set of images that could possibly identify the fragment.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/Cryptolithus_lorettensis.jpg)
-_**Complete specimen of Cryptolithus (here Cryptolithus lorettensis)**_
+_**Complete specimen of Cryptolithus (here Cryptolithus lorettensis), order Asaphida**_
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/crypto.gif)
-_**Fragments of trilobite species Cryptolithus cranidia, order Asaphida on a 1cm grid**_
+_**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesselatus) on a 1cm grid**_
 
 ---
 
