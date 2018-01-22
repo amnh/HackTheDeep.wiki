@@ -31,7 +31,7 @@ Some possible solutions might be:
 * Set of images of known mix of specimens including all _Cryptolithus_ parts, different orientations, different degrees of fragmentation
 
 **Subproject 2:**
-**2-million-year-old mollusck communities**
+**2-million-year-old mollusk communities**
 
 **What is needed:**
 
