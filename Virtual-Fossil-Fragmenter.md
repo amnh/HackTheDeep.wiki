@@ -27,11 +27,11 @@ Some possible solutions might be:
 
 **What is needed:**
 
-* 3D models of _Cryptolithus_ 1) cephalon (head), 2) thoracic segments, 3) pygidium (tail)
+* 3D models of _Cryptolithus tesselatus_ 1) cephalon (head), 2) thoracic segments, 3) pygidium (tail)
 
 * Set of images of just cephala, different orientations, different degrees of fragmentation
 
-* Set of images of known mix of specimens including all _Cryptolithus_ parts, different orientations, different degrees of fragmentation
+* Set of images of known mix of specimens including all _Cryptolithus tesselatus_ parts, different orientations, different degrees of fragmentation
 
 **Subproject 2:**
 **2-million-year-old mollusk communities**
