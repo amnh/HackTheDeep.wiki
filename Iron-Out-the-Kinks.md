@@ -47,7 +47,7 @@ One megapixel image to 10 megapixel image
 6. Save the entire process in a new file format with layers and metadata (like a PSD file) so that the process can be saved and returned to later to add additional missing tubes or make other fixes.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/protist_anim.gif)
-_**Animation made from six cross-section TIFF images**_
+_**Animation made from six cross-section TIFF images. The images have been rotated to match one another, but the different distortions in each image are apparent.**_
 
 Some possible solutions might be:
 
