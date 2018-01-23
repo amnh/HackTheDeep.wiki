@@ -9,9 +9,9 @@ _**Text below from ["The Orders Of Trilobites - Order From Chaos"](https://www.a
 > In all honesty, despite the best efforts put forth by the brightest minds in the paleontological world, there is still much debate and discussion when it comes to the topic of how to best align the trilobite line. Treatises have been published on the subject, and papers written... and then rewritten. And even then, there is still often controversy, if not outright derision, surrounding some of the taxonomic classifications that in recent years have been handed down from the Mount Olympus of trilobite research.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/trilobites.jpg)
-_**The ten currently accepted orders of trilobites**_
+_**Representatives of current orders of trilobites**_
 
-> At the moment, it is generally accepted that there are nine distinct trilobite orders -- the groupings into which every trilobite can be placed in some sort of basic evolutionary and cladistic pattern. These orders are: **Proetida, Asaphida, Phacopida, Lichida, Ptychopariida, Harpetida, Corynexochida, Redlichiida and Odontopleurida (shown above, left to right top to bottom)**. Then there is arguably a tenth order, Agnostida, whose diminutive species are contested as being "true" trilobites by some members of the fossil community. Yet even these relatively well-defined classifications are still being continually "tweaked" as new discoveries are made and new information garnered.
+> Depending on who you ask, there are from nine to twelve trilobite orders, plus a bunch of taxa that are uncertainly placed in some orders. These orders are meant to represent large groups with shared ancestry (i.e., the groups also represent the evolutionary history), and include: **Proetida, Asaphida, Phacopida, Lichida, Ptychopariida, Harpida, Corynexochida, Redlichiida and Odontopleurida (shown above, left to right top to bottom)**. Then there is arguably another order, Agnostida (bottom right), whose diminutive species are contested as being "true" trilobites by some members of the fossil community--at least one subclade may fact be more closely related to crustaceans. 
 
 ---
 
