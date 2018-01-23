@@ -1,7 +1,7 @@
 ### [Challenges](https://github.com/amnh/HackTheDeep/wiki/Challenges)
 
 * [**Untold Stories of Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Untold-Stories-of-Historic-Personages)
-* [**Jellyfish Inspector**](https://github.com/amnh/HackTheDeep/wiki/Jellyfish-Inspector)
+* [**Stinger Inspector**](https://github.com/amnh/HackTheDeep/wiki/Stinger-Inspector)
 * [**Virtual Fossil Fragmenter**](https://github.com/amnh/HackTheDeep/wiki/Virtual-Fossil-Fragmenter)
 * [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks)
 * [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria)
