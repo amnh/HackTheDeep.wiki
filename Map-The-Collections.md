@@ -48,7 +48,9 @@ Here are some additional requirements for other possible solutions:
 * [Online Resources And Data Sets](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets): All links and documentation for relevant information systems and APIs
 * [Library of Congress](http://id.loc.gov/): persons, corporations, subject headings, format, titles, geographic locations, roles
 * [Getty, Thesaurus of Geographic Names](http://www.getty.edu/research/tools/vocabularies/tgn/): geographic locations
+* [Joint Research Centre Fuzzy Gazeteer](http://dma.jrc.it/services/fuzzyg/)
 * [Biodiversity Heritage Library API](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
+
 
 ---
 
