@@ -2,17 +2,18 @@
 
 ## Background
 
-_**Text below from ["The Orders Of Trilobites - Order From Chaos"](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/gallery-of-trilobites/the-orders-of-trilobites-order-from-chaos).**_
 
-> Trilobites feature an almost dizzying array of sizes, shapes, spines and segments. Their body plans, while all following a fundamentally similar three-lobed pattern, present an incredible diversity of design. Some trilobite species reached lengths in excess of two feet. Others never exceeded a fraction of an inch. Some had multi-faceted eyes sitting atop three-inch stalks... others had no eyes at all...
 
-> In all honesty, despite the best efforts put forth by the brightest minds in the paleontological world, there is still much debate and discussion when it comes to the topic of how to best organize trilobites into sub-groups (also called sub-clades). Treatises have been published on the subject, and papers written... and then rewritten. And even then, there is still often controversy, if not outright derision, surrounding some of the taxonomic classifications that in recent years have been handed down from the Mount Olympus of trilobite research.
+> Trilobites feature an almost dizzying array of sizes, shapes, bumps, spines, and segments. Their body plans, while all following a fundamentally similar three-lobed pattern (from side to side) and three-regioned patten (from front to back), present an incredible diversity of design. Trilobite species ranged from very little (centimeter) to very large (3/4 of a meter). Some were smooth, some were bumpy or spiny, some had complex arrangements of furrows on the head or tail, some had stalked eyes, some had no eyes at all.
+
+> All of this complexity makes working out how trilobites evolved both a difficult task.  At the same time, their incredible diversity--plus the fact that they were abundant, lived in all different marine environments, and as a group were around for about 250 million years--means that they area great system for asking questions about evolution, diversification, biogeography, and past ecosystems. 
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/trilobites.jpg)
 _**Representatives of current orders of trilobites**_
 
 > Depending on who you ask, there are from nine to twelve trilobite orders, plus a bunch of sub-sub-groups (families) that are uncertainly placed in some orders. These orders are meant to represent large groups with shared ancestry (i.e., the groups also reflect evolutionary history), and include: **Proetida, Asaphida, Phacopida, Lichida, Ptychopariida, Harpida, Corynexochida, Redlichiida and Odontopleurida (shown above, left to right top to bottom)**. There is arguably another order, Agnostida (bottom right), whose diminutive species are contested as being "true" trilobites by some members of the fossil community--at least one subclade may fact be more closely related to crustaceans. 
 
+_**See more at ["The Orders Of Trilobites - Order From Chaos"](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/gallery-of-trilobites/the-orders-of-trilobites-order-from-chaos).**_
 ---
 
 ## Solutions
