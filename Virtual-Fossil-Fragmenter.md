@@ -9,9 +9,6 @@ The idea is to identify fragmented pieces of shells, bivalves, trilobites. The t
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/Cryptolithus_lorettensis.jpg)
 _**Complete fossil exoskeleton of the trilobite Cryptolithus (here Cryptolithus lorettensis), order Asaphida**_
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/crypto.gif)
-_**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesselatus) on a 1cm grid**_
-
 ---
 
 ## Solutions
@@ -24,6 +21,9 @@ Some possible solutions might be:
 
 **Subproject 1:**
 **400-million-year-old trilobites**
+
+![](https://github.com/amnh/HackTheDeep/blob/master/images/crypto.gif)
+_**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesselatus) on a 1cm grid**_
 
 **What is needed:**
 
