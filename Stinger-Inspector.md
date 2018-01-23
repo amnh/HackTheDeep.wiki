@@ -40,6 +40,8 @@ biogeoinformatics of hexacorals - Ohio State
 
 LAS Leica software for indicating on microscopes
 
+[AMNH Cnidarian collections](https://research.amnh.org/iz/types_db/browse.php?phylum_id=3)
+
 ---
 
 > #### Challenge owner: [Estefania Rodriguez](https://github.com/amnh/HackTheDeep/wiki/Estefania-Rodriguez)
