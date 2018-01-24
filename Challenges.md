@@ -10,7 +10,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Untold Stories of Historic Personages**](https://github.com/amnh/HackTheDeep/wiki/Untold-Stories-of-Historic-Personages): Tell the Story of a Prominent Woman Scientist, Explorer, or Researcher from the Museum (**As many solutions as needed**) {_Chris Johnson_}
 
-* [**Jellyfish Inspector**](https://github.com/amnh/HackTheDeep/wiki/Jellyfish-Inspector): Use Computer Vision and Machine Learning to Reclassify Cnidarians. (**2n solutions**) {_Fani Rodriguez_}
+* [**Stinger Inspector**](https://github.com/amnh/HackTheDeep/wiki/Stinger-Inspector): Use Computer Vision and Machine Learning to Reclassify Cnidarians. (**2n solutions**) {_Fani Rodriguez_}
 
 * [**Virtual Fossil Fragmenter**](https://github.com/amnh/HackTheDeep/wiki/Virtual-Fossil-Fragmenter): Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Shells, Bivalves, Trilobites. (**n solutions**) {_Melanie Hopkins_}
 
