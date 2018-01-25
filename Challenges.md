@@ -20,7 +20,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections): Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time. (**n solutions**) {_Chris Johnson_}
 
-* [**Envisioning Trilobite Diversity**](https://github.com/amnh/HackTheDeep/wiki/Envisioning-Trilobite-Diversity): Use computer vision to count the segments of or identify other characteristics of trilobites. (**n solutions**) {_Melanie Hopkins_}
+* [**Trilobite Bits**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Bits): Use computer vision to count the segments of or identify other characteristics of trilobites. (**n solutions**) {_Melanie Hopkins_}
 
 * [**Find The Plastic Flow**](https://github.com/amnh/HackTheDeep/wiki/Find-The-Plastic-Flow): Map, Animate, and Quantify Sources and Travel Times of Plastic Found in the Gyres of The Great Pacific Garbage Patch. (**n solutions**) {_David Lindo_}
 
