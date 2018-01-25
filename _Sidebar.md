@@ -6,7 +6,7 @@
 * [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks)
 * [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria)
 * [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections)
-* [**Envisioning Trilobite Diversity**](https://github.com/amnh/HackTheDeep/wiki/Envisioning-Trilobite-Diversity)
+* [**Trilobite Bits**](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Bits)
 * [**Find The Plastic Flow**](https://github.com/amnh/HackTheDeep/wiki/Find-The-Plastic-Flow)
 * [**Painting the Ocean**](https://github.com/amnh/HackTheDeep/wiki/Painting-the-Ocean)
 
