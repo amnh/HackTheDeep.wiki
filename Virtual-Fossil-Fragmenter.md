@@ -33,7 +33,7 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 
 * Set of images of known mix of specimens including all _Cryptolithus tesselatus_ parts, different orientations, different degrees of fragmentation
 
-IS IT POSSIBLE TO IDENTIFY THE FRAGMENTS AS BELONGING TO CRYPTOLITHUS?
+**WHAT PROPORTION OF FRAGMENTS CAN BE IDENTIFIED AS CRYPTOLITHUS?**
 
 **Subproject 2:**
 **2-million-year-old mollusk communities**
@@ -48,13 +48,15 @@ IS IT POSSIBLE TO IDENTIFY THE FRAGMENTS AS BELONGING TO CRYPTOLITHUS?
 
 * Set of images of known mix of specimens including _Lirobitticum rugatum_ and _Cyclocardia occidentalis_, different orientations, different degrees of fragmentation
 
-HOW MANY OF THE FRAGMENTS ARE IDENTIFIABLE AS _LIROBITTICUM_ OR _CYCLOCARDIA_?
-HOW MANY OF THE FRAGMENTS INCLUDE THE APERATURE (FOR LIROBITTICUM) OR THE UMBO (FOR CYCLOCARDIA)?
+**HOW MANY OF THE FRAGMENTS ARE IDENTIFIABLE AS _LIROBITTICUM_ OR _CYCLOCARDIA_?**
+
+**HOW MANY OF THE FRAGMENTS INCLUDE THE APERATURE (FOR LIROBITTICUM) OR THE UMBO (FOR CYCLOCARDIA)?**
 
 The last question is important for estimating abundances of different species from fragmented collections. With fragments, it can be difficult to determine if each came from a unique individual or if each individual is represented by many parts. However, each _Lirobitticum_ has one aperature and each _Cyclocardia_ has one umbo. Therefore if we only count the specimens with aperatures or umbos, we know the sample includes only unique individuals.
 
-Info about the umbo: ![](https://en.wikipedia.org/wiki/Umbo_(bivalve))
-info about the aperature: !([]https://en.wikipedia.org/wiki/Aperture_(mollusc))
+Info about the umbo: ![]((https://en.wikipedia.org/wiki/Umbo_(bivalve))
+
+info about the aperature: ![](https://en.wikipedia.org/wiki/Aperture_(mollusc))
 
 CSG - using booleans to split, specific libraraes
 
