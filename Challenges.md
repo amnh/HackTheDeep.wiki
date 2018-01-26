@@ -8,7 +8,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 ---
 
-* [**Untold Stories of Women in Science**](https://github.com/amnh/HackTheDeep/wiki/Untold-Stories-of-Historic-Personages): Tell the Story of a Prominent Female Scientist, Explorer, or Researcher from the Museum (**As many solutions as needed**) {_Chris Johnson_}
+* [**Untold Stories of Women in Science**](https://github.com/amnh/HackTheDeep/wiki/Untold-Stories-of-Women-in-Science): Tell the Story of a Prominent Female Scientist, Explorer, or Researcher from the Museum (**As many solutions as needed**) {_Chris Johnson_}
 
 * [**Stinger Inspector**](https://github.com/amnh/HackTheDeep/wiki/Stinger-Inspector): Use Computer Vision and Machine Learning to Reclassify Cnidarians. (**2n solutions**) {_Fani Rodriguez_}
 
