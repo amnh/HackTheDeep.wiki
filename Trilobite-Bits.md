@@ -1,4 +1,4 @@
-> #### Use Computer Vision to Count the Segments of or Identify Other Characteristics of Trilobites
+> #### Use Computer Vision to Count the Segments of or Collect Data on Other Characteristics of Trilobites
 
 ## Background
 
