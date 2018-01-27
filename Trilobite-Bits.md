@@ -27,7 +27,11 @@ We are wondering if it is possible to use computer vision and image analysis to 
 
 Some possible solutions might be:
 
+* _**A trainable computer vision system.**_ A system that could make guesses at which order a trilobite belongs to, or that can collect any of the previously mentioned "useful datasets" above. A human should be able to view the systems results and provide correction and training input to make the system better.
+
 * _**A database of existing characteristics.**_ Many of the online images and resources available on trilobites already have some of this data--or at least taxonomic and locality information--and it would be great to aggregate it into a central database. Preserving the sources of any data you scrape and collect is critical for citation purposes, so please be sure to build in the ability to preserve the identity (institution, investigator names) and location (URL and/or query against a database) of the original data source.
+
+* _**A crowdsourcing system that makes it easier to collect observations from images.**_ If the utilization of computer vision isn't practical or implementable, a crowdsourcing system that allows individuals to accurately create data and metadata about trilobites would be a viable option.
 
 * _**Anything else you can think of!**_
 
