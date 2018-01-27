@@ -12,9 +12,16 @@ It is scientifically and computationally challenging to generate understanding o
 
 The rapid mobilization of scientific and computing capacity will enable this untested, but potentially transformative work on the motion of sailing objects in the vicinity of hurricanes. It is expected that the computing skills of participants will significantly contribute to advances on this transformative work.
 
-## Background
+## Solutions
 
-Hurricane simulator
+Hurricane simulators. For example:
+ 
+1) Simulate dispersion of sailing objects under different hurricane categories and hurricane tracks.
+2) Simulate redistribution of larval-fish species in the Caribbean under different hurricane categories and hurricane tracks.
+
+Anything you can think of!
+
+## Resources
 
 ---
 
