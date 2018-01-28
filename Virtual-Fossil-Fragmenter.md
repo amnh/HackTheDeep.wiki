@@ -4,14 +4,18 @@
 
 _**You can read more about trilobites in the [Trilobite Bits](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Bits) challenge**_
 
-The idea is to identify fragmented pieces of shells, bivalves, trilobites. The theory is that we could take a 3D model of an organism, then programmatically "shatter" it into pieces, and randomly rotate the shattered pieces to generate a training set of images that could possibly identify the fragment.
+Large collections of marine fossils from ancient seabeds can be found in deposits of limestone, and often the specimens within have been broken into fragments. An acidic preparation can dissolve the rock surrounding the fossils, leaving behind a variety of fossil pieces from as many as 20 different species. These collections are a great "snapshot" of the ancient marine ecosystem, showing which species could be found together. But it then becomes a painstaking process to pick through all the fragments to not only identify which species (or taxa) are present in the sample, but to determine how many individual specimens from a particular taxon there are.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/Cryptolithus_lorettensis.jpg)
 _**Complete fossil exoskeleton of the trilobite Cryptolithus (here Cryptolithus lorettensis), order Asaphida**_
 
+
+
 ---
 
 ## Solutions
+
+The idea is to identify fragmented pieces of shells, bivalves, trilobites. The theory is that we could take a 3D model of an organism, then programmatically "shatter" it into pieces, and randomly rotate the shattered pieces to generate a training set of images that could possibly identify the fragment.
 
 Some possible solutions might be:
 
