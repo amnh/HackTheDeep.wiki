@@ -4,6 +4,8 @@
 
 There is no meteorological event that exposes the power of nature to unleash more devastation than a hurricane. This has been evident this year as hurricane Maria have battered, from east to west, Dominica, Guadeloupe, the United States Virgin Islands, Puerto Rico, the Dominican Republic, and Haiti. A question that has not received particular attention in the aftermath of Maria is what is the damage of the hurricane as it crosses the ocean? For example, what is the fate of sailing, drifting and floating objects that came across the track of Hurricane Maria?
 
+
+
 It is scientifically and computationally challenging to generate understanding of the potential effects of Hurricanes on land. These endeavors are even more challenging because of the scarcity of observations in the ocean. Nevertheless, considerable opportunities for making progress is provided by advances in computational visualization techniques (participant's expertise) together with an explosion in ocean observational data available from drifters and floats. We will use two datasets: 
 
 1) Data collected by ocean drifters during the period 2017/08/27-2017/10/16 - 20 days before, during, and 20 days after Hurricane Maria - for the region 10-37N and 50-90W. Ocean drifters are the high-tech version of the "message in a bottle". They consist of a surface buoy and a subsurface drogue (anchor), attached by a long, thin tether. The buoy measures sea surface temperature and location (longitude and latitude) data of the drifter, and has a transmitter to send the data to passing satellites. 
