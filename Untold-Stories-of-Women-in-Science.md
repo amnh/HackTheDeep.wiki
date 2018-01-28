@@ -16,9 +16,8 @@ In collaboration with the [New York-based Women in Natural Sciences Chapter of t
 
 Below is a list, which is by no means exhaustive, of the more prominent women in marine exploration who have an association with AMNH.
 
-    * Libbie Hyman         * Dorothy E. Bliss     * Judith E. Winston     * Paula Mikkelson       
-    * Eugenie Clark        * Evelyn Shaw          * Angelina Messina      * Arlene Tucker
-    * Clare Kellogg Stout
+    * Eugenie Clark        * Libbie Hyman         * Angelina Messina     
+    * Dorothy Bliss        * Evelyn Shaw          * Clare Kellogg Stout
 
 ---
 
