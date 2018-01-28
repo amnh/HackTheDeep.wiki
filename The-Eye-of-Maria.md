@@ -4,7 +4,9 @@
 
 There is no meteorological event that exposes the power of nature to unleash more devastation than a hurricane. This has been evident this year as hurricane Maria have battered, from east to west, Dominica, Guadeloupe, the United States Virgin Islands, Puerto Rico, the Dominican Republic, and Haiti. A question that has not received particular attention in the aftermath of Maria is what is the damage of the hurricane as it crosses the ocean? For example, what is the fate of sailing, drifting and floating objects that came across the track of Hurricane Maria?
 
-
+![](https://github.com/amnh/HackTheDeep/blob/master/images/GOES_satellite_fast.gif)
+![](https://github.com/amnh/HackTheDeep/blob/master/images/GEOS_model_salinity.gif)
+![](https://github.com/amnh/HackTheDeep/blob/master/images/radar_precipitation.gif)
 
 It is scientifically and computationally challenging to generate understanding of the potential effects of Hurricanes on land. These endeavors are even more challenging because of the scarcity of observations in the ocean. Nevertheless, considerable opportunities for making progress is provided by advances in computational visualization techniques (participant's expertise) together with an explosion in ocean observational data available from drifters and floats. We will use two datasets: 
 
