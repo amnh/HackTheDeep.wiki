@@ -9,7 +9,7 @@ Large collections of marine fossils from ancient seabeds can be found in deposit
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/Limestone_etched_section_KopeFm_new.jpg)
 _**Examples of small fossils in limestone.**_
 
-But with fragments, it can be difficult to determine if each came from a unique individual or if each individual is represented by many parts. It next becomes a painstaking process to pick through all the fragments to not only identify which species (or taxa) are present in the sample, but to determine how many individual specimens from a particular taxon there are. Luckily, because of unique features in the form and structure (morphology) of some of these species, we can estimate the abundances of some different species from fragmented collections. However, each _Lirobitticum_ has one [aperature](https://en.wikipedia.org/wiki/Aperture_(mollusc)) and each _Cyclocardia_ has one [umbo](https://en.wikipedia.org/wiki/Umbo_(bivalve)). Therefore if we only count the specimens with aperatures or umbos, we know the sample includes only unique individuals.
+But with fragments, it can be difficult to determine if each came from a unique individual or if each individual is represented by many parts. It next becomes a painstaking process to pick through all the fragments to not only identify which species (or taxa) are present in the sample, but to determine how many individual specimens from a particular taxon there are. Luckily, because of unique features in the form and structure (morphology) of some of these species, we can estimate the abundances of some different species from fragmented collections. However, each _Lirobitticum_ has one [aperture](https://en.wikipedia.org/wiki/Aperture_(mollusc)) and each _Cyclocardia_ has one [umbo](https://en.wikipedia.org/wiki/Umbo_(bivalve)). Therefore if we only count the specimens with apertures or umbos, we know the sample includes only unique individuals.
 
 ---
 
@@ -57,7 +57,7 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 
 **HOW MANY OF THE FRAGMENTS ARE IDENTIFIABLE AS _LIROBITTICUM_ OR _CYCLOCARDIA_?**
 
-**HOW MANY OF THE FRAGMENTS INCLUDE THE APERATURE (FOR _LIROBITTICUM_) OR THE UMBO (FOR _CYCLOCARDIA_)?**
+**HOW MANY OF THE FRAGMENTS INCLUDE THE APERTURE (FOR _LIROBITTICUM_) OR THE UMBO (FOR _CYCLOCARDIA_)?**
 
 ---
 
