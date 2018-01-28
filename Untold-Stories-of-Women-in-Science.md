@@ -52,9 +52,7 @@ Some possible solutions might be:
 * [Biodiversity Heritage Library Flickr](https://www.flickr.com/photos/biodivlibrary/): Tens of thousands of images from BHL, all linked back to their site (possibly accessible via [BHL's API](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl)?)
 * [The Encyclopedia of Life](http://eol.org/): An incredible online resource all about life on Earth, which also links back to BHL in many instances
 * [AMNH info on Libbie Hyman](http://data.library.amnh.org/archives-authorities/id/amnhp_1001061) 
-* [AMNH info on Dorothy E. Bliss](http://data.library.amnh.org/archives-authorities/id/amnhp_1000209)
-* [AMNH info on Judith E. Winston](http://data.library.amnh.org/archives-authorities/id/amnhp_1002277)
-* [AMNH info on Paula Mikkelson](http://data.library.amnh.org/archives-authorities/id/amnhp_1001433)
+* [AMNH info on Dorothy Bliss](http://data.library.amnh.org/archives-authorities/id/amnhp_1000209)
 * Any other publicly available, unrestricted by license content! (no material that is copyrighted by other entities)
 
 ---
