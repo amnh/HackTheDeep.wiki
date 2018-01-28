@@ -4,18 +4,18 @@
 
 _**You can read more about trilobites in the [Trilobite Bits](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Bits) challenge**_
 
-Large collections of marine fossils from ancient seabeds can be found in deposits of limestone, and often the specimens within have been broken into fragments. An acidic preparation can dissolve the rock surrounding the fossils, leaving behind a variety of fossil pieces from as many as 20 different species. These collections are a great "snapshot" of the ancient marine ecosystem, showing which species could be found together. But it then becomes a painstaking process to pick through all the fragments to not only identify which species (or taxa) are present in the sample, but to determine how many individual specimens from a particular taxon there are.
+Large collections of marine fossils from ancient seabeds can be found in deposits of limestone, and often the specimens within have been broken into fragments. An acidic preparation can dissolve the rock surrounding the fossils, leaving behind a variety of fossil pieces from as many as a dozen or more different species. These collections are a great "snapshot" of the ancient marine ecosystem, showing which species could be found together in the same locality.
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/Cryptolithus_lorettensis.jpg)
-_**Complete fossil exoskeleton of the trilobite Cryptolithus (here Cryptolithus lorettensis), order Asaphida**_
-
-
+But with fragments, it can be difficult to determine if each came from a unique individual or if each individual is represented by many parts. It next becomes a painstaking process to pick through all the fragments to not only identify which species (or taxa) are present in the sample, but to determine how many individual specimens from a particular taxon there are. Luckily, because of unique features in the form and structure (morphology) of these species, we can estimate the abundances of the different species from fragmented collections. However, each _Lirobitticum_ has one [aperature](https://en.wikipedia.org/wiki/Aperture_(mollusc)) and each _Cyclocardia_ has one [umbo](https://en.wikipedia.org/wiki/Umbo_(bivalve)). Therefore if we only count the specimens with aperatures or umbos, we know the sample includes only unique individuals.
 
 ---
 
 ## Solutions
 
 The idea is to identify fragmented pieces of shells, bivalves, trilobites. The theory is that we could take a 3D model of an organism, then programmatically "shatter" it into pieces, and randomly rotate the shattered pieces to generate a training set of images that could possibly identify the fragment.
+
+![](https://github.com/amnh/HackTheDeep/blob/master/images/Cryptolithus_lorettensis.jpg)
+_**Complete fossil exoskeleton of the trilobite Cryptolithus (here Cryptolithus lorettensis), order Asaphida**_
 
 Some possible solutions might be:
 
@@ -56,11 +56,7 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 
 **HOW MANY OF THE FRAGMENTS INCLUDE THE APERATURE (FOR _LIROBITTICUM_) OR THE UMBO (FOR _CYCLOCARDIA_)?**
 
-The last question is important for estimating abundances of different species from fragmented collections. With fragments, it can be difficult to determine if each came from a unique individual or if each individual is represented by many parts. However, each _Lirobitticum_ has one aperature and each _Cyclocardia_ has one umbo. Therefore if we only count the specimens with aperatures or umbos, we know the sample includes only unique individuals.
 
-Info about the umbo: https://en.wikipedia.org/wiki/Umbo_(bivalve)
-
-info about the aperature: https://en.wikipedia.org/wiki/Aperture_(mollusc)
 
 CSG - using booleans to split, specific libraraes
 
