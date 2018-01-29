@@ -4,6 +4,8 @@
 
 (WRITE ABOUT ISSUE OCEAN PLASTICS, EXAMPLE PACIFIC GYRE, AND NEED TO KNOW PATHWAYS AND SOURCES TO REMEDIATE ISSUE)
 
+![](https://github.com/amnh/HackTheDeep/blob/master/images/traj_plastic.png)
+![](https://github.com/amnh/HackTheDeep/blob/master/images/density_plastic.png)
 
 (WRITE ABOUT COPEPOD DATA, HYCOM DATA AND MITgcm DATA)
 
