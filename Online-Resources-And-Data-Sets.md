@@ -1,11 +1,3 @@
-### [LindoLab Ocean Modeling Code Libraries](http://www.lindolab.com/#code)
-
-The scientific community is becoming increasingly aware that open access to research code is an essential ingredient for scientific reproducibility and progress. LindoLab strives to publish all research code in online repositories, and contributes to several open source projects. Python, Bash, Matlab, and GMT are the weapons of choice.
-
-The projects listed at the link above are reasonably well organized, well documented code suitable for general use. More code associated with specific papers and research projects is available at [David Lindo's github profile](https://github.com/dlindo).
-
----
-
 ### [Axiell EMu](http://alm.axiell.com/)
 
 Also referred to as "KE EMu" from the prior company name "Knowledge Engineering". This is the software the museum uses to manage collections.
@@ -45,6 +37,8 @@ There is also an associated web service for visualizations of plate tectonic rec
 # Computer Vision / Text Reading Implementations
 
 * https://bitbucket.org/petermr/imageanalysis: Basic routines for processing scientific and similar diagrams. Primarily works on clear primitives shapes (lines, symbols, curves, polygons, clear text).
+
+* https://sites.google.com/site/internationalengineersrg/tools: Image Processing Research Group software and tools.
 
 * https://bitbucket.org/petermr/diagramanalyzer: Takes a set of graphics primitives from ImageAnalysis (mixture of paths and pixels) originating from diagrams and turns them into an approximation of the original diagram.
 
