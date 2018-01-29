@@ -51,6 +51,8 @@ Some possible solutions might be:
 * [Teddy Roosevelt Timeline](https://www.amnh.org/exhibitions/permanent-exhibitions/theodore-roosevelt-memorial/theodore-roosevelt-memorial-hall/roosevelt-timeline/young-naturalist): This is a comprehensive example of an interactive timeline that relates all of the well documented aspects of the life and times of the 26th President of the United States.
 * [Biodiversity Heritage Library Flickr](https://www.flickr.com/photos/biodivlibrary/): Tens of thousands of images from BHL, all linked back to their site (possibly accessible via [BHL's API](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl)?)
 * [The Encyclopedia of Life](http://eol.org/): An incredible online resource all about life on Earth, which also links back to BHL in many instances
+* [AMNH Research Library electronic resources](https://www.amnh.org/our-research/research-library/electronic-resources)
+* [AMNH Research Library catalog](https://www.amnh.org/our-research/research-library/library-catalog)
 * [AMNH info on Libbie Hyman](http://data.library.amnh.org/archives-authorities/id/amnhp_1001061) 
 * [AMNH info on Dorothy Bliss](http://data.library.amnh.org/archives-authorities/id/amnhp_1000209)
 * Any other publicly available, unrestricted by license content! (no material that is copyrighted by other entities)
