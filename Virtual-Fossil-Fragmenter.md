@@ -63,18 +63,19 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 
 ## Resources
 
-Libraries using booleans to split things into fragments
+**Libraries using booleans to split things into fragments**
 * [CSG.js](http://evanw.github.io/csg.js/docs/): 
 * [Cork](https://github.com/gilbo/cork): Cork is designed to support Boolean operations between triangle meshes
 
-C++ volumetric manipulation
+**C++ volumetric manipulation**
 * [OpenVDB](http://www.openvdb.org/): OpenVDB is an Academy Award-winning C++ library comprising a hierarchical data structure and a suite of tools for the efficient manipulation of sparse, time-varying, volumetric data discretized on three-dimensional grids.
-* 
 
-Image segmentation
+**Image segmentation**
 * [Mathworks Segmentation methods in image processing and analysis](https://www.mathworks.com/discovery/image-segmentation.html): code samples and how-tos.
 * [ImageJ Trainable Weka Segmentation](http://imagej.net/Trainable_Weka_Segmentation): Neural network trainable image segmentation
-* [Point Cloud Library](http://www.pointclouds.org/): PCL has a bunch of tools to deal with 3D point cloud data and might be used to match or segement objects.
+* [Point Cloud Library](http://www.pointclouds.org/): PCL has a bunch of tools to deal with 3D point cloud data and might be used to match or segment objects.
+
+_**Check the link at Online Resources and Data Sets for more general purpose software and utilities.**_
 
 ---
 
