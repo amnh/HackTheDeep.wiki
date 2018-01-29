@@ -31,4 +31,10 @@ Some possible solutions might be:
 
 ---
 
+## Resources
+
+* [Resource link](http://hackthedinos.github.io/RC-pangea3/public/): A resource
+
+---
+
 > #### Challenge owner: [David Lindo](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)
