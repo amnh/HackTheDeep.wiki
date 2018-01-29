@@ -74,10 +74,7 @@ C++ volumetric manipulation
 Image segmentation
 * [Mathworks Segmentation methods in image processing and analysis](https://www.mathworks.com/discovery/image-segmentation.html): code samples and how-tos.
 * [ImageJ Trainable Weka Segmentation](http://imagej.net/Trainable_Weka_Segmentation): Neural network trainable image segmentation
-
-Experiment with image segmentation - algorithm OFX image seg based on a paper
-
-PCL (Point Cloud Library) has a bunch of tools to deal with 3D point cloud data and might be used to match objects. Has been used to combine multiple depth camera inputs, not sure it'll work but it might be an interesting experiment to try: http://docs.pointclouds.org/trunk/group__registration.html
+* [Point Cloud Library](http://www.pointclouds.org/): PCL has a bunch of tools to deal with 3D point cloud data and might be used to match or segement objects.
 
 ---
 
