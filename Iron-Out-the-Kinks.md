@@ -27,6 +27,8 @@ Above is an example of the final product we hope to achieve (in this case, entir
 
 As of now, the TIFF images captured by the TEM are first checked by human eye, then candidate specimens are selected for further adjustment.
 
+Some possible solutions might include:
+
 2 specific tacks: (1) Pre-processing -- Specimens for the Museum's transmission electron microscope (TEM) are cut very thinly, and distort in the process. They need to be aligned with one another, and then adjusted to compensate for nonlinear compression, skew, and other distortions. (2) Post-processing -- Once the images are combined into a model, the outlines of smooth structures are invariably highly erratic, and need to be "cleaned up". Think of a string of beads dropped on the floor. We need an automated way to pull the string taut, and have the beads line up, without making them completely straight. (2n solutions) {Aaron Heiss} ??
 
 c1Us5060B05.jpg
@@ -45,12 +47,6 @@ One megapixel image to 10 megapixel image
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/protist_anim.gif)
 _**Animation made from six cross-section TIFF images. The images have been rotated to match one another, but the different distortions in each image are apparent.**_
-
-Some possible solutions might be:
-
-* _**An interactive app, visualization, or series of infographics that depicts the historic personages, data about their collections, and their impact on the museum throughout history.**_ What's the best way to present this data about their careers?
-
-* _**Develop a microsite which tells the story of the life and career of a historic personage.**_ What can we learn about these scientists and explorers and why they were interested in the particular specimens they collected? What would others find interesting about the type of research they pursued?
 
 ---
 
