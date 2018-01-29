@@ -20,7 +20,7 @@ The **Hack The Deep** challenge is a 24 hour solution-building event produced by
 
 The challenge starts on _**Saturday, February 10th at 2:00 p.m.**_ and runs until _**Sunday, February 11th at 6:00 p.m.**_ Your team will have about 24 hours to build something that solves some (or all!) of a particular problem statement. You may even collaborate with several teams to work on different aspects of the same solution - Hack The Deep is all about cooperation, not competition. The emphasis is on building working prototypes or proofs of concept, not clickable demos; even if your project is incomplete, having a solid foundation to build upon will be a huge step forward for the advancement of marine sciences and can benefit museums around the world.
 
-We hope you'll choose to spend the night with us at the museum -- we'll have cots and a dedicated sleeping area (just bring your sleeping bag and pillow) if you need your rest -- but if not, _you will be able to exit the museum Saturday night and return at 7:00 a.m. on Sunday_.
+We hope you'll choose to spend the night with us at the museum -- we'll have cots and a dedicated sleeping area (just bring your sleeping bag and pillow) if you need your rest -- but if not, _**you will be able to exit the museum Saturday night and return at 7:00 a.m. on Sunday**_.
 
 "Demo Day" will begin at 2:00 p.m. on Sunday is free with museum admission and open to the public, with all high school teams presenting their work first. We hope you'll invite friends, family, and coworkers to see what you've built, please direct them to this event link. All hackathon related activities are open to the public.
 
