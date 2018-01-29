@@ -13,6 +13,7 @@ Cnidarians (jellyfish, corals, sea anemones)
 		3 types: sticky, penetrating (current focus, nematocysts - most diverse, w/wout venom), enveloping
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/Nematocyst_discharge.png)
+
 _**A diagram showing the structure of the stinging nematocyst capsule**_
 
 "eversible" - explosive, discharge-able - fastest cellular mechanism know (700 ns)
