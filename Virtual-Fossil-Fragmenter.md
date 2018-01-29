@@ -75,7 +75,7 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 * [ImageJ Trainable Weka Segmentation](http://imagej.net/Trainable_Weka_Segmentation): Neural network trainable image segmentation
 * [Point Cloud Library](http://www.pointclouds.org/): PCL has a bunch of tools to deal with 3D point cloud data and might be used to match or segment objects.
 
-_**Check the link at [Online Resources and Data Sets](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets) for more general purpose software and utilities.**_
+_**Check out [Online Resources and Data Sets](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets) for more general purpose software and utilities.**_
 
 ---
 
