@@ -59,8 +59,10 @@ Some possible solutions might be:
 
 ## Resources
 
-* [Teddy Roosevelt Timeline](https://www.amnh.org/exhibitions/permanent-exhibitions/theodore-roosevelt-memorial/theodore-roosevelt-memorial-hall/roosevelt-timeline/young-naturalist): This is a comprehensive example of an interactive timeline that relates all of the well documented aspects of the life and times of the 26th President of the United States.
-* [Biodiversity Heritage Library Flickr](https://www.flickr.com/photos/biodivlibrary/): Tens of thousands of images from BHL, all linked back to their site (possibly accessible via [BHL's API](https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#biodiversity-heritage-library-bhl)?)
+* [Challenge repository files](https://github.com/amnh/HackTheDeep/tree/master/challenges/Iron_Out_the_Kinks): A few publicly available files (unprocessed images, processed images, Adobe Illustrator files, and Maya ASCII files) for one of the protists is available in this repository.
+* Additional images and files are available for two other protists are available on a hard drive. Teams that wish to work on this challenge can ask hackathon organizers for access to the hard drive to copy files locally.
+
+_**Please note: because some of the files for this challenge are not yet published we ask that you not keep the files listed as "under NDA" on the hard drive after the hackathon is over. As with all challenges, there will be opportunities for those interested in continuing to work on their projects after the hackathon! **_
 
 ---
 
