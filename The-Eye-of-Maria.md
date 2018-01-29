@@ -27,7 +27,11 @@ Hurricane simulators. For example:
 
 Anything you can think of!
 
+---
+
 ## Resources
+
+* [Resource link](http://hackthedinos.github.io/RC-pangea3/public/): A resource
 
 ---
 
