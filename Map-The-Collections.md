@@ -53,7 +53,6 @@ Here are some additional requirements for other possible solutions:
 * [AMNH records on the VertNet](http://portal.vertnet.org/p/american-museum-of-natural-history): You can search and download AMNH vertebrate records from VertNet 
 * [Biodiversity Heritage Library API](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
 
-
 ---
 
 > #### Challenge owner: [Christine Johnson](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)
