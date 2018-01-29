@@ -2,6 +2,15 @@
 
 ## Background
 
+(WRITE ABOUT ISSUE OCEAN PLASTICS, EXAMPLE PACIFIC GYRE, AND NEED TO KNOW PATHWAYS AND SOURCES TO REMEDIATE ISSUE)
+
+
+(WRITE ABOUT COPEPOD DATA, HYCOM DATA AND MITgcm DATA)
+
+(WRITE ABOUT LAGRANGIAN MODEL, BACKTRACKING, and FORWARD TRACKING)
+
+
+
 Map, animate, and quantify geographical sources and travel time scales of plastic found in the GPGP. We have data of plastic locations and ocean model data of ocean currents to backtrack from sinks to sources. (**n solutions**) {_David Lindo_} **_??_**  ---CONSERVATION---
 
 * [COPEPOD Plankton database](http://www.st.nmfs.noaa.gov/copepod/atlas/index.html) - Using plankton as a proxy for plastic particles, we can analyze the data for patterns.
@@ -18,6 +27,9 @@ Particle simulation engines; it would be great if someone could test them with D
 ---
 
 ## Solutions
+
+- Density (%) of pathways (lines) and sources ( of plastic at basin scale
+- Pathways and sources of plastic at regional scale, Hawaii 
 
 Ultimately we would like to understand...
 
