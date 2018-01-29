@@ -16,7 +16,7 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks): Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections. {_[**Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Aaron-Heiss)_}
 
-* [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria): Build Simulations to Model the Effect of a Hurricane on Objects Drifting in the Ocean. {_[**David Lindo**](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)_}
+* [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria): Create Animations and Interactive Tools to Understand the Motion of Sailing Objects in the Vicinity of a Hurricane. {_[**David Lindo**](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)_}
 
 * [**Map The Collections**](https://github.com/amnh/HackTheDeep/wiki/Map-The-Collections): Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time. {_[**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)_}
 
