@@ -2,8 +2,6 @@
 
 ## Background
 
-_**Please note: this is an important note regarding this challenge.**_
-
 Every type of Cnidarian has nematocysts
 
 Capsules
@@ -48,6 +46,8 @@ Some possible solutions might be:
 ## Resources
 
 * [AMNH Cnidarian collections](https://research.amnh.org/iz/types_db/browse.php?phylum_id=3): The AMNH cnidarian database
+
+* [AMNH SciCafe "Amazing Anemones" video](https://www.youtube.com/watch?v=Pb14lp55cnc)
 
 species code
 
