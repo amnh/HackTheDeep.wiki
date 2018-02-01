@@ -43,8 +43,8 @@ Here are some additional requirements for other possible solutions:
 ---
 
 ## Resources
-* [Geolocate for georeferencing] (http://www.museum.tulane.edu/geolocate/): A tool to georeference localities
-* [World Register of Marine Species] (http://www.marinespecies.org/aphia.php?p=search): Authoritative database for marine species names & geographical distributions of these species
+* [Geolocate for georeferencing](http://www.museum.tulane.edu/geolocate/): A tool to georeference localities
+* [World Register of Marine Species](http://www.marinespecies.org/aphia.php?p=search): Authoritative database for marine species names & geographical distributions of these species
 * [RC-Pangea from Hack the Dinos](http://hackthedinos.github.io/RC-pangea3/public/): A working demo of the project created at Hack the Dinos which visualizes fossil locations on a dynamic globe
 * [Online Resources And Data Sets](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets): All links and documentation for relevant information systems and APIs
 * [Library of Congress](http://id.loc.gov/): persons, corporations, subject headings, format, titles, geographic locations, roles
