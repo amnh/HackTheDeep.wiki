@@ -2,12 +2,11 @@
 
 ## Background
 
-Georeference all collection specimens and visualize where they came from and when they were collected. Data from the 1900s can be compared to recent data and show changes. There are about 600,000 records migrated into KE EMU - one of the things that has always interested me is an ecological picture of a point in time; we could do mapping of our collections over time - what was collected (by order), where and when. (n solutions) {Chris Johnson} ??
+This challenge involves cleaning and/or parsing locality data (from where specimens were collected), as well as cleaning and updating taxonomic names of approximately 132,000 marine specimen records in the Division of Invertebrate Zoology database. In addition, the challenge is to populate georeferenced coordinates for as many localities as possible for all the museum’s marine animals so that we can visualize ecosystem communities over the last 150 years, a sub-challenge after the data are cleaned and georeferenced.
 
-* [**Fill In The Blanks**]: Subchallenge to use the Library API to associate the expeditions to the collected specimens to fill in the blanks of coordinates, time collected. This challenge can use the crustacean DB and the mollusk DB, and part of the challenge can be cleaning up the data in those databases and making them more usable and searchable. This could also utilize KE EMU for linking localities from disparate collections to recreate an ecosystem in a period of time. (may have linkage to Melanie Hopkins challenge of mapping Paleobiology DB data?) (**n solutions**) {_Chris Johnson_} **_??_**
+AMNH uses Axielle EMu as a specimen/object record database and our goal is to database all our specimens so we can extend our loan management capabilities and be able to reconstruct historical ecosystems and relate them to other environmental changes over time. 
 
-RC-Pangea project created at Hack The Dinos is close to what I want, so we should further extend the project. It uses the Paleobiology database at http://paleobiodb.org/navigator. We could also use the gplates database. This would be a continuation of the project for marine fossils (not just dinosaurs), as the PBDB is primarily marine fossils. When it is created, we can "advertise" the app on the PBDB "web apps" page that shows applications. (n solutions) {Melanie Hopkins} ??
-
+This challenge will use the Mollusca, Crustacea and Other Invertebrate Phyla databases, as well as information from the databases that hold marine mammal information.
 ---
 
 ## Solutions
@@ -30,7 +29,7 @@ Association with dates/years with expeditions
 	(Similar localities that aren't exact matches),
 		{Can be aggregated within a "superset" of locality that is a larger area}
 
-What should the output format be for importing into EMu?
+Output for EMu can be Excel or CSV files with given headers.
 
 OUTPUTS OF MAPPING/MODELING
 
@@ -44,7 +43,8 @@ Here are some additional requirements for other possible solutions:
 ---
 
 ## Resources
-
+* [Geolocate for georeferencing] http://www.museum.tulane.edu/geolocate/
+* [World Register of Marine Species] http://www.marinespecies.org/aphia.php?p=search : Authoritative database for marine species names & geographical distributions of these species
 * [RC-Pangea from Hack the Dinos](http://hackthedinos.github.io/RC-pangea3/public/): A working demo of the project created at Hack the Dinos which visualizes fossil locations on a dynamic globe
 * [Online Resources And Data Sets](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets): All links and documentation for relevant information systems and APIs
 * [Library of Congress](http://id.loc.gov/): persons, corporations, subject headings, format, titles, geographic locations, roles
