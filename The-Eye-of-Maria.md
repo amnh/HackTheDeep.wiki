@@ -24,17 +24,20 @@ The rapid mobilization of scientific and computing capacity will enable this unt
 
 Hurricane simulators. For example:
  
-1) Simulate dispersion of sailing objects under different hurricane categories and hurricane tracks.
-2) Simulate redistribution of larval-fish species in the Caribbean under different hurricane categories and hurricane tracks.
+1. Recreate dispersion of real sailing objects during Hurricane Maria
+2. Simulate dispersion of thousands of virtual sailing objects on the track of a hurricane. That would enable different hurricane categories and hurricane tracks.
 
 Anything you can think of!
 
 ---
 
 ## Resources
+For Solution 1.
+* Drifters' geospatial data collected in the region during Maria: Dr Lindo-Atichati will share a Dropbox link on Slack
+* Floats' geospatial data collected in the region during Maria: Dr Lindo-Atichati will share a Dropbox link on Slack
 
-* [Drifters' data collected in the region during Maria]: Dr Lindo-Atichati will share with participants of this challenge via Dropbox
-* [Floats' data collected in the region during Maria]: Dr Lindo-Atichati will share with participants of this challenge via Dropbox
+For Solution 2.
+* [Modeled Ocean Currents](http://tds.hycom.org/thredds/GLBu0.08/expt_91.2.html?dataset=GLBu0.08-expt_91.2-uv3z): Gridded eastward velocity (u) and northward velocity (v) data from HYCOM experiment GLBu0.08
 * [Tracking model of virtual ocean particles](https://github.com/OceanParcels/parcels): PARCELS: Probably A Really Computationally Efficient Lagrangian Simulator
 
 
