@@ -6,14 +6,14 @@ There is no meteorological event that exposes the power of nature to unleash mor
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/GOES_satellite_fast.gif)
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/radar_precipitation.gif)
-
 It is scientifically and computationally challenging to generate understanding of the potential effects of Hurricanes on land. These endeavors are even more challenging because of the scarcity of observations in the ocean. Nevertheless, considerable opportunities for making progress is provided by advances in computational visualization techniques (participant's expertise) together with an explosion in ocean observational data available from drifters and floats. We will use two datasets: 
 
 1) Data collected by ocean drifters during the period 2017/08/27-2017/10/16 - 20 days before, during, and 20 days after Hurricane Maria - for the region 10-37N and 50-90W. Ocean drifters are the high-tech version of the "message in a bottle". They consist of a surface buoy and a subsurface drogue (anchor), attached by a long, thin tether. The buoy measures sea surface temperature and location (longitude and latitude) data of the drifter, and has a transmitter to send the data to passing satellites. 
+
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/drifter2.gif)
 
 2) Data collected by ocean floats during the period 2017/08/27-2017/10/16 - 20 days before, during, and 20 days after Hurricane Maria - for the region 10-37N and 50-90W. Ocean floats are, counter intuitively, devices that sink. They are free-drifting profiling devices that measure the temperature and salinity of the upper 2000 m of the ocean, and also record their positions. They spend most of their life drifting at depth where they are stabilised by being neutrally buoyant at the "parking depth". At typically 10-day intervals, the floats pump fluid into an external bladder and rise to the surface over about 6 hours while measuring temperature and salinity. Satellites or GPS determine the position of the floats when they surface, and the floats transmit their data to passing satellites
+
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/argo.gif)
 
 The rapid mobilization of scientific and computing capacity will enable this untested but potentially transformative work on the motion of sailing objects in the vicinity of hurricanes. It is expected that the computing skills of participants will significantly contribute to advance this exploratory work.
@@ -33,7 +33,7 @@ Anything you can think of!
 
 ## Resources
 
-* [Resource link](http://hackthedinos.github.io/RC-pangea3/public/): A resource
+* [Resource link](https://github.com/OceanParcels/parcels): A resource
 
 ---
 
