@@ -4,7 +4,7 @@
 
 (WRITE ABOUT ISSUE OCEAN PLASTICS, EXAMPLE PACIFIC GYRE, AND NEED TO KNOW PATHWAYS AND SOURCES TO REMEDIATE ISSUE)
 
-Estimates are currently at trillions of pieces and counting, with over 60% of the oceans being heavily contaminated with plastics. With each piece of plastic taking over 400 years to degrade, our oceans, all marine life, and even our own health
+We are living in the "age of Plastics". Estimates are currently at trillions of pieces and counting, with over 60% of the oceans being heavily contaminated with plastics. With each piece of plastic taking over 400 years to degrade, our oceans, all marine life, and even our own health
 and livelihoods are in real danger of drowning.
 
 Despite this and the 8 million tonnes of Plastics entering our ocean each year, researches can only account for where 1% of that it ends up; our ocean surface. That begs the question where is the missing 99%?
