@@ -4,6 +4,13 @@
 
 (WRITE ABOUT ISSUE OCEAN PLASTICS, EXAMPLE PACIFIC GYRE, AND NEED TO KNOW PATHWAYS AND SOURCES TO REMEDIATE ISSUE)
 
+Estimates are currently at trillions of pieces and counting, with over 60% of the oceans being heavily contaminated with plastics. With each piece of plastic taking over 400 years to degrade, our oceans, all marine life, and even our own health
+and livelihoods are in real danger of drowning.
+
+Despite this and the 8 million tonnes of Plastics entering our ocean each year, researches can only account for where 1% of that it ends up; our ocean surface. That begs the question where is the missing 99%?
+
+Here is where you guys comes in, the answer can be found on the seafloor, in marine life, and on our coastlines!
+
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/traj_plastic.png)
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/density_plastic.png)
 
