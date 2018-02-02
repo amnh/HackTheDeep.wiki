@@ -33,7 +33,10 @@ Anything you can think of!
 
 ## Resources
 
-* [Resource link](https://github.com/OceanParcels/parcels): A resource
+* [Drifters' data collected in the region during Maria]: Dr Lindo-Atichati will share with participants of this challenge via Dropbox
+* [Floats' data collected in the region during Maria]: Dr Lindo-Atichati will share with participants of this challenge via Dropbox
+* [Tracking model of virtual ocean particles](https://github.com/OceanParcels/parcels): PARCELS: Probably A Really Computationally Efficient Lagrangian Simulator
+
 
 ---
 
