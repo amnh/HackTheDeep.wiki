@@ -17,8 +17,8 @@
 * [**Estefania Rodriguez and Luciana Gusmao**](https://github.com/amnh/HackTheDeep/wiki/Estefania-Rodriguez-and-Luciana-Gusmao)
 * [**Melanie Hopkins**](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)
 * [**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)
+* [**Eunsoo Kim and Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Eunsoo-Kim-and-Aaron-Heiss)
 * [**David Lindo**](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)
-* [**Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Aaron-Heiss)
 
 ### [Home](https://github.com/amnh/HackTheDeep/wiki)
 
