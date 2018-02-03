@@ -23,11 +23,17 @@ We want to identify these fragmented pieces of shells, bivalves, and trilobites.
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/Cryptolithus_lorettensis.jpg)
 _**Complete fossil exoskeleton of the trilobite Cryptolithus (here Cryptolithus lorettensis), order Asaphida**_
 
-Some possible solutions might be:
+We see these as the solutions to this challenge, in order of increasing difficulty:
 
-* _**A solution involving a thing.**_ What's the best way to make this thing?
+* A solution that recognizes that every fragment on a control image belongs to one taxon / species
 
-* _**Anything else you can think of!**_
+* A solution that recognizes that there are different fragments on a group image with several taxa
+ 
+* A solution that correctly recognizes ALL the different taxa on a group image
+
+* A solution that can identify which region of an individual species a fragment comes from
+ 
+* A solution that can detect unique characteristics of individual fragments (umbo, aperture) and return a count of those individuals
 
 **Subproject 1:**
 **400-million-year-old trilobites**
