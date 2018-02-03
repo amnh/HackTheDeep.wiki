@@ -33,16 +33,16 @@ Here are the possible solution paths we would like to take:
 ## Resources
 _**Be sure to check the [Online Resources and Data Sets page](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets) to see if there might be any general purpose code or utilities you might use.**_
 
-Data Cleansing and Transformation:
+**Data Cleansing and Transformation:**
 * [World Register of Marine Species](http://www.marinespecies.org/aphia.php?p=search): Authoritative database for marine species names & geographical distributions of these species
 * [Library of Congress](http://id.loc.gov/): persons, corporations, subject headings, format, titles, geographic locations, roles
 * [Getty, Thesaurus of Geographic Names](http://www.getty.edu/research/tools/vocabularies/tgn/): geographic locations
 
-Georeferencing:
+**Georeferencing:**
 * [Geolocate for georeferencing](http://www.museum.tulane.edu/geolocate/): A tool to georeference localities
 * [Joint Research Centre Fuzzy Gazeteer](http://dma.jrc.it/services/fuzzyg/): Another georeferencing tool.
 
-Ecosystem mapping:
+**Ecosystem mapping:**
 * [The Welikia Project](https://welikia.org/): An inspirational comparison, showing what ecosystems and landscapes looked like in the Manhattan area in 1609.
 * [Bio7 ecological modeling](http://bio7.org/home-2/): An IDE for ecological modelling with tools for model creation, scientific image analysis, and statistical analysis. Check out the [user's guide](http://bio7.org/manual/Main.html).
 * [AMNH records on the VertNet](http://portal.vertnet.org/p/american-museum-of-natural-history): You can search and download AMNH vertebrate records from VertNet.
