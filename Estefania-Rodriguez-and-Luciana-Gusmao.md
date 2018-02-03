@@ -12,4 +12,4 @@ _**Dr. Estefania Rodriguez**_ is a systematist with a fundamental interest in un
 
 _**Dr. Luciana Gusmão**_ is a marine biologist specialized in the systematics of sea anemones (Cnidaria: Anthozoa: Actiniaria). Luciana has worked on different groups of anemones, including those symbiotic with hermit crabs and molluscs, but has lately focused on shallow and deep-sea water anemones off the coast of her native Brazil. In order to identify, classify and understand the diversity of anemones and how morphological features have evolved over time in the group, Luciana has used a variety of morphological and molecular techniques, including micro-CT scanning and 3D modeling, histology, DNA cloning and sequencing, among others.  
 
-* [Link for Luciana Gusmao](https://www.youtube.com/watch?v=iR3kwR9YlqM&t=41s)
+* [Analyzing Anemones: Students Discover New Species](https://www.youtube.com/watch?v=iR3kwR9YlqM&t=41s)
