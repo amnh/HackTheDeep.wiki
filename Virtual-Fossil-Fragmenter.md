@@ -39,7 +39,7 @@ We see these as the solutions to this challenge, in order of increasing difficul
 **400-million-year-old trilobites**
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/crypto.gif)
-_**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesselatus) on a 1cm grid**_
+_**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesselatus) in two control images on a 1cm grid**_
 
 **What is provided:**
 
