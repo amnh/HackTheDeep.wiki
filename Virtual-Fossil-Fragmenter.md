@@ -76,7 +76,7 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 * [CSG.js](http://evanw.github.io/csg.js/docs/): Constructive Solid Geometry (CSG) JavaScript library
 * [Cork](https://github.com/gilbo/cork): Cork is designed to support Boolean operations between triangle meshes (C++)
 
-**C++ volumetric manipulation**
+**Volumetric manipulation**
 * [OpenVDB](http://www.openvdb.org/): OpenVDB is an Academy Award-winning C++ library comprising a hierarchical data structure and a suite of tools for the efficient manipulation of sparse, time-varying, volumetric data discretized on three-dimensional grids.
 
 **Image segmentation**
