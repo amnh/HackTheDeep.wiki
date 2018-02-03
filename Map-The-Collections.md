@@ -1,5 +1,7 @@
 > #### Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time
 
+_**SPECIAL NOTE: This challenge has extensive scope, and could require a minimum of three teams working in parallel cooperation with each other to produce a full proof of concept and data transformation and visualization pipeline.**_
+
 ## Background
 
 This challenge involves cleaning and/or parsing locality data (from where specimens were collected), as well as cleaning and updating taxonomic names of approximately 132,000 marine specimen records in the Division of Invertebrate Zoology database. In addition, the challenge is to populate georeferenced coordinates for as many localities as possible for all the museum’s marine animals so that we can visualize ecosystem communities over the last 150 years, a sub-challenge after the data are cleaned and georeferenced.
@@ -43,15 +45,21 @@ Here are some additional requirements for other possible solutions:
 ---
 
 ## Resources
-* [Geolocate for georeferencing](http://www.museum.tulane.edu/geolocate/): A tool to georeference localities
+_**Be sure to check the [Online Resources and Data Sets page](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets) to see if there might be any general purpose code or utilities you might use.**_
+
+Data Cleansing and Transformation:
 * [World Register of Marine Species](http://www.marinespecies.org/aphia.php?p=search): Authoritative database for marine species names & geographical distributions of these species
-* [RC-Pangea from Hack the Dinos](http://hackthedinos.github.io/RC-pangea3/public/): A working demo of the project created at Hack the Dinos which visualizes fossil locations on a dynamic globe
-* [Online Resources And Data Sets](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets): All links and documentation for relevant information systems and APIs
 * [Library of Congress](http://id.loc.gov/): persons, corporations, subject headings, format, titles, geographic locations, roles
 * [Getty, Thesaurus of Geographic Names](http://www.getty.edu/research/tools/vocabularies/tgn/): geographic locations
-* [Joint Research Centre Fuzzy Gazeteer](http://dma.jrc.it/services/fuzzyg/): 
+
+Georeferencing:
+* [Geolocate for georeferencing](http://www.museum.tulane.edu/geolocate/): A tool to georeference localities
+* [Joint Research Centre Fuzzy Gazeteer](http://dma.jrc.it/services/fuzzyg/): Another georeferencing tool.
+
+Ecosystem mapping:
+* [Bio7 ecological modeling](http://bio7.org/home-2/): An IDE for ecological modelling with tools for model creation, scientific image analysis, and statistical analysis. Check out the [user's guide](http://bio7.org/manual/Main.html).
 * [AMNH records on the VertNet](http://portal.vertnet.org/p/american-museum-of-natural-history): You can search and download AMNH vertebrate records from VertNet 
-* [Biodiversity Heritage Library API](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
+* An AMNH hackathon team also created [RC-Pangea](https://github.com/HackTheDinos/RC-pangea3), an [animated display of plate tectonics and fossil locations](http://hackthedinos.github.io/RC-pangea3/public/).
 
 ---
 
