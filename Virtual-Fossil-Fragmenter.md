@@ -73,7 +73,7 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 ## Resources
 
 **Libraries using booleans to split things into fragments**
-* [CSG.js](http://evanw.github.io/csg.js/docs/): 
+* [CSG.js](http://evanw.github.io/csg.js/docs/): Constructive Solid Geometry (CSG) JavaScript library
 * [Cork](https://github.com/gilbo/cork): Cork is designed to support Boolean operations between triangle meshes
 
 **C++ volumetric manipulation**
