@@ -4,7 +4,7 @@
 
 We are living in the "Age of Plastics". Plastic production has increased dramatically worldwide over the last 50 years, passing from 0.5 million tons/yr in 1960 to almost 300 million tons/yr in 2013. With 8 million tons of plastics entering our ocean each year, and considering each piece of plastic takes over 400 years to degrade, marine plastic pollution it is a recognized and severe threat to the marine environment and humankind health.
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/GPmap_2012_NOAAMDP.jpg)
+![](https://github.com/amnh/HackTheDeep/blob/master/images/GPmap_2012_NOAAMDP_small.jpg)
 
 _**Main regions of the Great Pacific Garbage Patch**_
 
@@ -25,39 +25,23 @@ The goals of this challenge are: (1) to animate the most likely pathways of plas
 
 1. A website that shows, if possible in near real time, most likely pathways of plastics that end up in the North Pacific Garbage Patch. An example of a useful websites to use as templates is [Plastic Adrift](http://plasticadrift.org/). A static image about pathways and probabilities can be found below (from drifters, not real time simulations)
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/traj_proba)
+![](https://github.com/amnh/HackTheDeep/blob/master/images/traj_prob.jpg)
 
 _**Examples of (a) pathways and (b) probabilities.**_
 
-2. Add to the previous website information about their travel times and travel distances. An examples of a useful website to use as a template is Follow the Glider(http://followtheglider.socib.es)
+2. Add to the previous website information about their travel times and travel distances. An examples of a useful website to use as a template is [Follow the Glider] (http://followtheglider.socib.es)
 
-3. Add to the previous website a GIS product that provides information about their travel times and travel distances. An examples of a useful website to use as templates is MIKE, PLEASE ADD HERE TITLE AND LINK TO THAT GIS PRODUCT ABOUT MANHATTAN VEGETATION X THOUSAND YEARS AGO
+3. Add to the previous website a GIS product that provides information about their travel times and travel distances. An examples of a useful website to use as templates is [MIKE, PLEASE ADD HERE TITLE AND LINK TO THAT GIS PRODUCT ABOUT MANHATTAN VEGETATION X THOUSAND YEARS AGO YOU SHOWED ME)
 
-- Density (%) of pathways (lines) and sources ( of plastic at basin scale
-- Pathways and sources of plastic at regional scale, Hawaii 
-
-![](https://github.com/amnh/HackTheDeep/blob/master/images/traj_plastic.png)
-![](https://github.com/amnh/HackTheDeep/blob/master/images/density_plastic.png)
-Ultimately we would like to understand...
-
-Try to think about these topics while you explore... 
-
-Some possible solutions might be:
-
-
-
-* _**A 3D representation of the Great Pacific Garbage Patch.**_ We know the rotational speeds of the gyre at different depths; can we use that to extrapolate cross-sections of the gyre of plastic and combine them to create a 3D "iceberg" of plastic?
-
-* _**Anything else you can think of!**_
+Anything you can think of!
 
 ---
 
 ## Resources
+For Solution 1., 2., and 3.
+* [Modeled Ocean Currents](http://tds.hycom.org/thredds/GLBu0.08/expt_91.2.html?dataset=GLBu0.08-expt_91.2-uv3z): Gridded eastward velocity (u) and northward velocity (v) data from HYCOM experiment GLBu0.08
+* [Tracking model of virtual ocean particles](https://github.com/OceanParcels/parcels): PARCELS: Probably A Really Computationally Efficient Lagrangian Simulator
 
-
-* [Parcels](https://github.com/OceanParcels/parcels): Probably A Really Computationally Efficient Lagrangian Simulator
-* [Plastic Adrift](http://plasticadrift.org/) and its [codebase](https://github.com/adriftICL)
-* [Rubber Duckie article](https://www.mnn.com/earth-matters/wilderness-resources/stories/what-can-28000-rubber-duckies-lost-at-sea-teach-us-about)
 
 ---
 
