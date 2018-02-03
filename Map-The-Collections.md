@@ -22,23 +22,21 @@ Prior work was done at the [Hack The Dinos](https://github.com/amnh/HacktheDinos
 
 Here are the possible solution paths we would like to take:
 
-* _**Data Cleansing and Transformation**_: The digitized invertebrate data need a lot of cleanup before they can be entered into EMu. There are misspellings across many columns, sometimes data placed in the wrong columns; we are unsure how dirty the data really are, we just know they're very dirty. It would make sense to try and programmatically compare data like taxonomy / species naming to known species in online dictionaries and resources. Output for Axiell EMu can be Excel or CSV files with the given headers as found in the "clean" files in the repository. Can we make tools that can help automate and manage this process as an ongoing task in digitizing collections?
+* _**Data Cleansing and Transformation**_: The digitized invertebrate data need a lot of cleanup before they can be entered into EMu. There are misspellings across many columns, sometimes data placed in the wrong columns; we are unsure how dirty the data really are, we just know they're very dirty. It would make sense to try and programmatically compare data like taxonomy / species naming to known species in online dictionaries and resources. Output for Axiell EMu can be Excel or CSV files with the given headers as found in the "clean" files in the repository. Can we make tools that can help automate and manage this process as an ongoing task in digitizing collections? More notes on data cleansing below:
 
-More notes on data cleansing:
-1) In the clean dataset most everything has been parsed and cleaned
-2) All date fields should follow the same format: YYYY-Month-DD, e.g. 1921-January-30
-3) All verbatim columns must be READ-ONLY and never be touched
-4) Add a column prefixed with NEW_ for any part of a taxonomic name you can find
-5) Try to find the right class and order for a family name
-6) The clean spreadsheets are NOT authoritative for taxa for Mollusca, but are for Crustacea and Other Invert Phyla
+    1. In the clean dataset most everything has been parsed and cleaned
+    2. All date fields should follow the same format: YYYY-Month-DD, e.g. 1921-January-30
+    3. All verbatim columns must be READ-ONLY and never be touched
+    4. Add a column prefixed with NEW_ for any part of a taxonomic name you can find
+    5. Try to find the right class and order for a family name
+    6. The clean spreadsheets are NOT authoritative for taxa for Mollusca, but are for Crustacea and Other Invert Phyla
 
-* _**Georeferencing**_: Locality data also needs cleaning; there are many incorrect data in various fields (countries appearing in county fields, data misplaced or incorrectly imported into the wrong fields). The group of fields that all represent location may need to be joined all together as a single string, then parsed out into correct locations and broken down into the right fields. Can you clean and transform the location data into latitude/longitude coordinates that we can place on a map, and import back into the collections database?
+* _**Georeferencing**_: Locality data also needs cleaning; there are many incorrect data in various fields (countries appearing in county fields, data misplaced or incorrectly imported into the wrong fields). The group of fields that all represent location may need to be joined all together as a single string, then parsed out into correct locations and broken down into the right fields. Can you clean and transform the location data into latitude/longitude coordinates that we can place on a map, and import back into the collections database? More notes on georeferencing below:
 
-More notes on georeferencing:
-1) Decimals are the best format for lat/long
-2) All verbatim columns must be READ-ONLY and never be touched
-3) Try combining all locality data together in one concatenated verbatim field, then parse it and compare to gazeteers
-3) The clean spreadsheets are authoritative for localities for ALL collections subsets (Mollusca, Crustacea and Other Invert Phyla)
+    1. Decimals are the best format for lat/long
+    2. All verbatim columns must be READ-ONLY and never be touched
+    3. Try combining all locality data together in one concatenated verbatim field, then parse it and compare to gazeteers
+    4. The clean spreadsheets are authoritative for localities for ALL collections subsets (Mollusca, Crustacea and Other Invert Phyla)
 
 * _**Ecosystem mapping**_: We want to start creating a platform that will allow us to visualize the AMNH collections as "ecosystem snapshots" that we can explore through both space and time. Like the [RC-Pangea](https://github.com/HackTheDinos/RC-pangea3) project created at Hack the Dinos, we want to click on a region on a globe and see what species the Museum has collected from that region, when they were collected, and by whom. We've been inspired by the [Welikia Project](https://welikia.org/) which was able to recreate Manhattan island in the 1600s. This platform could someday turn into an interactive way to model expeditions, or could be used to otherwise show things like ocean temperatures and include other habitat modelling data to make that ecological snapshot even more rich. How can we "bin" the localities of an ecosystem of species - a.k.a. "The Caribbean"? Can you create a prototype that will take the cleaned taxonomic data and georeferenced locality data and put it on an interactive map?
 
