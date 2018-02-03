@@ -1,21 +1,21 @@
 > #### Georeference Collections Specimens to Visualize Expeditions and Ecosystems in Space and Time
 
-_**SPECIAL NOTE: This challenge has extensive scope, and could require a minimum of three teams working in parallel cooperation with each other to produce a full proof of concept and data transformation and visualization pipeline.**_
+_**SPECIAL NOTE: This is a major challenge with extensive scope, and likely requires a minimum of three teams working in parallel cooperation with each other to produce a full proof of concept and data transformation and visualization pipeline.**_
 
 ## Background
 
 This challenge involves cleaning and/or parsing locality data (from where specimens were collected), as well as cleaning and updating taxonomic names of approximately 132,000 marine specimen records in the Division of Invertebrate Zoology database. In addition, the challenge is to populate georeferenced coordinates for as many localities as possible for all the museum’s marine animals so that we can visualize ecosystem communities over the last 150 years, a sub-challenge after the data are cleaned and georeferenced.
 
-AMNH uses Axielle EMu as a specimen/object record database and our goal is to database all our specimens so we can extend our loan management capabilities and be able to reconstruct historical ecosystems and relate them to other environmental changes over time. 
+AMNH uses Axiell EMu as a specimen/object record database and our goal is to database all our specimens so we can extend our loan management capabilities and be able to reconstruct historical ecosystems and relate them to other environmental changes over time. 
 
 This challenge will use the Mollusca, Crustacea and Other Invertebrate Phyla databases, as well as information from the databases that hold marine mammal information.
+
 ---
 
 ## Solutions
 
 Prior work was done at the [Hack The Dinos](https://github.com/amnh/HacktheDinos/wiki) hackathon, for the challenge ["Dino Viz"](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz), specifically the project ["RC-Pangea"](https://github.com/HackTheDinos/RC-pangea3).
 
-* [The Welikia Project](https://welikia.org/): An inspirational comparison, showing what ecosystems and landscapes looked like in the Manhattan area in 1609.
 
 Specimen name,
 taxonomic hierarchy,
@@ -36,11 +36,14 @@ Output for EMu can be Excel or CSV files with given headers.
 OUTPUTS OF MAPPING/MODELING
 
 Ocean temperature over time
-Here are some additional requirements for other possible solutions:
 
-* _**Solution A.**_ We need a centralized tool for .
+Here are the possible solution paths we would like to take:
 
-* _**Solution B.**_ It would be supremely useful to create .
+* _**Data Cleansing and Transformation**_: The digitized invertebrate data need a lot of cleanup before they can be entered into EMu. There are misspellings across many columns, sometimes data placed in the wrong columns; we are unsure how dirty the data really are, we just know they're very dirty. It would make sense to try and programmatically compare data like taxonomy / species naming to known species in online dictionaries and resources. Can we make tools that can help automate and manage this process as an ongoing task in digitizing collections?
+
+* _**Georeferencing**_: Locality data also needs cleaning; there are many incorrect data in various fields (countries appearing in county fields, data misplaced or incorrectly imported into the wrong fields). The group of fields that all represent location may need to be joined all together as a single string, then parsed out into correct locations and broken down into the right fields. Can you clean and transform the location data into latitude/longitude coordinates that we can place on a map, and import back into the collections database?
+
+* _**Ecosystem mapping**_: We want to start creating a platform that will allow us to visualize the AMNH collections as "ecosystem snapshots" that we can explore through both space and time. Like the [RC-Pangea](https://github.com/HackTheDinos/RC-pangea3) project created at Hack the Dinos, we want to click on a region on a globe and see what species the Museum has collected from that region, when they were collected, and by whom. We've been inspired by the [Welikia Project](https://welikia.org/) which was able to recreate Manhattan island in the 1600s. This platform could someday turn into an interactive way to model expeditions, or could be used to otherwise show things like ocean temperatures and include other habitat modelling data to make that ecological snapshot even more rich. Can you create a prototype that would take the cleaned taxonomic data and georeferenced locality data and put it on an interactive map?
 
 ---
 
@@ -57,8 +60,10 @@ Georeferencing:
 * [Joint Research Centre Fuzzy Gazeteer](http://dma.jrc.it/services/fuzzyg/): Another georeferencing tool.
 
 Ecosystem mapping:
+* [The Welikia Project](https://welikia.org/): An inspirational comparison, showing what ecosystems and landscapes looked like in the Manhattan area in 1609.
 * [Bio7 ecological modeling](http://bio7.org/home-2/): An IDE for ecological modelling with tools for model creation, scientific image analysis, and statistical analysis. Check out the [user's guide](http://bio7.org/manual/Main.html).
-* [AMNH records on the VertNet](http://portal.vertnet.org/p/american-museum-of-natural-history): You can search and download AMNH vertebrate records from VertNet 
+* [AMNH records on the VertNet](http://portal.vertnet.org/p/american-museum-of-natural-history): You can search and download AMNH vertebrate records from VertNet.
+* [The Encyclopedia of Life](http://eol.org/): An incredible online resource all about life on Earth, which also links back to Biodiversity Heritage Library in many instances.
 * An AMNH hackathon team also created [RC-Pangea](https://github.com/HackTheDinos/RC-pangea3), an [animated display of plate tectonics and fossil locations](http://hackthedinos.github.io/RC-pangea3/public/).
 
 ---
