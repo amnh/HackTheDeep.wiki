@@ -62,7 +62,7 @@ Some possible solutions might be:
 
 ### [SNAC, International cooperative for entities](http://socialarchive.iath.virginia.edu/snac/search)
 
-SNAC is also a database for entities using EAC-CPF. It has been called the "Facebook for dead people" because of the relational networks it creates between people. The current beta prototype includes hundreds of thousands of records, mostly derived from catalog and finding aid (archives) descriptions. Because there is no automated way to pull records, this site may not be helpful to incorporate into your challenge, but the Museum could ultimately contribute records about the women scientists from your work into their database.
+SNAC is also a database for entities using EAC-CPF. It has been called the "Facebook for dead people" because of the relational networks it creates between people. The current beta prototype includes hundreds of thousands of records, mostly derived from catalog and finding aid (archives) descriptions. Because there is no automated way to pull records, this site may not be helpful to incorporate programmatically into your challenge, but you could potentially search it to learn about your scientist's relationships to other people, and the Museum could ultimately contribute information about the women scientists from your work into their database.
 
 ---
 
