@@ -2,15 +2,20 @@
 
 ## Background
 
-(WRITE ABOUT ISSUE OCEAN PLASTICS, EXAMPLE PACIFIC GYRE, AND NEED TO KNOW PATHWAYS AND SOURCES TO REMEDIATE ISSUE)
+We are living in the "age of Plastics". Plastic production has increased dramatically worldwide over the last 50 years, passing from 0.5 million tons/yr in 1960 to almost 300 million tons/yr in 2013. With 8 million tons of plastics entering our ocean each year, 60% of the oceans being heavily contaminated. Considering each piece of plastic takes over 400 years to degrade (eg. a six pack rings degrade in 450 years) marine plastic pollution it is a recognized and serious threat to the marine environment and our own health.
 
-We are living in the "age of Plastics". Plastic production has increased dramatically worldwide over the last 50 years, passing from 0.5 million tons/yr in 1960 to almost 300 million tons/yr in 2013. With over 60% of the oceans being heavily contaminated with plastics and considering each piece of plastic takes over 400 years to degrade, marine plastic pollution it is nowadays recognized as a serious threat to the marine environment and our own health.
+Marine plastic is accumulated in garbage patches, large areas of marine debris concentration that are formed by rotating ocean currents called gyres - huge rotating bodies of water. A garbage patch is made up of macroplastics -a plastic bottle= and microplastics - tiny plastic pieces that are less than 5 millimeters long.  It is possible to sail through a garbage patch and not see anything. Researches can only account for where 1% of that it ends up; our ocean surface. That begs the question where is the missing 99%? 
+
+The answer can be found on the seafloor, in marine life, and on our coastlines! There latter is a big problem and here is where the participants of this hackathon come in
 
 
 
-Despite this and the 8 million tonnes of Plastics entering our ocean each year, researches can only account for where 1% of that it ends up; our ocean surface. That begs the question where is the missing 99%?
+![](https://github.com/amnh/HackTheDeep/blob/master/images/macomicro.png)
 
-Here is where you guys comes in, the answer can be found on the seafloor, in marine life, and on our coastlines!
+
+Despite this and the , 
+
+
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/traj_plastic.png)
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/density_plastic.png)
