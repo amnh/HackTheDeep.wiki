@@ -1,21 +1,7 @@
-## Mapping and GIS
 
-### [Axiell EMu](http://alm.axiell.com/)
+## Mapping, Charting, and GIS
 
-Also referred to as "KE EMu" from the prior company name "Knowledge Engineering". This is the software the museum uses to manage collections.
-
-* [Database integration with EMu](https://www.resourcespace.com/knowledge-base/user/plugin-emu)
-
-(https://www.resourcespace.com/knowledge-base/user/plugin-emu)
-
----
-
-### [Biodiversity Heritage Library (BHL)](http://www.biodiversitylibrary.org)
-
-AMNH is a participating member of the BHL consortium of natural history and botanical libraries. We contribute *digitized publications and field work* to be accessed openly in a global "biodiversity commons." There is some overlap between [[DSpace|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-library-dspace]] and BHL. Like [DSpace a.k.a. Digital Special Collections](), the BHL is useful for searching for content and finding graphic elements or images.
-
-* [**BHL REST API Documentation**](http://www.biodiversitylibrary.org/api2/docs/docs.html)
-* [BHL developer page](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
+* [Chart.js](http://www.chartjs.org/): A JavaScript library for interactive charts.
 
 ---
 
@@ -47,10 +33,27 @@ AMNH is a participating member of the BHL consortium of natural history and bota
 
 * [AMNH local lists: persons, corporations, location of material, and anything else that does not have an authority](https://docs.google.com/spreadsheets/d/1uk8RjsOo1F9ErQEn_F-4ymHhCVFPgRWEg_65jHbMry8/edit?usp=sharing)
 
-### [SNAC, International cooperative for entities](http://socialarchive.iath.virginia.edu/snac/search)
+---
 
-SNAC is also a database for entities using EAC-CPF. It has been called the "Facebook for dead people" because of the relational networks. The current beta prototype includes hundreds of thousands of records, mostly derived from catalog and finding aid (archives) descriptions. Because there is no automated way to pull records, this site may not be helpful in particular challenges, but we are planning to contribute many of our records to their database. Below is a [rough visualization](http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw?mode=RGraph) of their [Whitney South Sea Expedition](http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw) identity constellation.
+### [Axiell EMu](http://alm.axiell.com/)
 
-![Whitney South Sea Expedition identity constellation by SNAC](https://github.com/amnh/HackTheStacks/blob/master/images/snac_whitneyVisual.png)
+Also referred to as "KE EMu" from the prior company name "Knowledge Engineering". This is the software the museum uses to manage collections. Check out [database integration with EMu](https://www.resourcespace.com/knowledge-base/user/plugin-emu).
+
+---
+
+### [Biodiversity Heritage Library (BHL)](http://www.biodiversitylibrary.org)
+
+AMNH is a participating member of the BHL consortium of natural history and botanical libraries. We contribute *digitized publications and field work* to be accessed openly in a global "biodiversity commons." There is some overlap between [[DSpace|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-library-dspace]] and BHL. Like [DSpace a.k.a. Digital Special Collections](), the BHL is useful for searching for content and finding graphic elements or images.
+
+* [**BHL REST API Documentation**](http://www.biodiversitylibrary.org/api2/docs/docs.html)
+* [BHL developer page](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
+
+---
+
+https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets
+
+---
+
+
 
 ---
