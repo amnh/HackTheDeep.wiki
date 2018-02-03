@@ -53,8 +53,9 @@ Some possible solutions might be:
 * [The Encyclopedia of Life](http://eol.org/): An incredible online resource all about life on Earth, which also links back to BHL in many instances
 * [AMNH Research Library electronic resources](https://www.amnh.org/our-research/research-library/electronic-resources)
 * [AMNH Research Library catalog](https://www.amnh.org/our-research/research-library/library-catalog)
-* [AMNH info on Libbie Hyman](http://data.library.amnh.org/archives-authorities/id/amnhp_1001061) 
-* [AMNH info on Dorothy Bliss](http://data.library.amnh.org/archives-authorities/id/amnhp_1000209)
+* [EAC-CPF home page](eac.staatsbibliothek-berlin.de): Encoded Archival Context for Corporate bodies, Persons, and Families (EAC-CPF) is an internationally standardized XML schema that uniquely identifies those kinds of entities.
+* [AMNH info on Libbie Hyman](http://data.library.amnh.org/archives-authorities/id/amnhp_1001061): The EAC-CPF record for Libbie Hyman.
+* [AMNH info on Dorothy Bliss](http://data.library.amnh.org/archives-authorities/id/amnhp_1000209): The EAC-CPF record for Dorothy Bliss.
 * Any other publicly available, unrestricted by license content! (no material that is copyrighted by other entities)
 
 ---
