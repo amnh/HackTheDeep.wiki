@@ -59,4 +59,12 @@ Some possible solutions might be:
 
 ---
 
+### [SNAC, International cooperative for entities](http://socialarchive.iath.virginia.edu/snac/search)
+
+SNAC is also a database for entities using EAC-CPF. It has been called the "Facebook for dead people" because of the relational networks it creates between people. The current beta prototype includes hundreds of thousands of records, mostly derived from catalog and finding aid (archives) descriptions. Because there is no automated way to pull records, this site may not be helpful to incorporate into your challenge, but the Museum could ultimately contribute records about the women scientists from your work into their database. Below is a [rough visualization](http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw?mode=RGraph) of their [Whitney South Sea Expedition](http://socialarchive.iath.virginia.edu/ark:/99166/w6wx3qrw) identity constellation.
+
+![Whitney South Sea Expedition identity constellation by SNAC](https://github.com/amnh/HackTheStacks/blob/master/images/snac_whitneyVisual.png)
+
+---
+
 > #### Challenge owner: [Christine Johnson](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)
