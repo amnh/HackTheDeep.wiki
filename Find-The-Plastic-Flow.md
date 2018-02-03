@@ -2,22 +2,22 @@
 
 ## Background
 
-We are living in the "Age of Plastics". Plastic production has increased dramatically worldwide over the last 50 years, passing from 0.5 million tons/yr in 1960 to almost 300 million tons/yr in 2013. With 8 million tons of plastics entering our ocean each year and considering each piece of plastic takes over 400 years to degrade -eg. six pack rings degrade in 450 years- marine plastic pollution it is a recognized and severe threat to the marine environment and humankind health.
+We are living in the "Age of Plastics". Plastic production has increased dramatically worldwide over the last 50 years, passing from 0.5 million tons/yr in 1960 to almost 300 million tons/yr in 2013. With 8 million tons of plastics entering our ocean each year, and considering each piece of plastic takes over 400 years to degrade, marine plastic pollution it is a recognized and severe threat to the marine environment and humankind health.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/GPmap_2012_NOAAMDP.png)
 
 _**Main regions of the Great Pacific Garbage Patch**_
 
-Marine plastic is accumulated in garbage patches, large areas of marine debris concentration that are formed by rotating ocean currents called gyres - huge rotating bodies of water. A garbage patch is made up of macroplastics -a plastic bottle= and microplastics - tiny plastic pieces that are less than 5 millimeters long. 
+Marine plastic is accumulated in garbage patches, large areas of marine debris concentration that are formed by rotating ocean currents called gyres - huge rotating bodies of water. A garbage patch is made up of macroplastics and microplastics - tiny plastic pieces that are less than 5 millimeters long. 
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/macomicro.png)
 
 _**Examples of (a) macro plastic and (b) micro plastic.**_
 
 
-It is possible to sail through a garbage patch and not see anything. As matter of fact, researches can only account for where 1% of marine plastic ends up; our ocean surface. That begs the question where is the missing 99%? The answer can be found on the seafloor, in marine life, and on our coastlines! The latter is where the expertise of participants of this hackathon come in.
+It is possible to sail through a garbage patch and not see anything. As matter of fact, researches can only account for where 1% of marine plastic ends up; our ocean surface. That begs the question where is the missing 99%? The answer can be found on the seafloor, in marine life, and on our coastlines! The mysterious pathways of plastic from the North Pacific Garbage Patch to the coastlines is going to be the focus of participants of this hackathon.
 
-The goals of this challenge are: (1) to animate most likely pathways of plastics that end up in the North Pacific Garbage Patch; (2) to quantify their travel times and travel distances; and (3) to quantify potential sources and to match them with GIS data of rivers, populated cities, and beaches. 
+The goals of this challenge are: (1) to animate the most likely pathways of plastics that end up in the North Pacific Garbage Patch; (2) to quantify their travel times and travel distances; and (3) to quantify, if possible in near real time, the potential sources and to match them with GIS data of rivers, populated cities, and beaches. 
 
 ---
 
