@@ -4,34 +4,19 @@
 
 We are living in the "age of Plastics". Plastic production has increased dramatically worldwide over the last 50 years, passing from 0.5 million tons/yr in 1960 to almost 300 million tons/yr in 2013. With 8 million tons of plastics entering our ocean each year, 60% of the oceans being heavily contaminated. Considering each piece of plastic takes over 400 years to degrade (eg. a six pack rings degrade in 450 years) marine plastic pollution it is a recognized and serious threat to the marine environment and our own health.
 
-Marine plastic is accumulated in garbage patches, large areas of marine debris concentration that are formed by rotating ocean currents called gyres - huge rotating bodies of water. A garbage patch is made up of macroplastics -a plastic bottle= and microplastics - tiny plastic pieces that are less than 5 millimeters long.  It is possible to sail through a garbage patch and not see anything. Researches can only account for where 1% of that it ends up; our ocean surface. That begs the question where is the missing 99%? 
+![](https://github.com/amnh/HackTheDeep/blob/master/images/GPmap_2012_NOAAMDP.png)
 
-The answer can be found on the seafloor, in marine life, and on our coastlines! There latter is a big problem and here is where the participants of this hackathon come in
+_**Main regions of the Great Pacific Garbage Patch**_
 
-
+Marine plastic is accumulated in garbage patches, large areas of marine debris concentration that are formed by rotating ocean currents called gyres - huge rotating bodies of water. A garbage patch is made up of macroplastics -a plastic bottle= and microplastics - tiny plastic pieces that are less than 5 millimeters long. 
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/macomicro.png)
 
-
-Despite this and the , 
-
+_**Examples of (a) macro plastic and (b) micro plastic.**_
 
 
-![](https://github.com/amnh/HackTheDeep/blob/master/images/traj_plastic.png)
-![](https://github.com/amnh/HackTheDeep/blob/master/images/density_plastic.png)
+It is possible to sail through a garbage patch and not see anything. Researches can only account for where 1% of that it ends up; our ocean surface. That begs the question where is the missing 99%? The answer can be found on the seafloor, in marine life, and on our coastlines! There latter is a big problem and here is where the participants of this hackathon come in.
 
-(WRITE ABOUT COPEPOD DATA, HYCOM DATA AND MITgcm DATA)
-
-(WRITE ABOUT LAGRANGIAN MODEL, BACKTRACKING, and FORWARD TRACKING)
-
-
-
-Map, animate, and quantify geographical sources and travel time scales of plastic found in the GPGP. We have data of plastic locations and ocean model data of ocean currents to backtrack from sinks to sources. (**n solutions**) {_David Lindo_} **_??_**  ---CONSERVATION---
-
-* [COPEPOD Plankton database](http://www.st.nmfs.noaa.gov/copepod/atlas/index.html) - Using plankton as a proxy for plastic particles, we can analyze the data for patterns.
-* [HYCOM, the HYbrid Coordinate Ocean Model](https://hycom.org/)
-* [Plastic Adrift](http://plasticadrift.org/) and its [codebase](https://github.com/adriftICL)
-* [Rubber Duckie article](https://www.mnn.com/earth-matters/wilderness-resources/stories/what-can-28000-rubber-duckies-lost-at-sea-teach-us-about)
 
 Particle simulation engines; it would be great if someone could test them with David Lindo's ocean velocities data and see what we get
 * Havok FX API
@@ -43,9 +28,14 @@ Particle simulation engines; it would be great if someone could test them with D
 
 ## Solutions
 
+Map, animate, and quantify geographical sources and travel time scales of plastic found in the GPGP. We have data of plastic locations and ocean model data of ocean currents to backtrack from sinks to sources. (**n solutions**) {_David Lindo_} **_??_**  ---CONSERVATION---
+
+
 - Density (%) of pathways (lines) and sources ( of plastic at basin scale
 - Pathways and sources of plastic at regional scale, Hawaii 
 
+![](https://github.com/amnh/HackTheDeep/blob/master/images/traj_plastic.png)
+![](https://github.com/amnh/HackTheDeep/blob/master/images/density_plastic.png)
 Ultimately we would like to understand...
 
 Try to think about these topics while you explore... 
@@ -62,7 +52,10 @@ Some possible solutions might be:
 
 ## Resources
 
+
 * [Parcels](https://github.com/OceanParcels/parcels): Probably A Really Computationally Efficient Lagrangian Simulator
+* [Plastic Adrift](http://plasticadrift.org/) and its [codebase](https://github.com/adriftICL)
+* [Rubber Duckie article](https://www.mnn.com/earth-matters/wilderness-resources/stories/what-can-28000-rubber-duckies-lost-at-sea-teach-us-about)
 
 ---
 
