@@ -11,17 +11,14 @@ _**A drawer full of urchins from the Invertebrate collections**_
 
 The digitizing of museum collections is a challenge that every GLAM (galleries, libraries, archives, and museums) institution faces today, and there are no easy answers. Input of all the necessary data and metadata of millions of specimens is the work of many, many, many years - but it starts with gathering all the data currently available and building a foundation of good, clean records in a common collections database system. AMNH uses [Axiell EMu]() as a specimen/object record database and our goal is to input all our specimens so we can publish available data to partners and consortia, extend our loan management capabilities, and ultimately be able to reconstruct historical ecosystems and relate them to other environmental changes over time.
 
-This challenge involves cleaning and/or parsing locality data (from where specimens were collected), as well as cleaning and updating taxonomic names of approximately 132,000 marine specimen records in the Division of Invertebrate Zoology database. In addition, the challenge is to populate georeferenced coordinates for as many localities as possible for all the museum’s marine animals so that we can visualize ecosystem communities over the last 150 years, a sub-challenge after the data are cleaned and georeferenced.
-
-
-This challenge will use the Mollusca, Crustacea and Other Invertebrate Phyla databases, as well as information from the databases that hold marine mammal information.
-
 ---
 
 ## Solutions
 
-Prior work was done at the [Hack The Dinos](https://github.com/amnh/HacktheDinos/wiki) hackathon, for the challenge ["Dino Viz"](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz), specifically the project ["RC-Pangea"](https://github.com/HackTheDinos/RC-pangea3).
+This challenge involves cleaning and updating taxonomic names, as well as cleaning and/or parsing locality data (from where specimens were collected) of approximately 132,000 marine specimen records in the Division of Invertebrate Zoology database. In addition, the challenge is to populate georeferenced coordinates for as many localities as possible for all the museum's marine animals so that we can visualize ecosystem communities over the last 150 years, a sub-challenge after the data are cleaned and georeferenced.
 
+This challenge will use the Mollusca, Crustacea and Other Invertebrate Phyla databases, as well as information from the databases that hold marine mammal information.
+Prior work was done at the [Hack The Dinos](https://github.com/amnh/HacktheDinos/wiki) hackathon, for the challenge ["Dino Viz"](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz), specifically the project ["RC-Pangea"](https://github.com/HackTheDinos/RC-pangea3).
 
 Specimen name,
 taxonomic hierarchy,
@@ -37,15 +34,9 @@ Association with dates/years with expeditions
 	(Similar localities that aren't exact matches),
 		{Can be aggregated within a "superset" of locality that is a larger area}
 
-Output for EMu can be Excel or CSV files with given headers.
-
-OUTPUTS OF MAPPING/MODELING
-
-Ocean temperature over time
-
 Here are the possible solution paths we would like to take:
 
-* _**Data Cleansing and Transformation**_: The digitized invertebrate data need a lot of cleanup before they can be entered into EMu. There are misspellings across many columns, sometimes data placed in the wrong columns; we are unsure how dirty the data really are, we just know they're very dirty. It would make sense to try and programmatically compare data like taxonomy / species naming to known species in online dictionaries and resources. Can we make tools that can help automate and manage this process as an ongoing task in digitizing collections?
+* _**Data Cleansing and Transformation**_: The digitized invertebrate data need a lot of cleanup before they can be entered into EMu. There are misspellings across many columns, sometimes data placed in the wrong columns; we are unsure how dirty the data really are, we just know they're very dirty. It would make sense to try and programmatically compare data like taxonomy / species naming to known species in online dictionaries and resources. Output for Axiell EMu can be Excel or CSV files with the given headers as found in the "clean" files in the repository. Can we make tools that can help automate and manage this process as an ongoing task in digitizing collections?
 
 * _**Georeferencing**_: Locality data also needs cleaning; there are many incorrect data in various fields (countries appearing in county fields, data misplaced or incorrectly imported into the wrong fields). The group of fields that all represent location may need to be joined all together as a single string, then parsed out into correct locations and broken down into the right fields. Can you clean and transform the location data into latitude/longitude coordinates that we can place on a map, and import back into the collections database?
 
