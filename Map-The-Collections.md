@@ -15,10 +15,7 @@ The digitizing of museum collections is a challenge that every GLAM (galleries, 
 
 ## Solutions
 
-This challenge involves cleaning and updating taxonomic names, as well as cleaning and/or parsing locality data (from where specimens were collected) of approximately 132,000 marine specimen records in the Division of Invertebrate Zoology database. In addition, the challenge is to populate georeferenced coordinates for as many localities as possible for all the museum's marine animals so that we can visualize ecosystem communities over the last 150 years, a sub-challenge after the data are cleaned and georeferenced.
-
-This challenge will use the Mollusca, Crustacea and Other Invertebrate Phyla databases, as well as information from the databases that hold marine mammal information.
-Prior work was done at the [Hack The Dinos](https://github.com/amnh/HacktheDinos/wiki) hackathon, for the challenge ["Dino Viz"](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz), specifically the project ["RC-Pangea"](https://github.com/HackTheDinos/RC-pangea3).
+This challenge involves cleaning and updating taxonomic names, as well as cleaning and/or parsing locality data (from where specimens were collected) of approximately 132,000 marine specimen records in the Division of Invertebrate Zoology database. This challenge is primarily about data transformation on the Mollusca, Crustacea and Other Invertebrate Phyla databases,  populating georeferenced coordinates for as many localities as possible for all the Museum's marine animals, and then visualizing ecological communities over the last 150 years (combining invertebrate data with that from marine mammal, sea snake, sea bird, and fish databases).
 
 Here are the possible solution paths we would like to take:
 
