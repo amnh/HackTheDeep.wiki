@@ -20,20 +20,6 @@ This challenge involves cleaning and updating taxonomic names, as well as cleani
 This challenge will use the Mollusca, Crustacea and Other Invertebrate Phyla databases, as well as information from the databases that hold marine mammal information.
 Prior work was done at the [Hack The Dinos](https://github.com/amnh/HacktheDinos/wiki) hackathon, for the challenge ["Dino Viz"](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz), specifically the project ["RC-Pangea"](https://github.com/HackTheDinos/RC-pangea3).
 
-Specimen name,
-taxonomic hierarchy,
-catalog number,
-IRN,
-Year/month collected,
-Name of first collector,
-Cleaning localities,
-	(Getting georeference coordinates associated with locality)
-
-Association with dates/years with expeditions
-	(Georeference coordinates?),
-	(Similar localities that aren't exact matches),
-		{Can be aggregated within a "superset" of locality that is a larger area}
-
 Here are the possible solution paths we would like to take:
 
 * _**Data Cleansing and Transformation**_: The digitized invertebrate data need a lot of cleanup before they can be entered into EMu. There are misspellings across many columns, sometimes data placed in the wrong columns; we are unsure how dirty the data really are, we just know they're very dirty. It would make sense to try and programmatically compare data like taxonomy / species naming to known species in online dictionaries and resources. Output for Axiell EMu can be Excel or CSV files with the given headers as found in the "clean" files in the repository. Can we make tools that can help automate and manage this process as an ongoing task in digitizing collections?
