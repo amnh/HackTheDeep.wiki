@@ -1,4 +1,4 @@
-> #### To animate most likely pathways of plastics that end up in the North Pacific Garbage Patch and to quantify their travel times, travel distances and potential sources
+> #### To animate the most likely pathways of plastics that end up in the North Pacific Garbage Patch and to quantify their travel times, travel distances and potential sources
 
 ## Background
 
