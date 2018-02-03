@@ -1,3 +1,5 @@
+## Mapping and GIS
+
 ### [Axiell EMu](http://alm.axiell.com/)
 
 Also referred to as "KE EMu" from the prior company name "Knowledge Engineering". This is the software the museum uses to manage collections.
@@ -10,51 +12,34 @@ Also referred to as "KE EMu" from the prior company name "Knowledge Engineering"
 
 ### [Biodiversity Heritage Library (BHL)](http://www.biodiversitylibrary.org)
 
-AMNH is a participating member of the BHL consortium of natural history and botanical libraries. We contribute *digitized publications and field work* to be accessed openly in a global "biodiversity commons." There is some overlap between [[DSpace|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-library-dspace]] and BHL. Like DSpace, this is useful for searching content within a resource and pulling graphic elements or images for the results page.
+AMNH is a participating member of the BHL consortium of natural history and botanical libraries. We contribute *digitized publications and field work* to be accessed openly in a global "biodiversity commons." There is some overlap between [[DSpace|https://github.com/amnh/HackTheStacks/wiki/Online-Resources-And-Data-Sets#digital-library-dspace]] and BHL. Like [DSpace a.k.a. Digital Special Collections](), the BHL is useful for searching for content and finding graphic elements or images.
 
 * [**BHL REST API Documentation**](http://www.biodiversitylibrary.org/api2/docs/docs.html)
 * [BHL developer page](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
 
 ---
 
-### [Paleobiology Database](https://www.paleobiodb.org)
+## Computer Vision / Text Reading Implementations
 
-* [PaleoBioDB API](https://www.paleobiodb.org/data1.2/)
+* [CVIPtools at SIUE](http://cviptools.siue.edu/): Suite of computer vision tools from SIUE with many [capabilities](http://cviptools.siue.edu/examples.php)
 
----
+* [IPRG Tools](https://sites.google.com/site/internationalengineersrg/tools): Image Processing Research Group software and tools.
 
-### [GPlates](http://www.gplates.org/)
+* [Diagram Analyzer](https://bitbucket.org/petermr/diagramanalyzer): Takes a set of graphics primitives from ImageAnalysis (mixture of paths and pixels) originating from diagrams and turns them into an approximation of the original diagram.
 
-GPlates is desktop software for the interactive visualisation of plate-tectonics, by combining plate-tectonic reconstructions, geographic information system (GIS) functionality and raster data visualisation. GPlates enables both the visualisation and the manipulation of plate-tectonic reconstructions and associated data through geological time. GPlates runs on Windows, Linux and MacOS X.
+* [Diagram processing](https://bitbucket.org/petermr/imageanalysis): Basic routines for processing scientific and similar diagrams. Primarily works on clear primitives shapes (lines, symbols, curves, polygons, clear text).
 
-The GPlates model is currently the default for all paleo-coordinates downloaded from the Paleobiology Database.  The PaleoBioDB uses its own implementation of the model to estimate the coordinates.
+* [Hack the Dinos Sapling Detector](https://github.com/HackTheDinos/saplingdetector): Derives phylogenetic tree data from images; does text reading / character recognition, pathfinding
 
-There is also an associated web service for visualizations of plate tectonic reconstructions called [Paleomap Maker](http://portal.gplates.org/portal/paleomapmaker/)
+* [Google Vision API](https://cloud.google.com/vision/): 
 
+* [Facebook DeepMask and SharpMask](https://github.com/facebookresearch/deepmask): 
 
----
-
-# Computer Vision / Text Reading Implementations
-
-* https://bitbucket.org/petermr/imageanalysis: Basic routines for processing scientific and similar diagrams. Primarily works on clear primitives shapes (lines, symbols, curves, polygons, clear text).
-
-* https://sites.google.com/site/internationalengineersrg/tools: Image Processing Research Group software and tools.
-
-* https://bitbucket.org/petermr/diagramanalyzer: Takes a set of graphics primitives from ImageAnalysis (mixture of paths and pixels) originating from diagrams and turns them into an approximation of the original diagram.
-
-* https://github.com/HackTheDinos/saplingdetector: Derives phylogenetic tree data from images; text reading, pathfinding
-
-* [PLOS ONE Phylogeny Corpus](https://www.flickr.com/photos/123621741@N08/) (Testing data for image analysis)
-
-* [Google Vision API](https://cloud.google.com/vision/)
-
-* [Facebook DeepMask and SharpMask](https://github.com/facebookresearch/deepmask)
-
-* [ClarifAI](https://www.clarifai.com/)
+* [ClarifAI](https://www.clarifai.com/): 
 
 ---
 
-# Miscellaneous Resources and Other External Systems
+## Miscellaneous Resources and Other External Systems
 
 * [Library of Congress](http://id.loc.gov/): persons, corporations, subject headings, format, titles, geographic locations, roles
 
