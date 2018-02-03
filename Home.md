@@ -22,6 +22,6 @@ The challenge starts on _**Saturday, February 10th at 2:00 p.m.**_ and runs unti
 
 We hope you'll choose to spend the night with us at the museum -- we'll have cots and a dedicated sleeping area (just bring your sleeping bag and pillow) if you need your rest -- but if not, _**you will be able to exit the museum Saturday night and return at 7:00 a.m. on Sunday**_.
 
-"Demo Day" will begin at 2:00 p.m. on Sunday is free with museum admission and open to the public, with all high school teams presenting their work first. We hope you'll invite friends, family, and coworkers to see what you've built, please direct them to this event link. All hackathon related activities are open to the public.
+"Demo Day" will begin at 2:00 p.m. on Sunday and is free and open to the public with museum admission. All high school teams presenting their work first, followed by each of the professional teams. We hope you'll invite friends, family, and coworkers to see what you've built, please direct them to [this calendar event link](https://www.amnh.org/calendar/hackathon-hack-the-deep).
 
 Good luck!
