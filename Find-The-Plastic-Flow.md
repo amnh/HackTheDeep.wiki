@@ -1,8 +1,8 @@
-> #### Map, Animate, and Quantify Sources and Travel Times of Plastic Found in the Gyres of The Great Pacific Garbage Patch
+> #### To animate most likely pathways of plastics that end up in the North Pacific Garbage Patch and to quantify their travel times, travel distances and potential sources
 
 ## Background
 
-We are living in the "age of Plastics". Plastic production has increased dramatically worldwide over the last 50 years, passing from 0.5 million tons/yr in 1960 to almost 300 million tons/yr in 2013. With 8 million tons of plastics entering our ocean each year, 60% of the oceans being heavily contaminated. Considering each piece of plastic takes over 400 years to degrade (eg. a six pack rings degrade in 450 years) marine plastic pollution it is a recognized and serious threat to the marine environment and our own health.
+We are living in the "Age of Plastics". Plastic production has increased dramatically worldwide over the last 50 years, passing from 0.5 million tons/yr in 1960 to almost 300 million tons/yr in 2013. With 8 million tons of plastics entering our ocean each year and considering each piece of plastic takes over 400 years to degrade -eg. six pack rings degrade in 450 years- marine plastic pollution it is a recognized and severe threat to the marine environment and humankind health.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/GPmap_2012_NOAAMDP.png)
 
@@ -15,14 +15,9 @@ Marine plastic is accumulated in garbage patches, large areas of marine debris c
 _**Examples of (a) macro plastic and (b) micro plastic.**_
 
 
-It is possible to sail through a garbage patch and not see anything. Researches can only account for where 1% of that it ends up; our ocean surface. That begs the question where is the missing 99%? The answer can be found on the seafloor, in marine life, and on our coastlines! There latter is a big problem and here is where the participants of this hackathon come in.
+It is possible to sail through a garbage patch and not see anything. As matter of fact, researches can only account for where 1% of marine plastic ends up; our ocean surface. That begs the question where is the missing 99%? The answer can be found on the seafloor, in marine life, and on our coastlines! The latter is where the expertise of participants of this hackathon come in.
 
-
-Particle simulation engines; it would be great if someone could test them with David Lindo's ocean velocities data and see what we get
-* Havok FX API
-* Ageia (now Nvidia, like Unreal Engine 3)
-* GameMaker: Studio
-* Unity
+The goals of this challenge are: (1) to animate most likely pathways of plastics that end up in the North Pacific Garbage Patch; (2) to quantify their travel times and travel distances; and (3) to quantify potential sources and to match them with GIS data of rivers, populated cities, and beaches. 
 
 ---
 
