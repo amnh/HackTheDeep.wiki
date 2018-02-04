@@ -45,9 +45,9 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 
 * [3D models](http://www.morphosource.com/Detail/ProjectDetail/Show/project_id/447) of _Cryptolithus tesselatus_ 1) cephalon (head), 2) thoracic segments, 3) pygidium (tail)
 
-* Set of images of just cephala, different orientations, different degrees of fragmentation
+* [Set of images](https://github.com/amnh/HackTheDeep/tree/master/challenges/Virtual_Fossil_Fragmenter) of just cephala, different orientations, different degrees of fragmentation
 
-* Set of images of known mix of specimens including all _Cryptolithus tesselatus_ parts, different orientations, different degrees of fragmentation
+* [Set of images](https://github.com/amnh/HackTheDeep/tree/master/challenges/Virtual_Fossil_Fragmenter) of known mix of specimens including all _Cryptolithus tesselatus_ parts, different orientations, different degrees of fragmentation
 
 **WHAT PROPORTION OF FRAGMENTS CAN BE IDENTIFIED AS _CRYPTOLITHUS_?**
 
@@ -58,11 +58,11 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 
 * [3D models](http://www.morphosource.com/Detail/ProjectDetail/Show/project_id/447) of 1) _Lirobittium rugatum_ (gastropod), 2) _Cyclocardia occidentalis_ (bivalve).
 
-* Set of images of just specimens of _Lirobittium rugatum_, different orientations, different degrees of fragmentation
+* [Set of images](https://github.com/amnh/HackTheDeep/tree/master/challenges/Virtual_Fossil_Fragmenter) of just specimens of _Lirobittium rugatum_, different orientations, different degrees of fragmentation
 
-* Set of images of just specimens of _Cyclocardia occidentalis_, different orientations, different degrees of fragmentation
+* [Set of images](https://github.com/amnh/HackTheDeep/tree/master/challenges/Virtual_Fossil_Fragmenter) of just specimens of _Cyclocardia occidentalis_, different orientations, different degrees of fragmentation
 
-* Set of images of known mix of specimens including _Lirobittium rugatum_ and _Cyclocardia occidentalis_, different orientations, different degrees of fragmentation
+* [Set of images](https://github.com/amnh/HackTheDeep/tree/master/challenges/Virtual_Fossil_Fragmenter) of known mix of specimens including _Lirobittium rugatum_ and _Cyclocardia occidentalis_, different orientations, different degrees of fragmentation
 
 **HOW MANY OF THE FRAGMENTS ARE IDENTIFIABLE AS _LIROBITTIUM_ OR _CYCLOCARDIA_?**
 
