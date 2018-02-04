@@ -6,14 +6,13 @@ We are living in the "Age of Plastics". Plastic production has increased dramati
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/GPmap_2012_NOAAMDP_small.jpg)
 
-_**Main regions of the Great Pacific Garbage Patch**_
+_**Main regions of the Great Pacific Garbage Patch. Photo credit to NOAA Marine Debris**_
 
 Marine plastic is accumulated in garbage patches, large areas of marine debris concentration that are formed by rotating rotating bodies of water called gyres. A garbage patch is made up of macroplastics and microplastics - tiny plastic pieces that are less than 5 millimeters long. 
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/macomicro.png)
 
-_**Examples of (a) macro plastic and (b) micro plastic.**_
-
+_**Examples of (a) macro plastic and (b) micro plastic. Photo credit to Greenpeace**_
 
 It is possible to sail through a garbage patch and not see anything. As matter of fact, researches can only account for where 1% of marine plastic ends up; our ocean surface. That begs the question where is the missing 99%? The answer can be found on the seafloor, in marine life, and on our coastlines! The mysterious pathways of plastic from the North Pacific Garbage Patch to the coastlines is going to be the focus of participants of this hackathon.
 
@@ -27,7 +26,7 @@ The goals of this challenge are: (1) to animate the most likely pathways of plas
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/traj_prob.jpg)
 
-_**Examples of (a) pathways and (b) probabilities.**_
+_**Examples of (a) pathways and (b) probabilities. Image credit to Dr. Lindo-Atichati**_
 
 2. Add to the previous website information about their travel times and travel distances. An examples of a useful website to use as a template is [Follow the Glider] (http://followtheglider.socib.es)
 
