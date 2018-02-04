@@ -49,13 +49,3 @@ AMNH is a participating member of the BHL consortium of natural history and bota
 
 * [**BHL REST API Documentation**](http://www.biodiversitylibrary.org/api2/docs/docs.html)
 * [BHL developer page](https://biodivlib.wikispaces.com/Developer+Tools+and+API)
-
----
-
-https://github.com/amnh/HacktheStacks/wiki/Online-Resources-And-Data-Sets
-
----
-
-
-
----
