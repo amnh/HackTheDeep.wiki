@@ -7,6 +7,8 @@
 
 ## Computer Vision / Text Reading Implementations
 
+* [OpenCV](https://docs.opencv.org/master/d9/df8/tutorial_root.html): OpenCV tutorials and resources
+
 * [CVIPtools at SIUE](http://cviptools.siue.edu/): Suite of computer vision tools from SIUE with many [capabilities](http://cviptools.siue.edu/examples.php)
 
 * [IPRG Tools](https://sites.google.com/site/internationalengineersrg/tools): Image Processing Research Group software and tools.
