@@ -10,11 +10,11 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 * [**Untold Stories of Women in Science**](https://github.com/amnh/HackTheDeep/wiki/Untold-Stories-of-Women-in-Science): Tell the Story of a Prominent Female Scientist, Explorer, or Researcher from the Museum {_[**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)_}
 
-* [**Stinger Inspector**](https://github.com/amnh/HackTheDeep/wiki/Stinger-Inspector): Use Computer Vision and Machine Learning to Reclassify Cnidarians. {_[**Estefania Rodriguez**](https://github.com/amnh/HackTheDeep/wiki/Estefania-Rodriguez)_}
+* [**Stinger Inspector**](https://github.com/amnh/HackTheDeep/wiki/Stinger-Inspector): Use Computer Vision and Machine Learning to Reclassify Cnidarians. {_[**Estefania Rodriguez and Luciana Gusmão**](https://github.com/amnh/HackTheDeep/wiki/Estefania-Rodriguez-and-Luciana-Gusm%C3%A3o)_}
 
 * [**Virtual Fossil Fragmenter**](https://github.com/amnh/HackTheDeep/wiki/Virtual-Fossil-Fragmenter): Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Shells, Bivalves, Trilobites. {_[**Melanie Hopkins**](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)_}
 
-* [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks): Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections. {_[**Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Aaron-Heiss)_}
+* [**Iron Out the Kinks**](https://github.com/amnh/HackTheDeep/wiki/Iron-Out-the-Kinks): Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections. {_[**Eunsoo Kim and Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Eunsoo-Kim-and-Aaron-Heiss)_}
 
 * [**The Eye of Maria**](https://github.com/amnh/HackTheDeep/wiki/The-Eye-of-Maria): Create Animations and Interactive Tools to Understand the Motion of Sailing Objects in the Vicinity of a Hurricane. {_[**David Lindo**](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)_}
 
