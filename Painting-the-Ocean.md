@@ -5,20 +5,20 @@
 Unmanned aerial vehicles (UAVs) are relatively small, remotely operated aircraft that are becoming increasingly
 popular as environmental surveying platforms. Their ability to fly in any direction greatly simplifies launching and landing procedures, making them an ideal instrument for monitoring otherwise difficult-to access and highly dynamic areas, in particular surfzones.
 
-The Surfzone Coastal Oil Pathways Experiment (SCOPE) examined the surfzone control on oil transport on a sandy, rip channeled beach with a crescentic outer bar system was performed on Fort Walton Beach, Okaloosa Island, Florida, in December 2013. Several done missions were flown with varying Rhodamine water tracing dye releases.
+The Surfzone Coastal Oil Pathways Experiment examined the surfzone control on oil transport on a sandy, rip channeled beach with a crescentic outer bar system was performed on Fort Walton Beach, Okaloosa Island, Florida, in December 2013. Several done missions were flown with varying Rhodamine water tracing dye releases to measure the spread of the dye along the coast. 
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/img-1200.JPG)
 
 _**Evolution of a dye cloud over a domain of (O)(100 x 100 m). Photo credit to Dr. Reniers and Dr Brouwer**_
 
-The overarching goal here is to use machine learning and data mining approaches (eg artificial neural networks) to predict dispersion and advection estimates of pollutants in the surfzone.
+One of the fundamental and unresolved questions in surfzone dynamics is how to predict the transport (spread + advection) of a patch of oil along the coast. The overarching goal here is to use machine learning and data mining approaches (eg artificial neural networks) to predict dispersion (spread) and advection estimates of pollutants in the surfzone.
 
 ---
 
 ## Solutions
 
 
-1. * _**A "deep dream" oil spill generator.**_ Can we train a deep learning neural network in such a way as to help better understand images of oil spills? 
+1. * _**A "deep dream" oil spill generator.**_ Can we train a deep learning neural network using drone imagery to predict transport of oil spills? 
 
 * _**Anything else you can think of!**_
 
