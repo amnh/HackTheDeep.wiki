@@ -38,6 +38,7 @@ Some possible solutions might be:
 ---
 
 ## Resources
+_**Be sure to check the [Online Resources and Data Sets page](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets) to see if there might be any general purpose code or utilities you might use. What other computer vision resources are you familiar with that you could utilize? We'd love to learn about them!**_
 
 * [AMNH Trilobite Website](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website): A comprehensive resource containing information about the classification, time periods, localities, and other content and data related to trilobites.
 * [AMNH Master Gallery of Trilobites A-C](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/gallery-of-trilobites/master-gallery-of-all-website-trilobites-a-c)
