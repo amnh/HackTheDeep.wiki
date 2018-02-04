@@ -56,7 +56,7 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 
 **What is provided:**
 
-* 3D models of 1) _Lirobitticum rugatum_ (gastropod), 2) _Cyclocardia occidentalis_ (bivalve), need to be stl or ply files?
+* 3D models of 1) _Lirobitticum rugatum_ (gastropod), 2) [_Cyclocardia occidentalis_ (bivalve)]((https://research.nhm.org/ip/cyclocardia-occidentalis/)).
 
 * Set of images of just specimens of _Lirobitticum rugatum_, different orientations, different degrees of fragmentation
 
