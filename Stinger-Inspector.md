@@ -58,4 +58,4 @@ LAS Leica software for indicating on microscopes
 
 ---
 
-> #### Challenge owner: [Estefania Rodriguez and Luciana Gusmão](https://github.com/amnh/HackTheDeep/wiki/Estefania-Rodriguez)
+> #### Challenge owner: [Estefania Rodriguez and Luciana Gusmão](https://github.com/amnh/HackTheDeep/wiki/Estefania-Rodriguez-and-Luciana-Gusm%C3%A3o)
