@@ -9,7 +9,7 @@ Large collections of marine fossils from ancient seabeds can be found in deposit
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/Limestone_etched_section_KopeFm_new.jpg)
 _**Examples of small fossils in limestone.**_
 
-But with fragments, it can be difficult to determine if each came from a unique individual or if each individual is represented by many parts. It next becomes a painstaking process to pick through all the fragments to not only identify which taxa are present in the sample, but to determine how many individual specimens from a particular taxon there are. Luckily, because of unique features in the form and structure (morphology) of some of these taxa, we can estimate the abundances of some different taxa from fragmented collections. For example, each _Lirobitticum_ has one [aperture](https://en.wikipedia.org/wiki/Aperture_(mollusc)) and each [_Cyclocardia occidentalis_](https://research.nhm.org/ip/cyclocardia-occidentalis/) has one [umbo](https://en.wikipedia.org/wiki/Umbo_(bivalve)). Therefore if we only count the specimens with apertures or umbos, we know the sample includes only unique individuals.
+But with fragments, it can be difficult to determine if each came from a unique individual or if each individual is represented by many parts. It next becomes a painstaking process to pick through all the fragments to not only identify which taxa are present in the sample, but to determine how many individual specimens from a particular taxon there are. Luckily, because of unique features in the form and structure (morphology) of some of these taxa, we can estimate the abundances of some different taxa from fragmented collections. For example, each _Lirobittium rugatum_ has one [aperture](https://en.wikipedia.org/wiki/Aperture_(mollusc)) and each [_Cyclocardia occidentalis_](https://research.nhm.org/ip/cyclocardia-occidentalis/) has one [umbo](https://en.wikipedia.org/wiki/Umbo_(bivalve)). Therefore if we only count the specimens with apertures or umbos, we know the sample includes only unique individuals.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/fossils.jpg)
 _**An AMNH collection of fossil fragments from a single rock sample.**_
@@ -56,17 +56,17 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 
 **What is provided:**
 
-* 3D models of 1) _Lirobitticum rugatum_ (gastropod), 2) _Cyclocardia occidentalis_ (bivalve).
+* 3D models of 1) _Lirobittium rugatum_ (gastropod), 2) _Cyclocardia occidentalis_ (bivalve).
 
-* Set of images of just specimens of _Lirobitticum rugatum_, different orientations, different degrees of fragmentation
+* Set of images of just specimens of _Lirobittium rugatum_, different orientations, different degrees of fragmentation
 
 * Set of images of just specimens of _Cyclocardia occidentalis_, different orientations, different degrees of fragmentation
 
-* Set of images of known mix of specimens including _Lirobitticum rugatum_ and _Cyclocardia occidentalis_, different orientations, different degrees of fragmentation
+* Set of images of known mix of specimens including _Lirobittium rugatum_ and _Cyclocardia occidentalis_, different orientations, different degrees of fragmentation
 
-**HOW MANY OF THE FRAGMENTS ARE IDENTIFIABLE AS _LIROBITTICUM_ OR _CYCLOCARDIA_?**
+**HOW MANY OF THE FRAGMENTS ARE IDENTIFIABLE AS _LIROBITTIUM_ OR _CYCLOCARDIA_?**
 
-**HOW MANY OF THE FRAGMENTS INCLUDE THE APERTURE (FOR _LIROBITTICUM_) OR THE UMBO (FOR _CYCLOCARDIA_)?**
+**HOW MANY OF THE FRAGMENTS INCLUDE THE APERTURE (FOR _LIROBITTIUM_) OR THE UMBO (FOR _CYCLOCARDIA_)?**
 
 ---
 
