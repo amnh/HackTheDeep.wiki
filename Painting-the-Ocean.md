@@ -1,22 +1,24 @@
-> #### Design Software or Tools that Identify the Path of a Particle or an Oil Spill Using Imagery
+> #### Design software to identify the fate and transport of an oil patch in the surfzone using drone imagery
 
 ## Background
 
-Design Software or Tools that Identify the Path of a Particle or an Oil Spill Using Imagery. We could use images or videos from my lab (latest twitters to #ESClindo), satellite images from the BP oil spill publicly available though [GOMRI, the Gulf of Mexico Research Initiative](http://gulfresearchinitiative.org/), or data from a real dye release experiment in Florida (I would have to contact a colleague down in Miami for the latter).
+Unmanned aerial vehicles (UAVs) are relatively small, remotely operated aircraft that are becoming increasingly
+popular as environmental surveying platforms. Their ability to fly in any direction with no requirement for a runway greatly simplifies launching and landing procedures, making them an ideal instrument for monitoring otherwise difficult-to access and highly dynamic areas, in particular surfzones.
+
+The Surfzone Coastal Oil Pathways Experiment (SCOPE) to examine the surfzone control on oil transport on a sandy, rip channeled beach with a crescentic outer bar system was performed on Fort Walton Beach, Okaloosa Island, Florida, in December 2013. Several done missions were flown with varying Rhodamine water tracing dye releases
+
+![](https://github.com/amnh/HackTheDeep/blob/master/images/img-1200.JPG)
+
+_**Evolution of a dye cloud over a domain of (O)(100 x 100 m). Photo credit to Dr. Reniers and Dr Brouwer**_
+
+The overarching goal here is to use machine learning and data mining approaches (eg artificial neural networks) to predict dispersion and advection estimates of pollutants in the surfzone.
 
 ---
 
 ## Solutions
 
-Ultimately we would like to understand...
 
-Try to think about these topics while you explore... 
-
-Some possible solutions might be:
-
-* _**Prediction of the ultimate fate of a spill.**_ Is it possible to predict with neural networks or computer vision where a spill will ultimately end up?
-
-* _**A "deep dream" oil spill generator.**_ Can we train a deep learning neural network in such a way as to help better understand images of oil spills? 
+1. * _**A "deep dream" oil spill generator.**_ Can we train a deep learning neural network in such a way as to help better understand images of oil spills? 
 
 * _**Anything else you can think of!**_
 
