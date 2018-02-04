@@ -1,4 +1,4 @@
-> #### Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Shells, Bivalves, Trilobites
+> #### Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Mollusk Shells and Trilobites
 
 ## Background
 
@@ -18,7 +18,7 @@ _**An AMNH collection of fossil fragments from a single rock sample.**_
 
 ## Solutions
 
-We want to identify these fragmented pieces of shells, bivalves, and trilobites. The theory is that we could take a 3D model of an organism, programmatically/algorithmically "shatter" the model into pieces, then render and randomly rotate the shattered pieces to generate a training set of images that could possibly identify the fragment using computer vision.
+We want to identify these fragmented pieces of mollusk shells and trilobite exoskeleon. The theory is that we could take a 3D model of an organism, programmatically/algorithmically "shatter" the model into pieces, then render and randomly rotate the shattered pieces to generate a training set of images that could possibly identify the fragment using computer vision.
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/Cryptolithus_lorettensis.jpg)
 _**Complete fossil exoskeleton of the trilobite Cryptolithus (here Cryptolithus lorettensis), order Asaphida**_
