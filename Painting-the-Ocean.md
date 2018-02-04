@@ -3,9 +3,9 @@
 ## Background
 
 Unmanned aerial vehicles (UAVs) are relatively small, remotely operated aircraft that are becoming increasingly
-popular as environmental surveying platforms. Their ability to fly in any direction greatly simplifies launching and landing procedures, making them an ideal instrument for monitoring otherwise difficult-to access and highly dynamic areas, in particular surfzones.
+popular as environmental surveying platforms. Their ability to fly in any direction greatly simplifies launching and landing procedures, making them an ideal instrument for monitoring otherwise difficult-to access and highly dynamic areas, in particular surfzones (Brouwer et al 2014).
 
-The Surfzone Coastal Oil Pathways Experiment examined the surfzone control on oil transport on a sandy, rip channeled beach with a crescentic outer bar system was performed on Fort Walton Beach, Okaloosa Island, Florida, in December 2013. Several done missions were flown with varying Rhodamine water tracing dye releases to measure the spread of the dye along the coast. 
+The Surfzone Coastal Oil Pathways Experiment examined the surfzone control on oil transport on a sandy, rip channeled beach with a crescentic outer bar system was performed on Fort Walton Beach, Florida, in December 2013. Several done missions were flown with varying Rhodamine water tracing dye releases to measure the spread of the dye along the coast. 
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/img-1200.JPG)
 
