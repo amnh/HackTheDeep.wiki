@@ -6,8 +6,7 @@ There is no meteorological event that exposes the power of nature to unleash mor
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/GOES_satellite_fast_lighter.gif)
 
-_**Animation of NOAA's GOES satellite imagery shows Hurricane Maria. Video Credit to [NASA] (https://images.nasa.gov)**_
-**_
+_**Animation of NOAA's GOES satellite imagery shows Hurricane Maria. Credit to [NASA] (https://images.nasa.gov).**_
 
 It is scientifically and computationally challenging to generate understanding of the potential effects of Hurricanes on land. These endeavors are even more challenging because of the scarcity of observations in the ocean. Nevertheless, considerable opportunities for making progress is provided by advances in computational visualization techniques (participant's expertise) together with an explosion in ocean observational data available from drifters and floats. We will use two datasets: 
 
@@ -15,8 +14,7 @@ It is scientifically and computationally challenging to generate understanding o
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/drifter_lower.gif)
 
-_**Surface and subsea deployment of a drifter. Video Credit to [Dr. Peter Buston] (http://www.bu.edu/bump/people/peter-buston/) and Dr. David Lindo-Atichati (https://www.lindolab.com)**_
-**_
+_**Surface and subsea deployment of a drifter. Credit to [Dr. Peter Buston] (http://www.bu.edu/bump/people/peter-buston/) and Dr. David Lindo-Atichati (https://www.lindolab.com).**_
 
 2) Data collected by ocean floats during the period 2017/08/27-2017/10/16 - 20 days before, during, and 20 days after Hurricane Maria - for the region 10-37N and 50-90W. Ocean floats are, counter intuitively, devices that sink. They are free-drifting profiling devices that measure the temperature and salinity of the upper 2000 m of the ocean, and also record their positions. They spend most of their life drifting at depth where they are stabilised by being neutrally buoyant at the "parking depth". At typically 10-day intervals, the floats pump fluid into an external bladder and rise to the surface over about 6 hours while measuring temperature and salinity. Satellites or GPS determine the position of the floats when they surface, and the floats transmit their data to passing satellites
 
