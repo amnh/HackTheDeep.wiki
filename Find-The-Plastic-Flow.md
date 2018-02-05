@@ -12,7 +12,7 @@ Marine plastic is accumulated in garbage patches, large areas of marine debris c
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/macomicro.png)
 
-_**Examples of (a) macro plastic and (b) micro plastic. Photo credit to Greenpeace**_
+_**Examples of (a) macro plastic and (b) micro plastic.**_
 
 It is possible to sail through a garbage patch and not see anything. As matter of fact, researches can only account for where 1% of marine plastic ends up; our ocean surface. That begs the question where is the missing 99%? The answer can be found on the seafloor, in marine life, and on our coastlines! The mysterious pathways of plastic from the North Pacific Garbage Patch to the coastlines is going to be the focus of participants of this hackathon.
 
