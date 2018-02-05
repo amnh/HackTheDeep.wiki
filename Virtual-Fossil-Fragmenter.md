@@ -45,7 +45,7 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 
 **What is provided:**
 
-* [3D models](http://www.morphosource.com/Detail/ProjectDetail/Show/project_id/447) of _Cryptolithus tesselatus_ 1) cephalon (head), 2) thoracic segments, 3) pygidium (tail)
+* 3D models of _Cryptolithus tesselatus_ 1) cephalon (head), 2) thoracic segments, 3) pygidium (tail)
 
 * [Set of images](https://github.com/amnh/HackTheDeep/tree/master/challenges/Virtual_Fossil_Fragmenter) of just cephala, different orientations, different degrees of fragmentation
 
@@ -58,7 +58,7 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 
 **What is provided:**
 
-* [3D models](http://www.morphosource.com/Detail/ProjectDetail/Show/project_id/447) of 1) _Lirobittium rugatum_ (gastropod), 2) [_Cyclocardia occidentalis_ (bivalve)](http://www.morphosource.com/Detail/SpecimenDetail/Show/specimen_id/10245).
+* 3D models of 1) _Lirobittium rugatum_ (gastropod), 2) [_Cyclocardia occidentalis_ (bivalve)](http://www.morphosource.com/Detail/SpecimenDetail/Show/specimen_id/10245).
 
 * [Set of images](https://github.com/amnh/HackTheDeep/tree/master/challenges/Virtual_Fossil_Fragmenter) of just specimens of _Lirobittium rugatum_, different orientations, different degrees of fragmentation
 
