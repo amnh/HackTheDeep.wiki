@@ -50,6 +50,7 @@ _**Be sure to check the [Online Resources and Data Sets page](https://github.com
 **Georeferencing:**
 * [Geolocate for georeferencing](http://www.museum.tulane.edu/geolocate/): A tool to georeference localities
 * [Joint Research Centre Fuzzy Gazeteer](http://dma.jrc.it/services/fuzzyg/): Another georeferencing tool.
+* [Biogeomancer best practices guide](https://github.com/amnh/HackTheDeep/blob/master/challenges/Map_the_Collections/biogeomancerguide.pdf): An older guide but contains many great tips about how to accurately georeference from locality descriptions
 
 **Ecosystem mapping:**
 * [The Welikia Project](https://welikia.org/): An inspirational comparison, showing what ecosystems and landscapes looked like in the Manhattan area in 1609.
