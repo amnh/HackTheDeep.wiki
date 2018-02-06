@@ -2,7 +2,7 @@
 
 ## Background
 
-Trilobites feature an almost dizzying array of sizes, shapes, bumps, spines, and segments. Their body plans, while all following a fundamentally similar three-lobed pattern (from side to side) and three-regioned patten (from front to back), present an incredible diversity of design. Trilobite species ranged from very little (centimeter) to very large (3/4 of a meter). Some were smooth, some were bumpy or spiny, some had complex arrangements of furrows on the head or tail, some had stalked eyes, some had no eyes at all.
+Trilobites are an extinct group of arthropods (whose living members include insects, crustaceans, and scorpions). Although their basic body plan follows a fundamentally similar three-lobed pattern (from side to side) and three-regioned patten (from front to back), they are in fact incredibly diverse in terms of the size and shape of those regions. Trilobite species ranged from very little (centimeter) to very large (3/4 of a meter). Some were smooth, some were bumpy or spiny, some had complex arrangements of furrows on the head or tail, some had stalked eyes, some had no eyes at all.
 
 All of this complexity makes working out how trilobites evolved--and who's related to whom--a difficult task. At the same time, their incredible diversity--plus the fact that they were abundant, lived in all different marine environments, and as a group were around for about 250 million years--makes them a great system for asking questions about evolution, diversification, biogeography, and past ecosystems.
 
@@ -23,7 +23,7 @@ We are wondering if it is possible to use computer vision and image analysis to 
 
 2. **WHICH SEGMENTS HAVE MACRO-SPINES?** For example, some species have large spines extending from one of the segments, and it appears (anecdotally) that the spine is usually attached to the third segment. How frequent is this really? Are there other segments that have them and how frequent are those? Are the species that are similar in this respect closely related (e.g., in the same order)? We might be able to use this information to learn more about developmental constraints on growth in trilobites.
 
-3. **WHAT ARE THE LENGTHS OF THE DIFFERENT REGIONS?** As trilobites grew, each region grew at different rates. Because of this variation, the relative lengths of different parts changed over development. We have developed models that describe this growth, and by tinkering with the input and growth rate parameters, we can make trilobites of different size and different relative proportions. Now we need to collect empirical data. You'll notice that a lot of images do not have scale bars--so unfortunate! But we do have coarse estimates of their overall length and we can use this to convert the lengths in pixels into lengths in mm. RELATIVE LENGTHS WOULD ALSO BE JUST FINE.
+3. **WHAT ARE THE LENGTHS OF THE DIFFERENT REGIONS?** As trilobites grew, each region grew at different rates. Because of this variation, the relative lengths of different parts changed over development. We have developed models that describe this growth, and by tinkering with the input and growth rate parameters, we can make trilobites of different size and different relative proportions. Now we need to collect empirical data. You'll notice that a lot of images do not have scale bars--unfortunate but not fatal! We do have coarse estimates of their overall length and we can use this to convert the lengths in pixels into lengths in mm. RELATIVE LENGTHS WOULD ALSO BE JUST FINE.
 
 Some possible solutions might be:
 
