@@ -40,7 +40,7 @@ Here are the possible solution paths we would like to take:
 ---
 
 ## Resources
-_**Be sure to check the [Online Resources and Data Sets page](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets) to see if there might be any general purpose code or utilities you might use. Also note that datasets from the Division of Vertebrate Zoology are subject to these [terms and conditions](http://research.amnh.org/vz/f/TandC.pdf)**_
+_**Be sure to check the [Online Resources and Data Sets page](https://github.com/amnh/HackTheDeep/wiki/Online-Resources-And-Data-Sets) to see if there might be any general purpose code or utilities you might use. Also note that datasets from the Division of Vertebrate Zoology are subject to these [terms and conditions](http://research.amnh.org/vz/f/TandC.pdf).**_
 
 **Data Cleansing and Transformation:**
 * [WOrld Register of Marine Species (WORMS)](http://www.marinespecies.org/aphia.php?p=search): Authoritative database for marine species names & geographical distributions of these species
