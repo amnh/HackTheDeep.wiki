@@ -6,7 +6,7 @@
 
 * [Challenges](https://github.com/amnh/HacktheDeep/wiki/Challenges)
 * [Online Resources And Data Sets](https://github.com/amnh/HacktheDeep/wiki/Online-Resources-And-Data-Sets)
-* [Code of Conduct](https://github.com/amnh/HacktheDeep/blob/master/README.md)
+* [Code of Conduct](https://github.com/amnh/HackTheDeep/blob/master/CODE_OF_CONDUCT.md)
 
 _**Make sure you have accepted your GitHub invitation and are on a team in the [HackTheDeep organization](http://github.com/HackTheDeep)! Your repositories MUST all be created in the Hack the Deep org.**_
 
