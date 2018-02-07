@@ -47,7 +47,7 @@ _**Fragments of trilobite species Cryptolithus cranidia (here Cryptolithus tesse
 
 * 3D models of _Cryptolithus tesselatus_ 1) [cephalon (head)](http://www.morphosource.com/Detail/SpecimenDetail/Show/specimen_id/10276), 2) [thorax](http://www.morphosource.com/Detail/SpecimenDetail/Show/specimen_id/10277), 3) [pygidium (tail)](http://www.morphosource.com/Detail/SpecimenDetail/Show/specimen_id/10278)
 
-* [Set of images](https://github.com/amnh/HackTheDeep/tree/master/challenges/Virtual_Fossil_Fragmenter) of just cephala, different orientations, different degrees of fragmentation
+* [Set of images](https://github.com/amnh/HackTheDeep/tree/master/challenges/Virtual_Fossil_Fragmenter) of just one of the three parts, different orientations, different degrees of fragmentation
 
 * [Set of images](https://github.com/amnh/HackTheDeep/tree/master/challenges/Virtual_Fossil_Fragmenter) of known mix of specimens including all _Cryptolithus tesselatus_ parts, different orientations, different degrees of fragmentation
 
