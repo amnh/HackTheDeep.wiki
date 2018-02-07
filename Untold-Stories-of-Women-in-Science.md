@@ -44,7 +44,7 @@ Some possible solutions might be:
 
 * _**Anything else you can think of!**_
 
-_**PLEASE NOTE: Each team will have access to a virtual server at the hackathon where they can host their projects. Details about how to connect to those servers will be provided to teachers at their orientation!**_
+_**PLEASE NOTE: Each team will have access to a virtual server at the hackathon where they can host their projects. Details about how to connect to those servers will be provided to teachers at their orientation! We expect that team members will be bringing their own laptops.**_
 
 ---
 
