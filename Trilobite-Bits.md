@@ -47,6 +47,8 @@ _**Be sure to check the [Online Resources and Data Sets page](https://github.com
 * [AMNH Master Gallery of Trilobites Q-Z](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/gallery-of-trilobites/master-gallery-of-all-website-trilobites-q-z)
 * [AMNH Trilobite images folder](https://www.amnh.org/our-research/paleontology/paleontology-faq/trilobite-website/trilobites-dl/trilobite-images-folder): This image folder contains 840+ images of trilobites with text denoting their species.
 
+_**SPECIAL NOTE ABOUT IMAGERY RIGHTS: All trilobite image content is copyrighted by several parties and is not to be modified or redistributed, and all local copies on your systems must be removed after the hackathon is over. This challenge is only to create data and metadata about the images, not to be used for any other purpose.**_
+
 ---
 
 > #### Challenge owner: [Melanie Hopkins](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)
