@@ -2,6 +2,7 @@
 ## Mapping, Charting, and GIS
 
 * [GMT - Generic Mapping Tools](https://gmt.soest.hawaii.edu/projects/gmt): An open source collection of tools for manipulating geographic and Cartesian data sets and producing PostScript illustrations
+* [ncview](https://github.com/honnorat/ncview): Ncview is a visual browser for [netCDF format](https://www.unidata.ucar.edu/software/netcdf/) files
 * [Chart.js](http://www.chartjs.org/): A JavaScript library for interactive charts.
 
 ---
