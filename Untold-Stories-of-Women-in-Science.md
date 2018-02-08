@@ -30,7 +30,7 @@ Ultimately we would like to understand more of the historical info about these p
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/coral_reef_group.jpg)
 _**[Dr. Miner and Mr. Olsen inspecting Coral Reef Group, Hall of Ocean Life, June, 1934](http://lbry-web-007.amnh.org/digital/items/show/46865)**_
 
-Try to think about these topics while you explore the past and examine the lives of these female scientists and researchers. You can start with the questions below, and by downloading and using the [biographical template document](https://github.com/amnh/HackTheDeep/tree/master/challenges/Untold_Stories_of_Historic_Personages) from this repository:
+Try to think about these topics while you explore the past and examine the lives of these female scientists and researchers. You can start with the questions below, and by downloading and using the biographical template document in the [challenge repository](https://github.com/amnh/HackTheDeep/tree/master/challenges/Untold_Stories_of_Women_in_Science):
 
 * AMNH expeditions - Can you gather a historical overview of your chosen scientist's explorations - where did her specimens come from and are they now on display? What were the goals of her expedition(s)?
 * AMNH exhibitions - Is the work of your chosen scientist part of an earlier exhibition, are her specimens still being displayed? 
