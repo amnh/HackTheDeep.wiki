@@ -40,7 +40,7 @@
 
 ---
 
-### [Axiell EMu](http://alm.axiell.com/)
+### [Axiell EMu](http://help.emu.axiell.com/latest/en/Topics/EMu/Home.htm)
 
 Also referred to as "KE EMu" from the prior company name "Knowledge Engineering". This is the software the museum uses to manage collections. Check out [database integration with EMu](https://www.resourcespace.com/knowledge-base/user/plugin-emu).
 
