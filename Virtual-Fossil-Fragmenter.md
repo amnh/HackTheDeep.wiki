@@ -37,7 +37,7 @@ We see these as the solutions to this challenge, in order of increasing difficul
 
 * A solution that can identify which region of an individual taxa a fragment comes from
 
-* A solution that can determine what percentage of the complete specimen a particular fragment represents (count the number of individuals in a collection as the number of fragments that are, for examplem 75% complete)
+* A solution that can determine what percentage of the complete specimen a particular fragment represents (count the number of individuals in a collection as the number of fragments that are, for example 75% complete)
  
 * A solution that can detect unique characteristics of individual fragments (umbo, aperture) and return a count of those individuals
 
