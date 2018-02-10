@@ -22,6 +22,8 @@ The goals of this challenge are: (1) to animate the most likely pathways of plas
 
 ## Solutions
 
+We recommend when beginning your hacking, that you start by keeping things simple. Download only one month of u and v data for the Pacific (any month of any year, up to you). If you are able to run the backtracking model (Parcels), then try to download one year of u and v for the Pacific. You can try to release N plastic particles at one single location of the eastern Pacific garbage patch, and release N plastic particles at one single location of the western Pacific garbage patch. If you succeed, we can use one year of model output and release millions of plastic particles to quantify sources.
+
 1. A website that shows, if possible in near real time, most likely pathways of plastics that end up in the North Pacific Garbage Patch. An example of a useful websites to use as templates is [Plastic Adrift](http://plasticadrift.org/). A static image about pathways and probabilities can be found below (from drifters, not real time simulations)
 
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/traj_prob.jpg)
@@ -38,8 +40,9 @@ Anything you can think of!
 
 ## Resources
 For Solution 1., 2., and 3.
-* [Modeled Ocean Currents](http://tds.hycom.org/thredds/GLBu0.08/expt_91.2.html?dataset=GLBu0.08-expt_91.2-uv3z): Gridded eastward velocity (u) and northward velocity (v) data from HYCOM experiment GLBu0.08
-* [Tracking model of virtual ocean particles](https://github.com/OceanParcels/parcels): PARCELS: Probably A Really Computationally Efficient Lagrangian Simulator
+* [Modeled Ocean Currents](http://tds.hycom.org/thredds/GLBu0.08/expt_91.2.html?dataset=GLBu0.08-expt_91.2-uv3z): Gridded eastward velocity (u) and northward velocity (v) data from HYCOM experiment GLBu0.08. u is West to East velocity of the ocean at each grid cell; v is South to North velocity of the ocean at each grid cell.
+* [Tracking model of virtual ocean particles](https://github.com/OceanParcels/parcels): PARCELS: Probably A Really Computationally Efficient Lagrangian Simulator. There are great [tutorials](http://oceanparcels.org/#parcels-tutorials) for using it at the [OceanParcels web site](http://oceanparcels.org/).
+
 For Solution 3.
 * [Welikia](https://welikia.org/explore/mannahatta-map/)
 
