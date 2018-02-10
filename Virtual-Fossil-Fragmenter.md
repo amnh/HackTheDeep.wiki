@@ -13,6 +13,8 @@ But with fragments, it can be difficult to determine if each came from a unique 
 
 (Note that each _Cyclocardia_ individual had two shells that were mirror images of each other--thus each individual technically could have contributed two specimens to the collection. Because of this researchers sometimes consider dividing the number of specimens with umbos by 2 when comparing abundances, especially if there are many specimens of the same size.  But either way we still need to know the number of specimens with umbos!)
 
+**Another idea for solving the "how many individuals vs how many fragments?" problem might be to ask "what percentage of the complete specimen does this fragment represent?" Then we could count the number of individuals in the collection as the number of fragments that are (say) 75% complete.**
+
 ![](https://github.com/amnh/HackTheDeep/blob/master/images/fossils.jpg)
 _**An AMNH collection of fossil fragments from a single rock sample.**_
 
