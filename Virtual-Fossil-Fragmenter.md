@@ -72,7 +72,8 @@ _**Fragments of trilobite species Cryptolithus cephala (here Cryptolithus tessel
 
 **HOW MANY OF THE FRAGMENTS INCLUDE THE APERTURE (FOR _LIROBITTIUM_) OR THE UMBO (FOR _CYCLOCARDIA_)?**
 
-All images are copyrighted by the American Museum of Natural History and are available for use during the Hackathon only. Permission for other (non-commercial) uses of the images may be available on request.
+_All images are copyrighted by the American Museum of Natural History and are available for use during the Hackathon only. Permission for other (non-commercial) uses of the images may be available on request._
+
 ---
 
 ## Resources
