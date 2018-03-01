@@ -1,5 +1,25 @@
 > #### Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections
 
+### Hackathon Findings
+
+The prototype for a unified Library API and a portal for museum APIs is currently in development and will eventually push to production.
+
+* The Library is collaborating with the Museum's IT Department and the Digital Group to develop the required infrastructure and security for this project
+* IT Department has set up an instance of ElasticSearch on a dev machine for testing
+* Library is setting up a dev VM for the node.js application
+* The Library has refined functional requirements of the Library API to include an implementation of Metasearch
+* The Library's technical team is familiarizing itself with the various API's (Omeka, ArchivesSpace, xEAC, DSpace, Sierra) - we are using Postman and the command line for testing
+
+_**Considerations for future Hackathons**_
+* Dev VM available for prototypes - once the Hackathon is over, this will spare time and effort in getting prototypes into development after the fact
+* Test all APIs beforehand and make sure that the appropriate permissions are assigned to the usernames given to the programmers making API calls
+* Ensure that all indexes are up to date that the programmers are scraping
+* Test all of the ports to ensure that they are open on whatever network the programmers are using
+
+## Hackathon Projects
+
+* [Project Goop](https://github.com/HackTheDeep/teamgoop) by [Team Goop](https://github.com/orgs/HackTheDeep/teams/team-goop) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/12%20Team%20Goop.pptx)
+
 ## Background
 
 The oceans are home to vast multitudes of micro-organisms. Up to 90% of the biomass in the ocean (the weight of all its life) is made up of single-celled microbes. At the American Museum of Natural History, efforts are underway to discover and understand this host of living creatures, which could be a variety of many millions of (or even a billion!) different kinds of microbes. In the normal course of studying living things, specimens are added to collections and their genetic and physical structure is analyzed - but how do we study the structure of a single celled organism? When it comes to studying marine microbes, they must be collected from marine expeditions and cultured (kept alive in solutions) in laboratory conditions; AMNH keeps many hundreds of living cultures for study, some of which are the only living cultures of those microbes in the world.
