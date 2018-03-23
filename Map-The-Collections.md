@@ -2,6 +2,26 @@
 
 _**SPECIAL NOTE: This is a major challenge with extensive scope, and likely requires a minimum of three teams working in parallel cooperation with each other to produce a full proof of concept and data transformation and visualization pipeline.**_
 
+[GS Map the Collections](https://github.com/HackTheDeep/gs-map-the-collections)
+
+[Map Collections Geocoding](https://github.com/HackTheDeep/map-collections-geocoding)
+
+[MTC Class Order Names](https://github.com/HackTheDeep/mtc-classordernames)
+
+[Greatest Maps Vol 3](https://github.com/HackTheDeep/greatest-maps-volume-3)
+
+**Collections Data Shamwow**
+[repo 1](https://github.com/HackTheDeep/map-collections-data-shamwow)
+[repo 2](https://github.com/HackTheDeep/mapcollectionAPI)
+[repo 3](https://github.com/HackTheDeep/MapTheCollections.Collection-Validator)
+
+[Map Collections MapViz](https://github.com/HackTheDeep/map-collections-mapviz)
+
+**Map The Collections Visualize**
+[repo 1](https://github.com/HackTheDeep/MapCollectionsTeamV)
+[repo 2](https://github.com/HackTheDeep/MapTheCollectionsVisualize)
+[repo 3](https://github.com/HackTheDeep/TEAM-V-Map-The-Collections)
+
 ## Background
 
 Museum collections are the backbone of their respective institutions, and the American Museum of Natural History is no exception. Of the 33 million specimens and artifacts housed in the Museum, approximately 24 million of them (comprised of about 500,000 species) are part of the collections of the Division of Invertebrate Zoology. The staff in the Division of Invertebrate Zoology study and archive the living non-vertebrate animals, which make up 95% of all animal species. Most of the specimens are terrestrial arthropods, but there are large collections of marine and freshwater invertebrates.
