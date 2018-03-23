@@ -1,5 +1,21 @@
 > #### Use Computer Vision and Machine Learning to Reclassify Cnidarians
 
+### Hackathon Findings
+
+## Hackathon Projects
+
+* [Jellyfish Bloom](https://github.com/HackTheDeep/Jellyfish-Bloom) by [Jellyfish Bloom](https://github.com/orgs/HackTheDeep/teams/jellyfish-bloom) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+
+* **Sony Stinger Inspector** [repo 1](https://github.com/HackTheDeep/sony-stinger-inspector) [repo 2](https://github.com/HackTheDeep/stinger-tf-model) by [Sony](https://github.com/orgs/HackTheDeep/teams/sony)
+
+* [Stinger Analysis](https://github.com/HackTheDeep/stinger-analysis) by [Jellyfish Bloom](https://github.com/orgs/HackTheDeep/teams/jellyfish-bloom) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+
+* [Finding Nematocyst](https://github.com/HackTheDeep/finding-nematocyst) by [Jellyfish Bloom](https://github.com/orgs/HackTheDeep/teams/jellyfish-bloom) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+
+* **Anemone Nematocyst Search** [repo 1](https://github.com/HackTheDeep/anemone-nematocyst-database) [repo 2](https://github.com/HackTheDeep/anemone-nematocyst-search) [repo 3](https://github.com/HackTheDeep/nematocyst-locator) by [Jellyfish Bloom](https://github.com/orgs/HackTheDeep/teams/jellyfish-bloom) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+
+* [UBS Stinger Classification](https://github.com/HackTheDeep/ubs_stinger_classification) by [Team W](https://github.com/orgs/HackTheDeep/teams/team-w) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/20%20stinger%20inspector.pdf)
+
 ## Background
 
 The world's oceans cover two-thirds of the planet's surface, and as you'd expect for such a vast area, they contain multitudes of an unbelievable variety of life. The phylum Cnidaria is extremely diverse in form (morphology), which belies their simplistic structural organization; they are primarily a matrix of cellular tissues, and do not have any kinds of organs or systems at all! Jellyfish, corals, anemones are all examples of Cnidarians.
