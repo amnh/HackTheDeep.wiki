@@ -1,8 +1,10 @@
 > #### To animate the most likely pathways of plastics that end up in the North Pacific Garbage Patch and to quantify their travel times, travel distances and potential sources
 
-[Flotsam and Jetsam](https://github.com/HackTheDeep/flotsam-and-jetsam)
-[Garbage Patch Kids](https://github.com/HackTheDeep/garbage-patch-kids)
-[GarbagePatchKidz](https://github.com/HackTheDeep/garbage-patch-kidz)
+* [Flotsam and Jetsam](https://github.com/HackTheDeep/flotsam-and-jetsam) by [Flotsam and Jetsam](https://github.com/orgs/HackTheDeep/teams/flotsam-and-jetsam) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/6%20Flotsam-and-jetsam.pptx)
+
+* [Garbage Patch Kids](https://github.com/HackTheDeep/garbage-patch-kids) by [Garbage Patch Kids](https://github.com/orgs/HackTheDeep/teams/garbage-patch-kids) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/5%20FindingPlastic.pptx)
+
+* [GarbagePatchKidz](https://github.com/HackTheDeep/garbage-patch-kidz) by [Garbage Patch Kidz](https://github.com/orgs/HackTheDeep/teams/garbagepatchkidz) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/4%20GarbagePatchKids.key)
 
 ## Background
 
