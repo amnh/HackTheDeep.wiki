@@ -1,5 +1,11 @@
 > #### Use Computer Vision and 3D Modeling to Identify Fossil Fragments of Mollusk Shells and Trilobites
 
+### Hackathon Findings
+
+## Hackathon Projects
+
+* [Fossil Fragmenter](https://github.com/HackTheDeep/virtual-fossil-fragmenter) by [Frag Rockers](https://github.com/orgs/HackTheDeep/teams/frag-rockers) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+
 ## Background
 
 _**You can read more about trilobites in the [Trilobite Bits](https://github.com/amnh/HackTheDeep/wiki/Trilobite-Bits) challenge**_
