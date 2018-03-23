@@ -12,7 +12,7 @@
 
 * [Finding Nematocyst](https://github.com/HackTheDeep/finding-nematocyst) by [Team S](https://github.com/orgs/HackTheDeep/teams/team-s)
 
-* **Anemone Nematocyst Search** [repo 1](https://github.com/HackTheDeep/anemone-nematocyst-database) [repo 2](https://github.com/HackTheDeep/anemone-nematocyst-search) [repo 3](https://github.com/HackTheDeep/nematocyst-locator) by [Jellyfish Bloom](https://github.com/orgs/HackTheDeep/teams/jellyfish-bloom) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+* **Anemone Nematocyst Search** [repo 1](https://github.com/HackTheDeep/anemone-nematocyst-database) [repo 2](https://github.com/HackTheDeep/anemone-nematocyst-search) [repo 3](https://github.com/HackTheDeep/nematocyst-locator) by [Team Search](https://github.com/orgs/HackTheDeep/teams/team-search) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/17%20TeamSearch.pptx)
 
 * [UBS Stinger Classification](https://github.com/HackTheDeep/ubs_stinger_classification) by [Team W](https://github.com/orgs/HackTheDeep/teams/team-w) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/20%20stinger%20inspector.pdf)
 
