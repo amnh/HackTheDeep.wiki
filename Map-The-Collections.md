@@ -6,7 +6,7 @@ _**SPECIAL NOTE: This is a major challenge with extensive scope, and likely requ
 
 * [Map Collections Geocoding](https://github.com/HackTheDeep/map-collections-geocoding) by [Oceanocoders](https://github.com/orgs/HackTheDeep/teams/oceanocoders) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
 
-* [MTC Class Order Names](https://github.com/HackTheDeep/mtc-classordernames) by [Porifera](https://github.com/orgs/HackTheDeep/teams/porifera) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+* [MTC Class Order Names](https://github.com/HackTheDeep/mtc-classordernames) by [Porifera](https://github.com/orgs/HackTheDeep/teams/porifera)
 
 * [Greatest Maps Vol 3](https://github.com/HackTheDeep/greatest-maps-volume-3) by [Team E](https://github.com/orgs/HackTheDeep/teams/team-e) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
 
