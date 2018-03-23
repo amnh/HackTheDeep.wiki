@@ -1,5 +1,13 @@
 > #### Use Computer Vision to Count the Segments of or Collect Other Data on Characteristics of Trilobites
 
+[](https://github.com/HackTheDeep/trilobitebits_flask)
+[](https://github.com/HackTheDeep/trilobitebits_react)
+[](https://github.com/HackTheDeep/TrilobiteLines)
+[](https://github.com/HackTheDeep/TrilobiteScraper)
+[](https://github.com/HackTheDeep/trilobite_bits_keras)
+
+https://github.com/HackTheDeep/TriloBits
+
 ## Background
 
 Trilobites are an extinct group of arthropods (whose living members include insects, crustaceans, and scorpions). Although their basic body plan follows a fundamentally similar three-lobed pattern (from side to side) and three-regioned patten (from front to back), they are in fact incredibly diverse in terms of the size and shape of those regions. Trilobite species ranged from very little (centimeter) to very large (3/4 of a meter). Some were smooth, some were bumpy or spiny, some had complex arrangements of furrows on the head or tail, some had stalked eyes, some had no eyes at all.
