@@ -1,5 +1,9 @@
 > #### To animate the most likely pathways of plastics that end up in the North Pacific Garbage Patch and to quantify their travel times, travel distances and potential sources
 
+[Flotsam and Jetsam](https://github.com/HackTheDeep/flotsam-and-jetsam)
+[Garbage Patch Kids](https://github.com/HackTheDeep/garbage-patch-kids)
+[GarbagePatchKidz](https://github.com/HackTheDeep/garbage-patch-kidz)
+
 ## Background
 
 We are living in the "Age of Plastics". Plastic production has increased dramatically worldwide over the last 50 years, passing from 0.5 million tons/yr in 1960 to almost 300 million tons/yr in 2013. With 8 million tons of plastics entering our ocean each year, and considering each piece of plastic takes over 400 years to degrade, marine plastic pollution it is a recognized and severe threat to the marine environment and humankind health.
