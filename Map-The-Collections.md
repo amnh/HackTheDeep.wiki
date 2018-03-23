@@ -2,19 +2,19 @@
 
 _**SPECIAL NOTE: This is a major challenge with extensive scope, and likely requires a minimum of three teams working in parallel cooperation with each other to produce a full proof of concept and data transformation and visualization pipeline.**_
 
-* [GS Map the Collections](https://github.com/HackTheDeep/gs-map-the-collections) by [Jellyfish Bloom](https://github.com/orgs/HackTheDeep/teams/jellyfish-bloom) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+* [GS Map the Collections](https://github.com/HackTheDeep/gs-map-the-collections) by [GS@HackTheDeep](https://github.com/orgs/HackTheDeep/teams/gs-hackthedeep) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
 
-* [Map Collections Geocoding](https://github.com/HackTheDeep/map-collections-geocoding) by [Jellyfish Bloom](https://github.com/orgs/HackTheDeep/teams/jellyfish-bloom) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+* [Map Collections Geocoding](https://github.com/HackTheDeep/map-collections-geocoding) by [Oceanocoders](https://github.com/orgs/HackTheDeep/teams/oceanocoders) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
 
-* [MTC Class Order Names](https://github.com/HackTheDeep/mtc-classordernames) by [Jellyfish Bloom](https://github.com/orgs/HackTheDeep/teams/jellyfish-bloom) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+* [MTC Class Order Names](https://github.com/HackTheDeep/mtc-classordernames) by [Porifera](https://github.com/orgs/HackTheDeep/teams/porifera) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
 
-* [Greatest Maps Vol 3](https://github.com/HackTheDeep/greatest-maps-volume-3) by [Jellyfish Bloom](https://github.com/orgs/HackTheDeep/teams/jellyfish-bloom) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+* [Greatest Maps Vol 3](https://github.com/HackTheDeep/greatest-maps-volume-3) by [Team E](https://github.com/orgs/HackTheDeep/teams/team-e) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
 
-* **Collections Data Shamwow** [repo 1](https://github.com/HackTheDeep/map-collections-data-shamwow) [repo 2](https://github.com/HackTheDeep/mapcollectionAPI) [repo 3](https://github.com/HackTheDeep/MapTheCollections.Collection-Validator) by [Jellyfish Bloom](https://github.com/orgs/HackTheDeep/teams/jellyfish-bloom) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+* **Collections Data Shamwow** [repo 1](https://github.com/HackTheDeep/map-collections-data-shamwow) [repo 2](https://github.com/HackTheDeep/mapcollectionAPI) [repo 3](https://github.com/HackTheDeep/MapTheCollections.Collection-Validator) by [Team I](https://github.com/orgs/HackTheDeep/teams/team-i) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
 
-* [Map Collections MapViz](https://github.com/HackTheDeep/map-collections-mapviz) by [Jellyfish Bloom](https://github.com/orgs/HackTheDeep/teams/jellyfish-bloom) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+* [Map Collections MapViz](https://github.com/HackTheDeep/map-collections-mapviz) by [Team L](https://github.com/orgs/HackTheDeep/teams/team-l) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
 
-* **Map The Collections Visualize** [repo 1](https://github.com/HackTheDeep/MapCollectionsTeamV) [repo 2](https://github.com/HackTheDeep/MapTheCollectionsVisualize) [repo 3](https://github.com/HackTheDeep/TEAM-V-Map-The-Collections) by [Jellyfish Bloom](https://github.com/orgs/HackTheDeep/teams/jellyfish-bloom) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
+* **Map The Collections Visualize** [repo 1](https://github.com/HackTheDeep/MapCollectionsTeamV) [repo 2](https://github.com/HackTheDeep/MapTheCollectionsVisualize) [repo 3](https://github.com/HackTheDeep/TEAM-V-Map-The-Collections) by [Team V](https://github.com/orgs/HackTheDeep/teams/team-v) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/16%20Frag%20Rockers.pptx)
 
 ## Background
 
