@@ -1,8 +1,10 @@
 > #### Create Animations and Interactive Tools to Understand the Motion of Sailing Objects in the Vicinity of a Hurricane
 
-[Deep Bloo](https://github.com/HackTheDeep/eye-of-maria-DeepBlue)
-[Hurricane Cousteau](https://github.com/HackTheDeep/Hurricane-Cousteau)
-[Team C Eye of Maria](https://github.com/HackTheDeep/the-eye-of-maria)
+* [Deep Bloo](https://github.com/HackTheDeep/eye-of-maria-DeepBlue) by [Bluecadet](https://github.com/orgs/HackTheDeep/teams/bluecadet) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/2%20DeepBloo.key)
+
+* [Hurricane Cousteau](https://github.com/HackTheDeep/Hurricane-Cousteau) by [Cousteau](https://github.com/orgs/HackTheDeep/teams/cousteau) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/3%20HurricaneCousteau.key)
+
+* [Team C Eye of Maria](https://github.com/HackTheDeep/the-eye-of-maria) by [Team C](https://github.com/orgs/HackTheDeep/teams/team-c) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/1%20TheEyeOfMaria.key)
 
 ## Background
 
