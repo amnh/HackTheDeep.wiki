@@ -1,5 +1,9 @@
 > #### Create Animations and Interactive Tools to Understand the Motion of Sailing Objects in the Vicinity of a Hurricane
 
+[Deep Bloo](https://github.com/HackTheDeep/eye-of-maria-DeepBlue)
+[Hurricane Cousteau](https://github.com/HackTheDeep/Hurricane-Cousteau)
+[Team C Eye of Maria](https://github.com/HackTheDeep/the-eye-of-maria)
+
 ## Background
 
 There is no meteorological event that exposes the power of nature to unleash more devastation than a hurricane. This has been evident this year as hurricane Maria have battered, from east to west, Dominica, Guadeloupe, the United States Virgin Islands, Puerto Rico, the Dominican Republic, and Haiti. A question that has not received particular attention in the aftermath of Maria is what is the damage of the hurricane as it crosses the ocean? For example, what is the fate of sailing, drifting and floating objects that came across the track of Hurricane Maria?
