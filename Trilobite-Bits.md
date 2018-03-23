@@ -1,12 +1,12 @@
 > #### Use Computer Vision to Count the Segments of or Collect Other Data on Characteristics of Trilobites
 
-[](https://github.com/HackTheDeep/trilobitebits_flask)
-[](https://github.com/HackTheDeep/trilobitebits_react)
-[](https://github.com/HackTheDeep/TrilobiteLines)
-[](https://github.com/HackTheDeep/TrilobiteScraper)
-[](https://github.com/HackTheDeep/trilobite_bits_keras)
+### Hackathon Findings
 
-https://github.com/HackTheDeep/TriloBits
+## Hackathon Projects
+
+* **TrilobiteBits** [repo 1](https://github.com/HackTheDeep/trilobitebits_flask) [repo 2](https://github.com/HackTheDeep/trilobitebits_react) [repo 3](https://github.com/HackTheDeep/TrilobiteLines) [repo 4](https://github.com/HackTheDeep/TrilobiteScraper) [repo 5](https://github.com/HackTheDeep/trilobite_bits_keras) by [Crab People](https://github.com/orgs/HackTheDeep/teams/crab-people) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/13%20CrabPeople.pptx)
+
+* [Trilobits](https://github.com/HackTheDeep/TriloBits) by [Trilobytes](https://github.com/orgs/HackTheDeep/teams/trilobytes) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/14%20TriloBits.pptx)
 
 ## Background
 
