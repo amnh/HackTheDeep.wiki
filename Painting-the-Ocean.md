@@ -1,5 +1,11 @@
 > #### Design software to identify the fate and transport of an oil patch in the surfzone using drone imagery
 
+### Hackathon Findings
+
+## Hackathon Projects
+
+* [Paint The Ocean](https://github.com/HackTheDeep/paint-the-ocean) by [Newmans](https://github.com/orgs/HackTheDeep/teams/newmans) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/7%20Newmans.key)
+
 ## Background
 
 Unmanned aerial vehicles (UAVs) are relatively small, remotely operated aircraft that are becoming increasingly
