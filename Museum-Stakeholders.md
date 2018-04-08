@@ -4,4 +4,4 @@ The museum scientists and researchers below are the owners of the challenges tha
 * [**Melanie Hopkins**](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)
 * [**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)
 * [**David Lindo**](https://github.com/amnh/HackTheDeep/wiki/David-Lindo)
-* [**Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Aaron-Heiss)
+* [**Eunsoo Kim and Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Eunsoo-Kim-and-Aaron-Heiss)
