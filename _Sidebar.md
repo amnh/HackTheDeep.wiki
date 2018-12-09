@@ -14,7 +14,7 @@
 
 ### [Museum Stakeholders](https://github.com/amnh/HackTheDeep/wiki/Museum-Stakeholders)
 
-* [**Denton Ebel**](https://github.com/amnh/HackTheDeep/wiki/Denton-Ebel)
+* [**Estefania Rodriguez and Luciana Gusm**](https://github.com/amnh/HackTheDeep/wiki/Estefania-Rodriguez-and-Luciana-Gusm%C3%A3o)
 * [**Melanie Hopkins**](https://github.com/amnh/HackTheDeep/wiki/Melanie-Hopkins)
 * [**Christine Johnson**](https://github.com/amnh/HackTheDeep/wiki/Christine-Johnson)
 * [**Eunsoo Kim and Aaron Heiss**](https://github.com/amnh/HackTheDeep/wiki/Eunsoo-Kim-and-Aaron-Heiss)
