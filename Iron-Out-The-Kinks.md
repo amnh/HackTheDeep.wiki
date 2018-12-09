@@ -4,6 +4,8 @@
 
 ## Hackathon Projects
 
+* [Team Goop](https://github.com/HackTheDeep/teamgoop) by [Team Goop](https://github.com/orgs/HackTheDeep/teams/team-goop) and their [presentation](https://github.com/amnh/HackTheDeep/blob/master/presentations/12%20Team%20Goop.pptx)
+
 ## Background
 
 Computed tomography (CT) is valuable in yielding interpretable tiff stacks of 3D density structure (x-ray attenuation/voxel, 16-bit) of ~1cc samples of meteorite. For example, the stack here would be a target for segmentation (I now have better tiff renderings of this raw data from 2004, which I would point to in the final description):
