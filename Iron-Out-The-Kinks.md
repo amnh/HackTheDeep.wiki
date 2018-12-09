@@ -1,4 +1,8 @@
-> #### Use Computer Vision and Machine Learning to Discover and Segment Chondrules in Meteorites
+> #### Create Tools to Automate Rendering 3D Models of Marine Microbes from 2D Cross-sections
+
+### Hackathon Findings
+
+## Hackathon Projects
 
 ## Background
 
