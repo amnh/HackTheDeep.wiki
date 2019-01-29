@@ -1,5 +1,19 @@
 > #### Tell the Story of a Prominent Female Scientist, Explorer, or Researcher from the Museum
 
+### Hackathon Findings
+
+## Hackathon Projects
+
+* [Evelyn Shaw](https://github.com/HackTheDeep/DrEvelyn_Shaw) by [Team DrEvelyn_Shaw](https://github.com/orgs/HackTheDeep/teams/drevelyn_shaw) from Brown Scholars
+
+* [Angelina Messina](https://github.com/HackTheDeep/dr-angelina-messina) by [Team Angelina-Messina](https://github.com/orgs/HackTheDeep/teams/angelina-messina) from 
+
+* [Dorothy Bliss](https://github.com/HackTheDeep/dorothy_bliss) by [Team Dorothy-Bliss](https://github.com/orgs/HackTheDeep/teams/dorothy-bliss) from Dalton School
+
+* Eugenie Clark from Urban Assembly Gateway Tech - project located on their CMS
+
+---
+
 Help us tell the world about the prominent female scientists and explorers who chronicled natural history for the museum by creating compelling interactive narratives and visualizations of stories, imagery, and data from AMNH.
 
 _**This is an open-ended  challenge. Your project can come in the form of a visualization, an infographic, or some other type of interactive media on a web page or even a mobile app.**_
