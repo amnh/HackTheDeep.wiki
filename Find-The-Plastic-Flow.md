@@ -38,7 +38,7 @@ _**Examples of (a) pathways and (b) probabilities. Image credit to Dr. Lindo-Ati
 
 2. Add to the previous website information about their travel times and travel distances. An examples of a useful website to use as a template is [Follow the Glider] (http://followtheglider.socib.es)
 
-3. Add to the previous website a GIS product that provides information about their travel times and travel distances. An examples of a useful website to use as templates is [Welikia](https://welikia.org/explore/mannahatta-map/)
+3. Add to the previous website a GIS product that provides information about their travel times and travel distances.
 
 Anything you can think of!
 
@@ -48,9 +48,6 @@ Anything you can think of!
 For Solution 1., 2., and 3.
 * [Modeled Ocean Currents](http://tds.hycom.org/thredds/GLBu0.08/expt_91.2.html?dataset=GLBu0.08-expt_91.2-uv3z): Gridded eastward velocity (u) and northward velocity (v) data from HYCOM experiment GLBu0.08. u is West to East velocity of the ocean at each grid cell; v is South to North velocity of the ocean at each grid cell.
 * [Tracking model of virtual ocean particles](https://github.com/OceanParcels/parcels): PARCELS: Probably A Really Computationally Efficient Lagrangian Simulator. There are great [tutorials](http://oceanparcels.org/#parcels-tutorials) for using it at the [OceanParcels web site](http://oceanparcels.org/).
-
-For Solution 3.
-* [Welikia](https://welikia.org/explore/mannahatta-map/)
 
 ---
 
